@@ -51,11 +51,18 @@ const cloudNotify=()=>{try{cloudDirtyListener?.()}catch(e){console.warn('cloud s
 const stampNow=()=>Date.now();
 function saveMeta(){store.write(META_KEY,syncMeta)}
 
-let prices={},indexData=null,quoteDate='',indexDate='',loading=false,publishedMeta=null;
+let prices={},indexData=null,quoteDate='',indexDate='',loading=false,publishedMeta=null,updateReport=null;
 let filter='全部',search='',sort='original',priorityOnly=false;
 const today=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const dateKey=today();
-const prettyDate=x=>{if(/^\d{7}$/.test(String(x||'')))return (Number(x.slice(0,3))+1911)+'-'+x.slice(3,5)+'-'+x.slice(5,7);return String(x||'')};
+const prettyDate=x=>{
+ const input=String(x??'').replace(/[-/]/g,'');
+ if(!/^\d{7,8}$/.test(input))return '';
+ const year=Number(input.slice(0,-4))+(input.length===7?1911:0);
+ const value=year+'-'+input.slice(-4,-2)+'-'+input.slice(-2);
+ const utc=new Date(value+'T00:00:00Z');
+ return Number.isFinite(+utc)&&utc.toISOString().slice(0,10)===value?value:'';
+};
 const num=x=>{if(x===null||x===undefined||String(x).trim()==='')return null;const n=Number(String(x).replace(/,/g,'').trim());return Number.isFinite(n)?n:null};
 const fmt=(x,d=2)=>x===null||x===undefined||!Number.isFinite(x)?'—':Number(x).toLocaleString('zh-TW',{maximumFractionDigits:d});
 const signed=x=>x==null||!Number.isFinite(x)?'—':(x>0?'+':'')+fmt(x,2);
@@ -85,6 +92,9 @@ if(!['Sat','Sun'].includes(day)){
  else{name='盤後研究';details='準備次日觀察清單'}
 }
 $('stkMarketClock').textContent=new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d);
+if(updateReport?.date===today()&&updateReport.status==='non_trading_day'){
+ name='非交易日';details='休市，行情區顯示最近一個有資料的交易日';
+}
 $('stkMarketState').textContent=name;
 $('stkMarketStateDesc').textContent=details;
 }
@@ -105,19 +115,78 @@ function renderIndex(){
    :'尚未載入 GitHub 每日行情備份；頁面仍會查詢交易所公開 API。';
  }
  if(institutions){
-  const f=publishedMeta?.institutional;
   const money=n=>n==null?'—':signed(n/1e8)+' 億元';
-  const dealer=f?.dealerSelf!=null&&f?.dealerHedge!=null?f.dealerSelf+f.dealerHedge:null;
-  institutions.textContent=f&&f.date===publishedMeta.tradeDate
-   ?'三大法人（'+f.date+'，上市市場）：外資 '+money(f.foreign)+'｜投信 '+money(f.trust)+'｜自營商 '+money(dealer)+'｜合計 '+money(f.total)
-   :'三大法人：當日官方彙總資料尚未保存；勿將前一日數字當作今日數據。';
+  const flows=[
+   ['不含鉅額',publishedMeta?.flowsRegular],
+   ['含鉅額',publishedMeta?.flowsFull]
+  ];
+  const legacy=publishedMeta?.institutional;
+  if(!flows.some(([,flow])=>flow) && legacy) {
+   flows.splice(0,flows.length,[legacy.scope||'舊版快照／口徑尚未標示',legacy]);
+  }
+  const scopeLines=flows.map(([label,f])=>{
+   if(!f||f.date!==publishedMeta?.tradeDate)return label+'：尚待核對';
+   const dealer=f.dealerSelf!=null&&f.dealerHedge!=null?f.dealerSelf+f.dealerHedge:null;
+   return label+'：外資 '+money(f.foreign)+'｜投信 '+money(f.trust)+'｜自營商 '+money(dealer)+'｜合計 '+money(f.total);
+  });
+  institutions.replaceChildren(...scopeLines.map(line=>{
+   const row=document.createElement('div');
+   row.textContent=line;
+   return row;
+  }));
+  institutions.prepend('上市三大法人'+(publishedMeta?.tradeDate?'（'+publishedMeta.tradeDate+'）':''));
+ }
+ const label={verified:'已驗證',pending:'待驗證',source_error:'來源異常',non_trading_day:'非交易日'};
+ const quality=updateReport?.date>=(publishedMeta?.quality?.date||publishedMeta?.tradeDate||'')
+  ? updateReport : publishedMeta?.quality;
+ const verification=$('stkVerificationSummary');
+ if(verification){
+  const sections={quotes:'個股',weightedIndex:'加權指數',otcIndex:'櫃買指數',
+   flowsRegular:'法人不含鉅額',flowsIncludingBlockTrades:'法人含鉅額',announcements:'重大訊息'};
+  const details=Object.entries(sections).flatMap(([key,name])=>{
+   const item=quality?.sections?.[key];
+   if(!label[item?.status])return [];
+   const retained=label[item.lastAttempt];
+   return [name+' '+label[item.status]+(retained?'（沿用同日資料，本次'+retained+'）':'')];
+  });
+  verification.textContent=quality
+   ? quality.date+' 更新檢核：'+(label[quality.status]||'待驗證')
+    +(quality.status==='non_trading_day'||!details.length?'':'｜'+details.join('｜'))
+   :'更新檢核：尚未取得逐項驗證狀態。';
+ }
+ const otc=$('stkOtcSummary');
+ const otcIndex=publishedMeta?.otcIndex;
+ if(otc)otc.textContent=otcIndex?.['日期']===publishedMeta?.tradeDate && otcIndex
+  ? '櫃買指數（'+otcIndex['日期']+'）：'+fmt(num(otcIndex['收盤指數']))+' 點，'+signed(num(otcIndex['漲跌點數']))
+    +' 點（'+signed(num(otcIndex['漲跌百分比']))+'%）'
+  : '櫃買指數：官方資料尚待核對。';
+ const announcement=$('stkAnnouncementSummary');
+ const itemsList=$('stkAnnouncementItems');
+ if(announcement&&itemsList){
+  const news=publishedMeta?.announcements;
+  const items=(news?.items||[]).filter(item=>item.date===publishedMeta.tradeDate);
+  announcement.textContent='觀察股重大訊息'+(publishedMeta?.tradeDate?'（'+publishedMeta.tradeDate+'）':'')+'：'
+   +(items.length?'官方已核對 '+items.length+' 則'+(news.status==='verified'?'':'，完整度'+(label[news.status]||'待驗證'))
+    :news?.status==='verified'?'當日官方報表查無觀察股公告':'公告資料'+(label[news?.status]||'待驗證'));
+  const source=document.createElement('a');
+  source.href='https://mops.twse.com.tw/mops/#/web/t05st02';
+  source.target='_blank';
+  source.rel='noopener noreferrer';
+  source.textContent='公開資訊觀測站';
+  announcement.append('｜',source);
+  itemsList.hidden=!items.length;
+  itemsList.replaceChildren(...items.map(item=>{
+   const entry=document.createElement('li');
+   entry.textContent=item.time+' '+item.code+' '+item.name+' '+item.title;
+   return entry;
+  }));
  }
 }
 function getPrice(code){
  const x=prices[code];if(!x)return null;
  const close=num(x.ClosingPrice),change=num(x.Change),volume=num(x.TradeVolume);
  const prev=close!==null&&change!==null?close-change:null;
- const pct=prev!==null&&prev>0?100*change/prev:null;
+ const pct=num(x.ChangePercent)??(prev!==null&&prev>0?100*change/prev:null);
  return {close,change,pct,volume,open:num(x.OpeningPrice),high:num(x.HighestPrice),low:num(x.LowestPrice)};
 }
 function renderWatch(){
@@ -149,7 +218,7 @@ function reportText(){
  const highlights=(items)=>items.map(({s,d})=>s.name+' '+s.code+' '+signed(d.pct)+'%').join('、')||'無';
  return [
  '【市場收盤速覽｜官方資料 '+(quoteDate||'尚未載入')+'】',
- indexData?'加權指數 '+fmt(num(indexData['收盤指數']))+'（'+signed(num(indexData['漲跌百分比']))+'%）':'加權指數：尚未載入',
+ indexData&&indexDate===quoteDate?'加權指數 '+fmt(num(indexData['收盤指數']))+'（'+signed(num(indexData['漲跌百分比']))+'%）':'加權指數：尚無同日資料',
  '觀察股：有行情 '+ds.length+' 檔，上漲 '+ups.length+'、下跌 '+downs.length+'、平盤 '+flat+'；不含未取得行情標的。',
  '相對較強：'+highlights(sorted.slice(0,3)),
  '相對較弱：'+highlights(sorted.slice(-3).reverse()),
@@ -160,28 +229,41 @@ function renderReport(){
  $('stkAutoReport').value=reportText();
 }
 
-async function loadPublishedSnapshot(){
- // Public default tickers only: GitHub Actions commits do not necessarily retrigger Pages.
- // Prefer the latest repository file; fall back to the deployed Pages copy.
+async function fetchPublishedJson(file, accepts){
+ // Scheduled commits can be newer than the deployed GitHub Pages copy.
  const version=Date.now();
  const urls=[
-  'https://raw.githubusercontent.com/tobytsai/personal-os-static-git/main/public/data/stocks-latest.json?t='+version,
-  '../data/stocks-latest.json?t='+version
+  'https://raw.githubusercontent.com/tobytsai/personal-os-static-git/main/public/data/'+file+'?t='+version,
+  '../data/'+file+'?t='+version
  ];
+ let lastError;
+ for(const url of urls){
+  const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),8500);
+  try{
+   const response=await fetch(url,{cache:'no-store',signal:ctl.signal});
+   if(!response.ok)throw Error('HTTP '+response.status);
+   const candidate=await response.json();
+   if(!accepts(candidate))throw Error('資料格式不符');
+   return candidate;
+  }catch(e){lastError=e}finally{clearTimeout(timer)}
+ }
+ throw lastError;
+}
+
+async function loadUpdateStatus(){
+ try{
+  updateReport=await fetchPublishedJson('stocks-update-status.json',value=>
+   /^20\d\d-\d\d-\d\d$/.test(value?.date||'')&&value.date<=today()&&value.sections);
+  status();renderIndex();
+ }catch(e){
+  // Older deployments can still render validation from the daily snapshot.
+ }
+}
+
+async function loadPublishedSnapshot(){
  const note=$('stkPublishedStatus');
  try{
-  let s=null,lastError=null;
-  for(const url of urls){
-   const ctl=new AbortController(),timer=setTimeout(()=>ctl.abort(),8500);
-   try{
-    const response=await fetch(url,{cache:'no-store',signal:ctl.signal});
-    if(!response.ok)throw Error('HTTP '+response.status);
-    const candidate=await response.json();
-    if(candidate?.version!==1||!candidate.tradeDate||!candidate.quotes)throw Error('無有效每日備份');
-    s=candidate;break;
-   }catch(e){lastError=e}finally{clearTimeout(timer)}
-  }
-  if(!s)throw lastError||Error('兩個備份來源皆無資料');
+  const s=await fetchPublishedJson('stocks-latest.json',candidate=>candidate?.version===1&&candidate.tradeDate&&candidate.quotes);
   if(s?.version!==1||!/^20\d\d-\d\d-\d\d$/.test(s.tradeDate||'')||
     !s.quotes||typeof s.quotes!=='object'||Array.isArray(s.quotes)||Object.keys(s.quotes).length<1)
     throw Error('每日資料尚未建立或格式不符');
@@ -191,7 +273,7 @@ async function loadPublishedSnapshot(){
   );
   if(!q.length)throw Error('股票日期與資料不一致');
   if(!quoteDate||s.tradeDate>=quoteDate){
-   prices=Object.fromEntries(q);quoteDate=s.tradeDate;
+   prices={...(s.tradeDate===quoteDate?prices:{}),...Object.fromEntries(q)};quoteDate=s.tradeDate;
   }
   if(s.index&&s.index['日期']===s.tradeDate&&(!indexDate||s.tradeDate>=indexDate)){
    indexData=s.index;indexDate=s.tradeDate;
@@ -200,6 +282,8 @@ async function loadPublishedSnapshot(){
    tradeDate:s.tradeDate,quoteCount:q.length,
    watchlistCount:Number(s.watchlistCount)||q.length,
    institutional:s.institutional||null,
+   flowsRegular:s.institutionalRegularSession,flowsFull:s.institutionalIncludingBlockTrades,
+   otcIndex:s.tpexIndex, quality:s.dataQuality,announcements:s.closingSummary?.companyAnnouncements,
    generatedAt:s.generatedAt||''
   };
   renderIndex();renderWatch();renderReport();
@@ -224,16 +308,20 @@ async function loadQuotes(){
  for(let i=0;i<res.length;i++){
  const r=res[i];if(r.status==='rejected'){bad.push(targets[i][0]);continue}
  const {k,rows}=r.value;if(k==='stocks'){
-  const p={};for(const row of rows){if(row&&row.Code)p[String(row.Code)]=row}
-  const incomingDate=prettyDate(rows.find(x=>x&&x.Date)?.Date)||'';
-  if(incomingDate&&(!quoteDate||incomingDate>=quoteDate)){
-   prices=p;quoteDate=incomingDate;
+  const incomingDate=prettyDate(rows.find(x=>x&&x.Date)?.Date);
+  if(incomingDate&&incomingDate<=today()&&(!quoteDate||incomingDate>=quoteDate)){
+   const eligible=rows.filter(row=>row?.Code&&prettyDate(row.Date)===incomingDate&&num(row.ClosingPrice)>0
+    &&Number.isSafeInteger(num(row.TradeVolume))&&num(row.TradeVolume)>=0);
+   if(eligible.length){
+    const records=Object.fromEntries(eligible.map(row=>[String(row.Code),row]));
+    prices={...records,...(incomingDate===quoteDate?prices:{})};quoteDate=incomingDate;
+   }
   }
   ok.push('個股');
  }else{
   const incomingIndex=rows.find(x=>x['指數']==='發行量加權股價指數')||null;
   const incomingIndexDate=prettyDate(incomingIndex?.['日期'])||'';
-  if(incomingIndexDate&&(!indexDate||incomingIndexDate>=indexDate)){
+  if(incomingIndexDate&&incomingIndexDate<=today()&&(!indexDate||incomingIndexDate>indexDate)){
    indexData=incomingIndex;indexDate=incomingIndexDate;
   }
   ok.push('加權指數');
@@ -250,7 +338,7 @@ function twseDayUrl(day){
 function sanitizeTwseText(x){return String(x??'').replace(/<[^>]*>/g,'').replace(/&nbsp;/gi,' ').replace(/\s+/g,' ').trim()}
 function parseTwseChange(sign,value){
  const raw=sanitizeTwseText(value),n=num(raw.replace(/[+−-]/g,''));
- if(n===null)return null;
+ if(n===null||/X|不比價/i.test(sanitizeTwseText(sign)))return null;
  const mark=(sanitizeTwseText(sign)+' '+raw).toLowerCase();
  if(/[-−]/.test(mark)||/▼|跌/.test(mark))return -Math.abs(n);
  if(/\+/.test(mark)||/▲|漲/.test(mark))return Math.abs(n);
@@ -261,7 +349,7 @@ function parseDailyIndex(data,day){
  for(const t of tables){
   if(!Array.isArray(t.fields)||!Array.isArray(t.data))continue;
   const code=t.fields.indexOf('指數'),value=t.fields.indexOf('收盤指數');
-  const change=t.fields.indexOf('漲跌百分比');
+  const change=t.fields.findIndex(field=>field.startsWith('漲跌百分比'));
   if(code<0||value<0||change<0)continue;
   const row=t.data.find(r=>Array.isArray(r)&&sanitizeTwseText(r[code])==='發行量加權股價指數');
   if(!row)continue;
@@ -285,6 +373,7 @@ function parseTwseDaily(data,day){
   const code=sanitizeTwseText(row[idx.code]);
   if(!/^[0-9A-Z.]{2,10}$/.test(code))continue;
   const v=k=>idx[k]>=0?sanitizeTwseText(row[idx[k]]):'';
+  if(!(num(v('close'))>0)||!Number.isSafeInteger(num(v('vol')))||num(v('vol'))<0)continue;
   out[code]={
    Code:code,Name:v('name'),Date:day.slice(0,4)+'-'+day.slice(4,6)+'-'+day.slice(6,8),
    TradeVolume:v('vol'),TradeValue:v('val'),OpeningPrice:v('open'),HighestPrice:v('high'),
@@ -307,14 +396,14 @@ async function fetchTodayClose({manual=false}={}){
   if(!response.ok)throw Error('HTTP '+response.status);
   const payload=await response.json();
   const responseDate=String(payload.date??'').replace(/[-/]/g,'');
-  if(responseDate&&responseDate!==date){
-   throw Error('來源日期 '+responseDate+'，不是今天 '+date);
+  if(responseDate!==date){
+   throw Error(responseDate?'來源日期 '+responseDate+'，與 '+date+' 不符':'官方回應缺少交易日期');
   }
   const rows=parseTwseDaily(payload,date);
   if(!rows)throw Error(payload.stat&&payload.stat!=='OK'?'當日報表尚未公布：'+payload.stat:'目前沒有可辨識的當日個股資料');
-  prices=rows;quoteDate=day;
+  prices={...rows,...(quoteDate===day?prices:{})};quoteDate=day;
   const dailyIndex=parseDailyIndex(payload,date);
-  if(dailyIndex){indexData=dailyIndex;indexDate=day}
+  if(dailyIndex&&indexDate!==day){indexData=dailyIndex;indexDate=day}
   renderIndex();renderWatch();renderReport();
   status.textContent='✓ 已取得 '+day+' 官方個股收盤行情，共 '+Object.keys(rows).length+' 檔。這是盤後數據，不是盤中即時報價。';
  }catch(e){
@@ -481,6 +570,7 @@ window.TobyStockCloudBridge={
 $('stkQuoteDate').textContent='尚未載入';
 restoreJournal();status();renderWatch();renderIndex();renderReport();
 loadPublishedSnapshot().finally(()=>loadQuotes());
+loadUpdateStatus();
 const taipeiHour=Number(new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Taipei',hour:'2-digit',hourCycle:'h23'}).format(new Date()));
 if(taipeiHour>=14){fetchTodayClose()}
 setInterval(status,60000);

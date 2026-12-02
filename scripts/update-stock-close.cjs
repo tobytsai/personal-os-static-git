@@ -1,332 +1,356 @@
 'use strict';
-// Public, source-dated TWSE/TPEx market data only. Never read browser user data.
+
 const fs = require('node:fs');
 const path = require('node:path');
-const {setTimeout: delay} = require('node:timers/promises');
+const {isDeepStrictEqual} = require('node:util');
+const official = require('./stock-close-sources.cjs');
+
 const ROOT = path.resolve(__dirname, '..');
-const LATEST = path.join(ROOT, 'public/data/stocks-latest.json');
-const HISTORY = path.join(ROOT, 'public/data/stocks-history');
-const today = new Intl.DateTimeFormat('sv-SE', {
-  timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'
-}).format(new Date());
-const requested = process.env.STOCK_TRADE_DATE || today;
-const ymd = requested.replace(/-/g,'');
-const sources = {
-  stocks:'https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL',
-  index:'https://openapi.twse.com.tw/v1/exchangeReport/MI_INDEX',
-  tpex:'https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes',
-  flows:'https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate='+ymd+'&type=day&response=json',
-  daily:'https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date='+ymd+'&type=ALLBUT0999&response=json'
-};
-const nap = value => String(value ?? '').trim();
-const number = value => {
-  if(value==null) return null;
-  const cleaned = nap(value).replace(/,/g,'').replace(/[−－]/g,'-');
-  if(!cleaned || /^(?:--?|—|X|N\/A|不適用)$/i.test(cleaned))return null;
-  const n = Number(cleaned);
-  return Number.isFinite(n) ? n : null;
-};
-function iso(input){
-  const v=nap(input).replace(/[.\/-]/g,'');
-  if(/^\d{7}$/.test(v))return String(Number(v.slice(0,3))+1911)+'-'+v.slice(3,5)+'-'+v.slice(5,7);
-  if(/^\d{8}$/.test(v))return v.slice(0,4)+'-'+v.slice(4,6)+'-'+v.slice(6,8);
-  return '';
-}
-async function getJSON(url){
-  let last;
-  for(let attempt=0;attempt<3;attempt++){
-    try{
-      const ctl=new AbortController();
-      const timer=setTimeout(()=>ctl.abort(),20000);
-      try{
-        const response=await fetch(url,{headers:{
-          'User-Agent':'TaiwanStockResearch/1.0 (GitHub scheduled open-data snapshot)',
-          'Accept':'application/json',
-          'Cache-Control':'no-cache'
-        },signal:ctl.signal});
-        if(!response.ok)throw Error('HTTP '+response.status);
-        return await response.json();
-      }finally{clearTimeout(timer)}
-    }catch(e){
-      last=e;
-      if(attempt<2)await delay(1200*(attempt+1));
-    }
+const DATA = 'public/data';
+const LATEST = 'stocks-latest.json';
+const STATUS = 'stocks-update-status.json';
+const TAIPEI_DATE = new Intl.DateTimeFormat('sv-SE', {timeZone: 'Asia/Taipei', dateStyle: 'short'});
+const TAIPEI_HOUR = new Intl.DateTimeFormat('en-GB', {timeZone: 'Asia/Taipei', hour: '2-digit', hourCycle: 'h23'});
+
+function defaultStocks(root) {
+  const file = fs.readFileSync(path.join(root, 'public/stock-workspace.js'), 'utf8');
+  const match = file.match(/const DEFAULTS=\[([\s\S]*?)\]\.map\(/);
+  if (!match) throw new Error('Cannot parse publicly defined default watchlist');
+  const items = [...match[1].matchAll(/\['([0-9A-Z.]+)','([^']+)','([^']+)'\]/g)]
+    .map(([, code, name, sector]) => ({code, name, sector}));
+  if (items.length < 10 || new Set(items.map(x => x.code)).size !== items.length) {
+    throw new Error('Public watchlist is incomplete or has duplicate symbols');
   }
-  throw new Error(url+' '+(last?.message||last));
-}
-function defaultStocks(){
-  const file=fs.readFileSync(path.join(ROOT,'public/stock-workspace.js'),'utf8');
-  const match=file.match(/const DEFAULTS=\[([\s\S]*?)\]\.map\(/);
-  if(!match)throw new Error('Cannot parse publicly defined default watchlist');
-  const items=[...match[1].matchAll(/\['([0-9A-Z.]+)','([^']+)','([^']+)'\]/g)]
-    .map(m=>({code:m[1],name:m[2],sector:m[3]}));
-  if(items.length<10)throw new Error('Watchlist unexpectedly short: '+items.length);
   return items;
 }
-function asQuote(raw,market){
-  const twse=market==='TWSE';
-  const code=nap(twse?raw.Code:raw.SecuritiesCompanyCode);
-  const date=iso(raw.Date);
-  const close=number(twse?raw.ClosingPrice:raw.Close);
-  const chg=number(raw.Change);
-  if(!code||!date||close===null||close<=0)return null;
-  const result={
-    Code:code,Name:nap(twse?raw.Name:raw.CompanyName),
-    Date:date,ClosingPrice:close,Change:chg,
-    OpeningPrice:number(twse?raw.OpeningPrice:raw.Open),
-    HighestPrice:number(twse?raw.HighestPrice:raw.High),
-    LowestPrice:number(twse?raw.LowestPrice:raw.Low),
-    TradeVolume:number(twse?raw.TradeVolume:raw.TradingShares),
-    TradeValue:number(twse?raw.TradeValue:raw.TransactionAmount),
-    market,source:twse?sources.stocks:sources.tpex
+
+const describe = ({value, ...status}) => status;
+const sourceSet = (...values) => [...new Set(values.filter(Boolean))];
+
+function withPrevious(result, previous, dateProperty, date) {
+  if (result.status === 'verified') return result;
+  if (previous?.[dateProperty] !== date) return result;
+  return {
+    status: 'verified', value: previous, source: previous.source,
+    lastAttempt: result.status, reason: result.reason
   };
-  if(result.TradeVolume!==null && result.TradeVolume<0)return null;
+}
+
+async function collectQuotes(get, specs, watch, previous) {
+  const records = {};
+  const failed = new Set();
+  const invalid = new Set();
+  const issues = [];
+  for (const [market, plans] of specs) {
+    const complete = watch.every(({code}) => records[code]);
+    const otherMarket = Object.values(previous?.quotes || {}).some(record => record.market === market);
+    if (complete && !otherMarket) continue;
+    const results = [];
+    for (const plan of plans) {
+      const result = await official.attempt(get, plan);
+      results.push(describe(result));
+      if (result.status !== 'verified') continue;
+      for (const code of result.value.invalid) invalid.add(code);
+      for (const [code, record] of Object.entries(result.value.records)) {
+        if (failed.has(code)) continue;
+        if (records[code]?.market && records[code].market !== market) {
+          delete records[code];
+          failed.add(code);
+          continue;
+        }
+        records[code] ??= record;
+      }
+      if (watch.every(({code}) => records[code])) break;
+    }
+    issues.push(...results.filter(result => result.status !== 'verified'));
+  }
+  return {records, conflicts: failed, invalid, issues};
+}
+
+function releaseStatus(sections) {
+  const statuses = Object.values(sections).map(item => item.status);
+  if (statuses.every(status => status === 'verified')) return 'verified';
+  return statuses.includes('source_error') ? 'source_error' : 'pending';
+}
+
+function reportClose(snapshot, watch, previous) {
+  const previousSummary = previous?.closingSummary || {};
+  const comparable = Object.values(snapshot.quotes).filter(q => q.ChangePercent != null);
+  const results = comparable.map(q => ({
+    code: q.Code, name: watch.find(s => s.code === q.Code)?.name || q.Name,
+    close: q.ClosingPrice, change: q.Change, pct: q.ChangePercent
+  }));
+  const up = results.filter(q => q.change > 0).sort((a, b) => b.pct - a.pct);
+  const down = results.filter(q => q.change < 0).sort((a, b) => a.pct - b.pct);
+  const incomparable = Object.values(snapshot.quotes).filter(q => q.ChangePercent == null).map(q => q.Code);
+  const unchanged = Object.keys(snapshot.quotes).length === Object.keys(previous?.quotes || {}).length
+    && Object.values(snapshot.quotes).every(q => {
+      const p = previous?.quotes?.[q.Code];
+      return p?.Date === q.Date && p.ClosingPrice === q.ClosingPrice
+        && p.Change === q.Change && p.TradeVolume === q.TradeVolume;
+    });
+  const {nextWatch, ...summary} = previousSummary;
+  return {
+    ...summary, ...(unchanged && nextWatch ? {nextWatch} : {}),
+    tradeDate: snapshot.tradeDate,
+    indexClose: snapshot.index?.['收盤指數'] ?? null,
+    indexChange: snapshot.index?.['漲跌點數'] ?? null,
+    indexChangePct: snapshot.index?.['漲跌百分比'] ?? null,
+    tpexIndexClose: snapshot.tpexIndex?.['收盤指數'] ?? null,
+    tpexIndexChange: snapshot.tpexIndex?.['漲跌點數'] ?? null,
+    tpexIndexChangePct: snapshot.tpexIndex?.['漲跌百分比'] ?? null,
+    watchlistUp: up.length, watchlistDown: down.length, watchlistFlat: results.length - up.length - down.length,
+    watchlistChangeNotComparable: incomparable.length, watchlistChangeNotComparableCodes: incomparable,
+    topGainers: up.slice(0, 5), topDecliners: down.slice(0, 5),
+    institutionalNetTWD: snapshot.institutional?.total ?? null
+  };
+}
+
+async function collect({date, now, watch, previous, get: transport}) {
+  const urls = official.sourceUrls(date);
+  const get = official.client(transport);
+  const statuses = ['quotes', 'weightedIndex', 'otcIndex', 'flowsRegular', 'flowsIncludingBlockTrades', 'announcements'];
+  const skipped = (status, reason, source) => ({
+    report: {date, status, reason, ...(source ? {source} : {}), quoteCount: 0, watchlistCount: watch.length,
+      sections: Object.fromEntries(statuses.map(key => [key, {status, reason}]))},
+    snapshot: null
+  });
+  const weekday = new Date(date + 'T00:00:00Z').getUTCDay();
+  if (weekday === 0 || weekday === 6) return skipped('non_trading_day', 'weekend');
+
+  const dayPlan = official.first(get, [
+    [urls.calendar, body => official.calendar(body, date)],
+    [urls.calendarHtml, body => {
+      const report = official.htmlReport(body);
+      return official.calendar({...report.tables[0], stat: 'OK'}, date);
+    }, 'html']
+  ]);
+  // On a weekday before the post-close reporting window, retain yesterday's prices.
+  if (date === TAIPEI_DATE.format(now) && Number(TAIPEI_HOUR.format(now)) < 14) {
+    const day = await dayPlan;
+    if (day.value?.closed) return skipped('non_trading_day', day.value.description, day.source);
+    return skipped('pending', 'before_post_close');
+  }
+
+  const listedReport = (body, url) => official.quotes.reportQuotes(body, date, 'TWSE', watch, url);
+  const batch = [
+    ['TWSE', [
+      [urls.listedDaily, listedReport],
+      [urls.listedHtml, (body, url) => listedReport(official.htmlReport(body), url), 'html'],
+      [urls.listedQuotes, (body, url) => official.quotes.openQuotes(body, date, 'TWSE', watch, url)]
+    ]],
+    ['TPEx', [
+      [urls.otcQuotes, (body, url) => official.quotes.openQuotes(body, date, 'TPEx', watch, url)],
+      [urls.otcDaily, (body, url) => official.quotes.reportQuotes(body, date, 'TPEx', watch, url)]
+    ]]
+  ];
+  const listedIndex = (body, url) => official.reportIndex(body, date, 'TWSE', url);
+  const indexPlan = official.first(get, [
+    [urls.listedDaily, listedIndex],
+    [urls.listedHtml, (body, url) => listedIndex(official.htmlReport(body), url), 'html'],
+    [urls.listedIndex, (body, url) => official.openIndex(body, date, 'TWSE', url)]
+  ]);
+  const otcPlan = official.first(get, [
+    [urls.otcIndex, (body, url) => official.reportIndex(body, date, 'TPEx', url)],
+    [urls.otcIndexOpen, (body, url) => official.openIndex(body, date, 'TPEx', url)]
+  ]);
+  const flowPlan = Promise.all([
+    [urls.flowRwd, 'json'], [urls.flowRwdFull, 'json'], [urls.flowHtmlRegular, 'html'], [urls.flowHtmlFull, 'html']
+  ].map(([url, format]) => official.attempt(get, [url, (body, source) =>
+    official.flows(format === 'html' ? official.htmlReport(body) : body, date, source), format])));
+  const [day, quoteResult, rawIndex, rawOtc, allFlows] = await Promise.all([
+    dayPlan, collectQuotes(get, batch, watch, previous), indexPlan, otcPlan, flowPlan
+  ]);
+  if (day.value?.closed) {
+    if (Object.keys(quoteResult.records).length || rawIndex.status === 'verified') {
+      throw new Error('Official calendar contradicts dated trading records for ' + date);
+    }
+    return skipped('non_trading_day', day.value.description, day.source);
+  }
+
+  const quotes = {};
+  const noTrade = {};
+  const missing = [];
+  for (const {code} of watch) {
+    const prior = previous?.quotes?.[code];
+    const priorNoTrade = previous?.noTrade?.[code];
+    const fresh = quoteResult.records[code];
+    const retained = prior?.Date === date && prior.Code === code && prior.ClosingPrice > 0
+      && Number.isSafeInteger(prior.TradeVolume) && prior.TradeVolume >= 0 ? prior
+      : priorNoTrade?.Date === date && priorNoTrade.Code === code ? priorNoTrade : null;
+    const record = fresh || retained;
+    if (!record || quoteResult.conflicts.has(code)) {
+      missing.push(code);
+      continue;
+    }
+    if (record.status === 'no_trade') {
+      noTrade[code] = record;
+      continue;
+    }
+    quotes[code] = {
+      ...(prior?.Date === date && prior.ClosingPrice === record.ClosingPrice && prior.Change === record.Change
+        && prior.TradeVolume === record.TradeVolume ? prior : {}),
+      ...record,
+      ChangePercent: record.ChangePercent ?? (record.Change == null || record.ClosingPrice - record.Change <= 0
+        ? null : Number((100 * record.Change / (record.ClosingPrice - record.Change)).toFixed(2)))
+    };
+  }
+
+  const index = withPrevious(rawIndex, previous?.index, '日期', date);
+  const otc = withPrevious(rawOtc, previous?.tpexIndex, '日期', date);
+  const flowScope = (included, old) => {
+    const records = allFlows.filter(s => s.value?.includesBlockTrades === included);
+    if (records.length) {
+      const {value: first} = records[0];
+      const net = ['foreign', 'trust', 'dealerSelf', 'dealerHedge', 'total'];
+      const conflict = records.some(({value}) => net.some(key => value[key] !== first[key]));
+      return withPrevious(conflict
+        ? {status: 'source_error', reason: 'conflicting_same_scope_flows'} : records[0], old, 'date', date);
+    }
+    const issue = allFlows.some(s => s.status === 'verified')
+      ? {status: 'pending', reason: 'flow_scope_not_present'} : official.failure(allFlows);
+    return withPrevious(issue, old, 'date', date);
+  };
+  // Version-one historical records included human-verified scope-specific fields.
+  const regular = flowScope(false, previous?.institutionalRegularSession);
+  const full = flowScope(true, previous?.institutionalIncludingBlockTrades);
+
+  const byMarket = {'TWSE': new Set(), 'TPEx': new Set()};
+  for (const record of [...Object.values(quotes), ...Object.values(noTrade)]) byMarket[record.market]?.add(record.Code);
+  const annUrls = {TWSE: urls.listedAnnouncements, TPEx: urls.otcAnnouncements};
+  const needed = Object.entries(byMarket).filter(([, codes]) => codes.size || missing.length);
+  const annSets = await Promise.all(needed.map(async ([market, codes]) => {
+    const filter = new Set([...codes, ...missing]);
+    const result = await official.attempt(get, [annUrls[market], (body, url) => official.materialInfo(body, date, market, filter, url)]);
+    return [market, result.value?.complete === false ? {...result, status: 'pending', reason: 'mixed_announcement_dates'} : result];
+  }));
+  const previousAnnouncements = previous?.closingSummary?.companyAnnouncements;
+  const mergedAnnouncements = new Map();
+  for (const item of [...(previousAnnouncements?.items || []), ...annSets.flatMap(([, r]) => r.value?.items || [])]) {
+    if (item.date === date && watch.some(s => s.code === item.code)) {
+      mergedAnnouncements.set([item.code, item.time, item.title].join('|'), item);
+    }
+  }
+  const annItems = [...mergedAnnouncements.values()].sort((a, b) => a.time.localeCompare(b.time) || a.code.localeCompare(b.code));
+  const annMarkets = Object.fromEntries(annSets.map(([market, result]) => {
+    const prior = previousAnnouncements?.coverage?.[market];
+    return [market, result.status !== 'verified' && previousAnnouncements?.date === date && prior?.status === 'verified'
+      ? {...prior, lastAttempt: result.status, reason: result.reason}
+      : describe(result)];
+  }));
+  const annStatus = releaseStatus({...annMarkets, ...(missing.length ? {unresolvedMarket: {status: 'pending'}} : {})});
+  const announcements = {
+    date, status: annStatus, coverage: annMarkets, items: annItems,
+    asOf: now.toISOString(),
+    mopsHistory: urls.mopsHistory
+  };
+  if (previousAnnouncements?.priorDateItems) announcements.priorDateItems = previousAnnouncements.priorDateItems;
+  const priorNote = previousAnnouncements?.priorVerificationNote || previousAnnouncements?.note;
+  if (priorNote) announcements.priorVerificationNote = priorNote;
+  if (previousAnnouncements && isDeepStrictEqual({...announcements, asOf: undefined}, {...previousAnnouncements, asOf: undefined})) {
+    announcements.asOf = previousAnnouncements.asOf;
+  }
+
+  const invalidMissing = missing.filter(code => quoteResult.invalid.has(code) || quoteResult.conflicts.has(code));
+  const quoteIssue = official.failure(quoteResult.issues);
+  const retainedCount = [...Object.keys(quotes), ...Object.keys(noTrade)]
+    .filter(code => !quoteResult.records[code]).length;
+  const sections = {
+    quotes: {status: missing.length ? (invalidMissing.length ? 'source_error' : quoteIssue.status) : 'verified',
+      ...(missing.length ? {reason: invalidMissing.length ? 'invalid_or_conflicting_quotes' : quoteIssue.reason} : {}),
+      sources: sourceSet(...Object.values(quotes).map(q => q.source), ...Object.values(noTrade).map(q => q.source)),
+      missingCodes: missing, invalidCodes: invalidMissing, noTradeCodes: Object.keys(noTrade), retainedCount,
+      ...(retainedCount && !missing.length ? {lastAttempt: quoteIssue.status, reason: 'retained_same_date_quotes'} : {})},
+    weightedIndex: describe(index), otcIndex: describe(otc), flowsRegular: describe(regular),
+    flowsIncludingBlockTrades: describe(full),
+    announcements: {status: annStatus, coverage: annMarkets, count: annItems.length, source: urls.mopsHistory}
+  };
+  const report = {date, status: releaseStatus(sections), quoteCount: Object.keys(quotes).length, watchlistCount: watch.length,
+    sections, calendar: describe(day)};
+  if (!report.quoteCount || missing.length) return {report, snapshot: null};
+
+  const snapshot = {
+    ...previous,
+    version: 1, tradeDate: date, generatedAt: now.toISOString(), marketStatus: 'closed', quoteSourceDate: date,
+    watchlistCount: watch.length, quoteCount: report.quoteCount, missingCodes: missing, quotes, noTrade,
+    index: index.value ?? null, tpexIndex: otc.value ?? null,
+    institutional: full.value ?? regular.value ?? null,
+    institutionalRegularSession: regular.value ?? null, institutionalIncludingBlockTrades: full.value ?? null,
+    sources: {...previous?.sources, stocks: sections.quotes.sources[0], index: index.source,
+      tpex: urls.otcQuotes, flows: (full.value ?? regular.value)?.source, daily: urls.listedDaily,
+      flowsRegular: regular.source, tpexIndex: otc.source, announcements: urls.listedAnnouncements},
+    dataQuality: report
+  };
+  snapshot.closingSummary = {...reportClose(snapshot, watch, previous), companyAnnouncements: announcements};
+  return {report, snapshot};
+}
+
+function readJson(file) {
+  return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
+}
+
+function writeChanged(file, next, old) {
+  const stripRunTime = value => value && Object.fromEntries(Object.entries(value).filter(([key]) => key !== 'generatedAt'));
+  const serializable = JSON.parse(JSON.stringify(next));
+  if (isDeepStrictEqual(stripRunTime(serializable), stripRunTime(old))) return false;
+  fs.mkdirSync(path.dirname(file), {recursive: true});
+  const temp = file + '.' + process.pid + '.tmp';
+  try {
+    fs.writeFileSync(temp, JSON.stringify(serializable, null, 2) + '\n', {flag: 'wx'});
+    fs.renameSync(temp, file);
+  } finally {
+    if (fs.existsSync(temp)) fs.unlinkSync(temp);
+  }
+  return true;
+}
+
+async function run({root = ROOT, now = new Date(), date, previousDay = false, dryRun = false, get} = {}) {
+  const today = TAIPEI_DATE.format(now);
+  const offset = new Date(today + 'T00:00:00Z').getUTCDay() === 1 ? 3 : 1;
+  const previousTradingCandidate = TAIPEI_DATE.format(new Date(+now - offset * 86_400_000));
+  const data = path.join(root, DATA);
+  const latestFile = path.join(data, LATEST);
+  const latest = readJson(latestFile);
+  const requested = date || (previousDay ? previousTradingCandidate : today);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(requested) || official.iso(requested) !== requested || requested > today) {
+    throw new Error('Invalid requested trading date: ' + requested);
+  }
+  const historyFile = path.join(data, 'stocks-history', requested + '.json');
+  const historical = readJson(historyFile);
+  const previous = historical?.tradeDate === requested ? historical : latest?.tradeDate === requested ? latest : null;
+  const result = await collect({date: requested, now, watch: defaultStocks(root), previous, get});
+  if (dryRun) return result;
+
+  if (result.snapshot) {
+    // Prepare the dated file before the latest pointer. Git publishes all
+    // changed files in the same commit. Manual backfills cannot roll latest back.
+    writeChanged(historyFile, result.snapshot, historical);
+    if (!latest?.tradeDate || latest.tradeDate <= requested) writeChanged(latestFile, result.snapshot, latest);
+  }
+  const statusFile = path.join(data, STATUS);
+  const oldStatus = readJson(statusFile);
+  if ((!oldStatus?.date || oldStatus.date <= requested) && (!latest?.tradeDate || latest.tradeDate <= requested)) {
+    writeChanged(statusFile, result.report, oldStatus);
+  }
   return result;
 }
 
-const clean = v=>nap(v).replace(/<[^>]+>/g,'').replace(/&nbsp;/gi,' ').trim();
-function parseDailyReport(report,watch){
-  if(report?.stat!=='OK'||!Array.isArray(report.tables))return {};
-  if(report.date&&iso(report.date)!==requested){
-    console.warn('Requested daily report returned different date: '+report.date);
-    return {};
-  }
-  const wanted=new Set(watch.map(x=>x.code));
-  const table=report.tables.find(t=>Array.isArray(t.fields)&&Array.isArray(t.data)
-    &&t.fields.includes('證券代號')&&t.fields.includes('收盤價')&&t.fields.includes('成交股數'));
-  if(!table)return {};
-  const getIndex=n=>table.fields.indexOf(n);
-  const col={
-    code:getIndex('證券代號'),name:getIndex('證券名稱'),
-    vol:getIndex('成交股數'),val:getIndex('成交金額'),
-    open:getIndex('開盤價'),high:getIndex('最高價'),low:getIndex('最低價'),
-    close:getIndex('收盤價'),chg:getIndex('漲跌價差')
-  };
-  const sign=table.fields.findIndex(x=>x.includes('漲跌(')||x.includes('漲跌(＋')||x.includes('漲跌(+'));
-  const out={};
-  for(const cells of table.data){
-    if(!Array.isArray(cells))continue;
-    const code=clean(cells[col.code]);
-    if(!wanted.has(code))continue;
-    const raw=n=>col[n]<0?'':clean(cells[col[n]]);
-    let delta=number(raw('chg'));
-    if(delta!==null&&sign>=0){
-      const direction=clean(cells[sign]);
-      if(/-|\u2212|▼|▽|跌/.test(direction))delta=-Math.abs(delta);
-      else if(/\+|▲|△|漲/.test(direction))delta=Math.abs(delta);
-      else if(/X|不比價/.test(direction))delta=null;
+if (require.main === module) {
+  run({date: process.env.STOCK_TRADE_DATE, previousDay: process.argv.includes('--previous-close'),
+    dryRun: process.argv.includes('--dry-run')}).then(({report, snapshot}) => {
+    console.log(JSON.stringify(report, null, 2));
+    const output = process.env.GITHUB_OUTPUT;
+    if (output) fs.appendFileSync(output, 'trade_date=' + report.date + '\n');
+    const summary = process.env.GITHUB_STEP_SUMMARY;
+    if (summary) fs.appendFileSync(summary, '### Stock close: ' + report.date + ' (' + report.status + ')\n\n'
+      + Object.entries(report.sections).map(([key, s]) => '- ' + key + ': ' + s.status + (s.reason ? ' (' + s.reason + ')' : '')).join('\n') + '\n');
+    if (process.argv.includes('--dry-run') && snapshot) {
+      console.log(JSON.stringify({index: snapshot.index, tpexIndex: snapshot.tpexIndex,
+        institutionalRegularSession: snapshot.institutionalRegularSession,
+        institutionalIncludingBlockTrades: snapshot.institutionalIncludingBlockTrades,
+        announcements: snapshot.closingSummary.companyAnnouncements.items}, null, 2));
     }
-    const close=number(raw('close'));
-    if(close===null||close<=0)continue;
-    out[code]={
-      Code:code,Name:raw('name'),Date:requested,ClosingPrice:close,Change:delta,
-      OpeningPrice:number(raw('open')),HighestPrice:number(raw('high')),
-      LowestPrice:number(raw('low')),TradeVolume:number(raw('vol')),
-      TradeValue:number(raw('val')),market:'TWSE',source:sources.daily
-    };
-  }
-  return out;
-}
-function parseDailyIndex(report){
-  if(report?.stat!=='OK'||!Array.isArray(report.tables))return null;
-  if(report.date&&iso(report.date)!==requested)return null;
-  for(const t of report.tables){
-    if(!Array.isArray(t.fields)||!Array.isArray(t.data))continue;
-    const name=t.fields.indexOf('指數');
-    const close=t.fields.indexOf('收盤指數');
-    const percent=t.fields.findIndex(x=>x.includes('漲跌百分比'));
-    if(name<0||close<0||percent<0)continue;
-    const row=t.data.find(c=>Array.isArray(c)&&clean(c[name])==='發行量加權股價指數');
-    if(!row)continue;
-    const value=number(clean(row[close]));
-    const p=number(clean(row[percent]));
-    if(value===null||p===null)continue;
-    const sign=t.fields.findIndex(x=>x==='漲跌'||x.includes('漲跌('));
-    const direction=sign>=0?clean(row[sign]):'';
-    // Prefer explicit direction; when missing, keep the percentage sign.
-    // Without this fallback a negative signed percentage was reported as a rise.
-    const deltaSign=/-|\u2212|▼|跌/.test(direction)?-1:
-      /\+|▲|漲/.test(direction)?1:(p<0?-1:1);
-    const pointsCol=t.fields.indexOf('漲跌點數');
-    return {'日期':requested,'指數':'發行量加權股價指數',
-      '收盤指數':value,'漲跌百分比':deltaSign*Math.abs(p),
-      '漲跌點數':pointsCol>=0?deltaSign*Math.abs(number(clean(row[pointsCol]))||0):null,
-      source:sources.daily};
-  }
-  return null;
+  }).catch(error => {console.error(error.stack || error); process.exitCode = 1;});
 }
 
-function indexRow(rows){
-  if(!Array.isArray(rows))return null;
-  const row=rows.find(x=>nap(x['指數'])==='發行量加權股價指數');
-  if(!row||iso(row['日期'])!==requested)return null;
-  const close=number(row['收盤指數']);
-  if(close===null)return null;
-  const plusminus=nap(row['漲跌']);
-  // OpenAPI may use U+2212 / full-width minus, not ASCII '-'.
-  const negative=/[-−－▼跌]/.test(plusminus) ||
-    (!/[+＋▲漲]/.test(plusminus)&&number(row['漲跌百分比'])<0);
-  const points=Math.abs(number(row['漲跌點數'])??0)*(negative?-1:1);
-  const percent=Math.abs(number(row['漲跌百分比'])??0)*(negative?-1:1);
-  return {
-    '日期':requested,'指數':'發行量加權股價指數',
-    '收盤指數':close,'漲跌點數':points,'漲跌百分比':percent,
-    source:sources.index
-  };
-}
-function flowsFromOfficial(report){
-  if(report?.stat!=='OK'||!Array.isArray(report.data)||!Array.isArray(report.fields))return null;
-  if(report.date&&iso(report.date)!==requested)return null;
-  const fields=report.fields.map(nap);
-  let label=fields.findIndex(x=>/單位名稱|單位/.test(x));
-  let net=fields.findIndex(x=>/買賣差額/.test(x));
-  if(label<0)label=0;
-  if(net<0)net=fields.length-1;
-  const totals={foreign:null,trust:null,dealerSelf:null,dealerHedge:null,total:null};
-  for(const row of report.data){
-    if(!Array.isArray(row))continue;
-    const name=nap(row[label]);
-    const value=number(row[net]);
-    if(value===null)continue;
-    if(name.startsWith('外資及陸資'))totals.foreign=value;
-    else if(/^投信/.test(name))totals.trust=value;
-    else if(/自營商/.test(name)&&/自行買賣/.test(name))totals.dealerSelf=value;
-    else if(/自營商/.test(name)&&/避險/.test(name))totals.dealerHedge=value;
-    else if(/^合計/.test(name))totals.total=value;
-  }
-  if(totals.total===null||totals.foreign===null)return null;
-  // When all institutional subcategories are present, reject internally
-  // inconsistent totals rather than publishing misleading net flows.
-  const parts=[totals.foreign,totals.trust,totals.dealerSelf,totals.dealerHedge];
-  if(parts.every(Number.isFinite)){
-    const subtotal=parts.reduce((a,b)=>a+b,0);
-    if(Math.abs(subtotal-totals.total)>5_000_000){
-      console.warn('Official institutional components disagree with total, leaving flows missing.');
-      return null;
-    }
-  }
-  return {date:requested,unit:'TWD',...totals,source:sources.flows};
-}
-async function main(){
-  if(!/^\d{4}-\d{2}-\d{2}$/.test(requested)||requested>today)throw new Error('Invalid future date '+requested);
-  const watch=defaultStocks();
-  const query=await Promise.allSettled([
-    getJSON(sources.stocks),getJSON(sources.index),getJSON(sources.tpex),getJSON(sources.flows),
-    getJSON(sources.daily)
-  ]);
-  for(let i=0;i<query.length;i++)
-    if(query[i].status==='rejected')console.warn('Source unavailable:',Object.keys(sources)[i],String(query[i].reason));
-  const listed=query[0].status==='fulfilled'?query[0].value:[];
-  const otc=query[2].status==='fulfilled'?query[2].value:[];
-  const daily=query[4].status==='fulfilled'?query[4].value:null;
-  console.log('Official source dates:', JSON.stringify({
-    request:requested,
-    twse:iso(Array.isArray(listed)?listed.find(x=>x?.Date)?.Date:''),
-    index:iso(query[1].status==='fulfilled'&&Array.isArray(query[1].value)?query[1].value.find(x=>x?.['日期'])?.['日期']:''),
-    tpex:iso(Array.isArray(otc)?otc.find(x=>x?.Date)?.Date:''),
-    datedReport:daily?.stat||'no response',
-    datedDate:daily?.date||null
-  }));
-  const quotes={};
-  for(const [rows,market] of [[listed,'TWSE'],[otc,'TPEx']]){
-    if(!Array.isArray(rows))continue;
-    for(const raw of rows){
-      if(!watch.some(s=>s.code===nap(market==='TWSE'?raw.Code:raw.SecuritiesCompanyCode)))continue;
-      const q=asQuote(raw,market);
-      if(q&&q.Date===requested)quotes[q.Code]=q;
-    }
-  }
-  const sameDayListed=parseDailyReport(daily,watch);
-  for(const [code,record] of Object.entries(sameDayListed))quotes[code]=record;
-  const count=Object.keys(quotes).length;
-  if(count===0){
-    console.log('No verified quotes for '+requested+'; existing site data unchanged.');
-    return;
-  }
-  if(count<Math.ceil(watch.length*.65)) {
-    throw Error('Only '+count+' of '+watch.length+' quotes verified. Refusing incomplete publication.');
-  }
-  const index=parseDailyIndex(daily)||(query[1].status==='fulfilled'?indexRow(query[1].value):null);
-  const flows=query[3].status==='fulfilled'?flowsFromOfficial(query[3].value):null;
-  if(!index&&daily?.tables){
-    console.log('Index schema diagnostic', JSON.stringify(daily.tables.slice(0,12).map(t=>({
-      title:t.title||'',fields:(t.fields||[]).slice(0,14),
-      first:(t.data||[])[0]?.slice(0,12)
-    }))).slice(0,12000));
-  }
-  if(!flows&&query[3].status==='fulfilled'){
-    const obj=query[3].value;
-    console.log('Institutional schema diagnostic',JSON.stringify({
-      stat:obj?.stat,date:obj?.date,title:obj?.title,
-      fields:obj?.fields,head:obj?.data?.slice(0,7)
-    }).slice(0,6000));
-  }
-  const old=fs.existsSync(LATEST)?JSON.parse(fs.readFileSync(LATEST,'utf8')):null;
-  if(old?.tradeDate>requested) {
-    console.log('Repository has newer quote date '+old.tradeDate+'; refusing overwrite.');
-    return;
-  }
-  const missing=watch.filter(s=>!quotes[s.code]).map(s=>s.code);
-  const snapshot={
-    version:1,tradeDate:requested,generatedAt:new Date().toISOString(),
-    marketStatus:'closed',quoteSourceDate:requested,
-    watchlistCount:watch.length,quoteCount:count,missingCodes:missing,
-    quotes,index,institutional:flows,sources
-  };
-  if(old?.tradeDate===requested){
-    // Keep verified same-day fields if a source is temporarily inaccessible.
-    snapshot.index ||= old.index;
-    snapshot.institutional ||= old.institutional;
-    for(const [code,q] of Object.entries(old.quotes||{}))
-      if(!snapshot.quotes[code])snapshot.quotes[code]=q;
-    snapshot.quoteCount=Object.keys(snapshot.quotes).length;
-    snapshot.missingCodes=watch.filter(s=>!snapshot.quotes[s.code]).map(s=>s.code);
-    // Keep previously verified same-day annotations (computed percentages,
-    // ex-dividend disclosures, and editorial closing summary) only if the
-    // official quotes themselves have not changed. A correction to a price,
-    // change or volume must NOT retain stale editorial results.
-    const stableQuotes=Object.entries(snapshot.quotes).every(([code,q])=>{
-      const p=old.quotes?.[code];
-      return p&&p.Date===q.Date&&p.ClosingPrice===q.ClosingPrice
-        &&p.Change===q.Change&&p.TradeVolume===q.TradeVolume;
-    });
-    if(stableQuotes){
-      for(const [code,q] of Object.entries(snapshot.quotes)){
-        const saved=old.quotes[code];
-        if(Object.prototype.hasOwnProperty.call(saved,'ChangePercent'))
-          q.ChangePercent=saved.ChangePercent;
-        if(saved.changePercentBasis)q.changePercentBasis=saved.changePercentBasis;
-        if(saved.corporateAction)q.corporateAction=saved.corporateAction;
-      }
-      if(old.closingSummary) {
-        snapshot.closingSummary={
-          ...old.closingSummary,
-          indexClose:snapshot.index?.['收盤指數']??null,
-          indexChange:snapshot.index?.['漲跌點數']??null,
-          indexChangePct:snapshot.index?.['漲跌百分比']??null,
-          institutionalNetTWD:snapshot.institutional?.total??null
-        };
-      }
-    }
-    // Data can be revised later on the same trading day (notably the official
-    // institutional 19:40 report). Do not skip merely because field count is equal.
-    // Compare verified values while ignoring the run timestamp.
-    const comparable=x=>JSON.stringify({
-      tradeDate:x.tradeDate,quotes:x.quotes,index:x.index,
-      institutional:x.institutional,missingCodes:x.missingCodes
-    });
-    if(comparable(snapshot)===comparable(old)){
-      console.log('No new or revised official values for '+requested+'; unchanged.');
-      return;
-    }
-  }
-  fs.mkdirSync(HISTORY,{recursive:true});
-  fs.writeFileSync(LATEST,JSON.stringify(snapshot,null,2)+'\n');
-  fs.writeFileSync(path.join(HISTORY,requested+'.json'),JSON.stringify(snapshot,null,2)+'\n');
-  console.log('SAVED '+requested+
-    ' observed '+count+'/'+watch.length+
-    ' index '+Boolean(snapshot.index)+' institutional '+Boolean(snapshot.institutional));
-  for(const [code,x] of Object.entries(snapshot.quotes))
-    console.log(code+' '+x.Name+' close '+x.ClosingPrice+' change '+x.Change+' volume '+x.TradeVolume);
-}
-main().catch(e=>{console.error(e.stack||e);process.exitCode=1;});
+module.exports = {collect, run};
