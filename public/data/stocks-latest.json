@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tradeDate": "2026-12-04",
-  "generatedAt": "2026-12-04T11:52:41Z",
+  "generatedAt": "2026-12-05T11:54:28Z",
   "marketStatus": "closed",
   "quoteSourceDate": "2026-12-04",
   "watchlistCount": 16,
@@ -277,12 +277,13 @@
     "date": "2026-12-04",
     "unit": "TWD",
     "foreign": -41218359239,
-    "trust": 4992624084,
+    "trust": 7405251221,
     "dealerSelf": -2745860765,
     "dealerHedge": -2175417321,
-    "total": -41147013241,
+    "total": -38734386104,
     "source": "https://www.twse.com.tw/fund/BFI82U?dayDate=&response=html",
-    "scope": "excludes_block_trades"
+    "scope": "includes_block_trades",
+    "verificationNote": "2026-12-05 retrieved official report for 2026-12-04; note 6 explicitly includes regular, odd-lot, after-hours fixed-price and block trades; excludes auctions and tenders"
   },
   "sources": {
     "stocks": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
@@ -348,12 +349,33 @@
         "pct": -2.83
       }
     ],
-    "institutionalNetTWD": -41147013241,
+    "institutionalNetTWD": -38734386104,
     "nextTradingDay": "2026-12-07",
-    "nextWatch": "12/5–6週末休市；12/4台灣時間21:30美國11月就業報告（BLS官方日程 https://www.bls.gov/schedule/2026/12_sched_list.htm）；12/7觀察記憶體與AI權值股量價及法人資金變化。",
+    "nextWatch": "12/5–6週末休市；12/7觀察記憶體與AI權值股量價、外資資金流向及緯創與鴻海最新資本支出公告。僅供市場研究。",
     "companyAnnouncements": {
-      "status": "trade_date_not_verified",
-      "items": [],
+      "status": "verified_official_daily_export",
+      "items": [
+        {
+          "code": "3231",
+          "name": "緯創",
+          "date": "2026-12-04",
+          "time": "16:03:29",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "補充建築物改良與機器設備交易相對人",
+          "summary": "原公告日期10月12日；非關係人聖暉工程科技一年內累計交易新台幣1,076,869,000元；公司稱對財務業務無影響。",
+          "clause": "20"
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "date": "2026-12-04",
+          "time": "17:19:08",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "取得廠房使用權資產",
+          "summary": "桃園龜山廠房7,486.69坪，使用權資產386,901,925元，5年含稅租金425,357,124元；供營運需求，並非購地。",
+          "clause": "20"
+        }
+      ],
       "priorDateItems": [
         {
           "code": "2609",
@@ -396,7 +418,7 @@
           "clause": "12"
         }
       ],
-      "note": "TWSE OpenAPI出表1151204，16個代號逐一查核，以上4筆發言日1151203。MOPS查詢轉錯誤頁，12/4當日重訊未核實。"
+      "note": "2026-12-05 TWSE OpenAPI出表1151205，逐一查找16個觀察代號，取得2筆發言日1151204重訊；保留12/3前次公告。涵蓋本次官方出表，非全天MOPS獨立覆核。"
     },
     "companyNews": [],
     "upcomingRegulatoryEvents": [],
@@ -406,8 +428,41 @@
   },
   "dataQuality": {
     "tpexIndex": "official_endpoint_unavailable",
-    "institutionalIncludingBlockTrades": "not_verified",
-    "companyAnnouncements": "trade_date_not_verified",
+    "institutionalIncludingBlockTrades": "verified_official_report",
+    "companyAnnouncements": "verified_official_daily_export",
     "quoteValidation": "all 16 official close minus change matches previous snapshot; official HTML report date verified"
+  },
+  "institutionalRegularSession": {
+    "date": "2026-12-04",
+    "unit": "TWD",
+    "foreign": -41218359239,
+    "trust": 4992624084,
+    "dealerSelf": -2745860765,
+    "dealerHedge": -2175417321,
+    "total": -41147013241,
+    "source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=&response=html",
+    "scope": "excludes_block_trades",
+    "verificationNote": "2026-12-04 prior verified snapshot; indexed report matched figures on 2026-12-05, live endpoint now serves inclusive scope"
+  },
+  "institutionalIncludingBlockTrades": {
+    "date": "2026-12-04",
+    "unit": "TWD",
+    "foreign": -41218359239,
+    "trust": 7405251221,
+    "dealerSelf": -2745860765,
+    "dealerHedge": -2175417321,
+    "total": -38734386104,
+    "source": "https://www.twse.com.tw/fund/BFI82U?dayDate=&response=html",
+    "scope": "includes_block_trades",
+    "verificationNote": "2026-12-05 retrieved official report for 2026-12-04; note 6 explicitly includes regular, odd-lot, after-hours fixed-price and block trades; excludes auctions and tenders"
+  },
+  "marketTurnover": {
+    "date": "2026-12-04",
+    "unit": "TWD",
+    "value": 883371748830,
+    "volumeShares": 10774189769,
+    "tradeCount": 4398910,
+    "scope": "includes_block_trades",
+    "source": "https://www.twse.com.tw/zh/trading/historical/fmtqik.html"
   }
 }
