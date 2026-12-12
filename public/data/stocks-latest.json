@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tradeDate": "2026-12-11",
-  "generatedAt": "2026-12-11T11:26:43Z",
+  "generatedAt": "2026-12-12T11:44:13Z",
   "marketStatus": "closed",
   "quoteSourceDate": "2026-12-11",
   "watchlistCount": 16,
@@ -277,18 +277,18 @@
     "date": "2026-12-11",
     "unit": "TWD",
     "foreign": -50187919204,
-    "trust": -9752006603,
+    "trust": -9715877066,
     "dealerSelf": -7577655137,
     "dealerHedge": -3272198929,
-    "total": -70789779873,
-    "source": "https://www.twse.com.tw/fund/BFI82U?dayDate=&response=html",
-    "scope": "excludes_block_trades",
-    "verificationNote": "TWSE 115/12/11 note 6 excludes block trades, auctions and tenders."
+    "total": -70753650336,
+    "source": "https://www.twse.com.tw/fund/BFI82U?response=html&type=day",
+    "scope": "includes_block_trades",
+    "verificationNote": "TWSE 115/12/11 note 6 includes regular, odd-lot, after-hours fixed-price and block trades; excludes auctions and tenders. Verified 2026-12-12."
   },
   "sources": {
     "stocks": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
     "index": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
-    "tpex": "https://www.tpex.org.tw/openapi/v1/tpex_index",
+    "tpex": "https://www.tpex.org.tw/www/zh-tw/afterTrading/indexSummary?date=&response=html",
     "flows": "https://www.twse.com.tw/fund/BFI82U?dayDate=&response=html",
     "daily": "https://www.twse.com.tw/exchangeReport/FMTQIK?response=html",
     "announcements": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
@@ -341,12 +341,24 @@
         "pct": -6.77
       }
     ],
-    "institutionalNetTWD": -70789779873,
+    "institutionalNetTWD": -70753650336,
     "nextTradingDay": "2026-12-14",
     "nextWatch": "12/12–13週末休市；12/14觀察外資連續賣超、南亞科300元附近及電子股量價，12/15 21:30美國PPI。",
     "companyAnnouncements": {
-      "status": "verified_official_daily_export_prior_date_only",
-      "items": [],
+      "status": "verified_official_daily_export_trade_date",
+      "items": [
+        {
+          "code": "2324",
+          "name": "仁寶",
+          "date": "2026-12-11",
+          "time": "15:24:41",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "title": "子公司現金投資加拿大SWC",
+          "summary": "全資子公司CWH以自有資金現金投資同為全資子公司的SWC，金額7,000萬美元，供北美物聯網營運、資本支出與營運資金使用，屬關係人交易。",
+          "clause": "20",
+          "exportDate": "2026-12-12"
+        }
+      ],
       "priorDateItems": [
         {
           "code": "2330",
@@ -409,7 +421,7 @@
           "clause": "51"
         }
       ],
-      "note": "出表1151211、發言1151210；12/11 MOPS當日完整重大訊息未核實。"
+      "note": "12/12官方出表、12/11發言，16檔觀察股代碼比對取得1筆；原12/10公告保留。MOPS全天獨立覆核尚未完成。"
     },
     "companyNews": [],
     "upcomingRegulatoryEvents": [
@@ -426,15 +438,15 @@
         "source": "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
       }
     ],
-    "tpexIndexClose": null,
-    "tpexIndexChange": null,
-    "tpexIndexChangePct": null,
+    "tpexIndexClose": 290.7,
+    "tpexIndexChange": -19.57,
+    "tpexIndexChangePct": -6.31,
     "marketSummary": "加權週跌10.13%；上市股票45漲、1009跌、24平、7無比價；16檔觀察股全跌。"
   },
   "dataQuality": {
-    "tpexIndex": "official endpoint unavailable; third-party reference only",
-    "institutionalIncludingBlockTrades": "not verified; two official BFI82U endpoints exclude block trades",
-    "companyAnnouncements": "6 prior-day export records verified; same-day MOPS not independently verified",
+    "tpexIndex": "official TPEx dated 115/12/11 index summary verified 2026-12-12",
+    "institutionalIncludingBlockTrades": "official 115/12/11 report with note 6 includes block trades verified 2026-12-12; regular-session snapshot preserved separately",
+    "companyAnnouncements": "6 prior-day and 1 trade-date records verified via official daily export; independent full-day MOPS check unavailable",
     "quoteValidation": "16/16 official MI_INDEX signed change matches previous GitHub close, OHLC valid; exact shares",
     "marketTurnover": "FMTQIK and MI_INDEX totals agree; includes block trades; media close turnover differs, not mixed",
     "tpexInstitutional": "third-party broker reproduction only"
@@ -449,9 +461,20 @@
     "total": -70789779873,
     "source": "https://www.twse.com.tw/fund/BFI82U?dayDate=&response=html",
     "scope": "excludes_block_trades",
-    "verificationNote": "TWSE 115/12/11 note 6 excludes block trades, auctions and tenders."
+    "verificationNote": "TWSE 115/12/11 note 6 excludes block trades, auctions and tenders. Verified using 2026-12-11 official report snapshot; live endpoint may now return inclusive scope."
   },
-  "institutionalIncludingBlockTrades": null,
+  "institutionalIncludingBlockTrades": {
+    "date": "2026-12-11",
+    "unit": "TWD",
+    "foreign": -50187919204,
+    "trust": -9715877066,
+    "dealerSelf": -7577655137,
+    "dealerHedge": -3272198929,
+    "total": -70753650336,
+    "source": "https://www.twse.com.tw/fund/BFI82U?response=html&type=day",
+    "scope": "includes_block_trades",
+    "verificationNote": "TWSE 115/12/11 note 6 includes regular, odd-lot, after-hours fixed-price and block trades; excludes auctions and tenders. Verified 2026-12-12."
+  },
   "marketTurnover": {
     "date": "2026-12-11",
     "unit": "TWD",
@@ -463,7 +486,14 @@
     "verificationNote": "115/12/11 FMTQIK note 1 and MI_INDEX total agree; excludes auctions/tenders."
   },
   "marketTurnoverRegularReference": null,
-  "tpexIndex": null,
+  "tpexIndex": {
+    "date": "2026-12-11",
+    "close": 290.7,
+    "change": -19.57,
+    "changePct": -6.31,
+    "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/indexSummary?date=&response=html",
+    "verification": "official"
+  },
   "tpexIndexReference": {
     "date": "2026-12-11",
     "close": 290.7,
