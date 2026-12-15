@@ -1,0 +1,2372 @@
+{
+  "schema_version": 1,
+  "date_taipei": "2026-12-16",
+  "generated_at": "2026-12-15T19:36:56+00:00",
+  "comparison_date": "",
+  "note": "Google Trends RSS 熱搜量級是估算下限；新聞為來源排序；GitHub stars 和 HN points 不可跨榜比較。",
+  "source_status": [
+    {
+      "group": "tw",
+      "source": "Google Trends 台灣",
+      "ok": true,
+      "count": 10,
+      "error": ""
+    },
+    {
+      "group": "us",
+      "source": "Google Trends 美國",
+      "ok": true,
+      "count": 10,
+      "error": ""
+    },
+    {
+      "group": "jp",
+      "source": "Google Trends 日本",
+      "ok": true,
+      "count": 10,
+      "error": ""
+    },
+    {
+      "group": "news",
+      "source": "Google News｜台灣新聞焦點",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "group": "ai",
+      "source": "Google News｜AI 與科技",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "group": "art",
+      "source": "Google News｜藝文與設計",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "group": "community",
+      "source": "Google News｜地方創生與社造",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "group": "education",
+      "source": "Google News｜自學與教育",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    },
+    {
+      "group": "business",
+      "source": "Google News｜商業與行銷",
+      "ok": true,
+      "count": 4,
+      "error": ""
+    },
+    {
+      "group": "github",
+      "source": "GitHub Trending",
+      "ok": true,
+      "count": 11,
+      "error": ""
+    },
+    {
+      "group": "hn",
+      "source": "Hacker News 熱門討論",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    }
+  ],
+  "rankings": {
+    "tw": [
+      {
+        "id": "tw:cfecbaa118137a",
+        "title": "大樂透頭獎1.54億開出2注的最新新聞與中獎地點詳細資訊",
+        "url": "https://www.google.com/search?q=%E5%A4%A7%E6%A8%82%E9%80%8F%E9%A0%AD%E7%8D%8E1.54%E5%84%84%E9%96%8B%E5%87%BA2%E6%B3%A8%E7%9A%84%E6%9C%80%E6%96%B0%E6%96%B0%E8%81%9E%E8%88%87%E4%B8%AD%E7%8D%8E%E5%9C%B0%E9%BB%9E%E8%A9%B3%E7%B4%B0%E8%B3%87%E8%A8%8A&hl=zh-TW",
+        "published_at": "2026-12-15T17:00:00+00:00",
+        "value": "5000+",
+        "value_number": 5000,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "大樂透1.54億元獎落雙北！頭獎店家驚訝：曾在斑馬線上救斑鳩",
+            "url": "https://tw.stock.yahoo.com/news/%E5%A4%A7%E6%A8%82%E9%80%8F154%E5%84%84%E5%85%83%E7%8D%8E%E8%90%BD%E9%9B%99%E5%8C%97%EF%BC%81%E9%A0%AD%E7%8D%8E%E5%BA%97%E5%AE%B6%E9%A9%9A%E8%A8%9D%EF%BC%9A%E6%9B%BE%E5%9C%A8%E6%96%91%E9%A6%AC%E7%B7%9A%E4%B8%8A%E6%95%91%E6%96%91%E9%B3%A9-135958318.html",
+            "publisher": "Yahoo股市"
+          },
+          {
+            "title": "財神爺來敲門了！大樂透1.54億頭獎「2注中獎」 獎落2縣市",
+            "url": "https://udn.com/news/story/7266/9942241",
+            "publisher": "UDN"
+          },
+          {
+            "title": "快訊／大樂透1.54億「2注均分」 獎落新北中和、北市大同",
+            "url": "https://finance.ettoday.net/news/3289368",
+            "publisher": "ETtoday財經雲"
+          }
+        ],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:9b7a5541a130b4",
+        "title": "美股最新走勢與ai網攻風險對道瓊費半的影響",
+        "url": "https://www.google.com/search?q=%E7%BE%8E%E8%82%A1%E6%9C%80%E6%96%B0%E8%B5%B0%E5%8B%A2%E8%88%87ai%E7%B6%B2%E6%94%BB%E9%A2%A8%E9%9A%AA%E5%B0%8D%E9%81%93%E7%93%8A%E8%B2%BB%E5%8D%8A%E7%9A%84%E5%BD%B1%E9%9F%BF&hl=zh-TW",
+        "published_at": "2026-12-15T15:40:00+00:00",
+        "value": "5000+",
+        "value_number": 5000,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "【盤前】AI投資疑慮費半重挫3%！台指夜盤殺474點 台股反彈恐中斷",
+            "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-ai%E6%8A%95%E8%B3%87%E7%96%91%E6%85%AE%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB3-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%AE%BA474%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E6%81%90%E4%B8%AD%E6%96%B7-222000193.html",
+            "publisher": "Yahoo新聞"
+          },
+          {
+            "title": "《美股》輝達摔1年半低、費半挫 耶誕行情恐落空-新聞內容-基金",
+            "url": "https://www.moneydj.com/funddj/ya/yp050000.djhtm?a=DE29E88A-D2FE-41EF-97F8-03E76A9E836E",
+            "publisher": "MoneyDJ"
+          },
+          {
+            "title": "【美股夜盤】美股重摔收黑 夜盤小幅回穩",
+            "url": "https://inews.setn.com/news/1955904",
+            "publisher": "三立新聞"
+          }
+        ],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:54fe03a58de74c",
+        "title": "紐約地鐵華裔廚師命案最新畫面與檢方起訴主嫌的相關進展",
+        "url": "https://www.google.com/search?q=%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E5%91%BD%E6%A1%88%E6%9C%80%E6%96%B0%E7%95%AB%E9%9D%A2%E8%88%87%E6%AA%A2%E6%96%B9%E8%B5%B7%E8%A8%B4%E4%B8%BB%E5%AB%8C%E7%9A%84%E7%9B%B8%E9%97%9C%E9%80%B2%E5%B1%95&hl=zh-TW",
+        "published_at": "2026-12-15T15:10:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends TW",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:3b96fad4a5b3e9",
+        "title": "復仇者",
+        "url": "https://www.google.com/search?q=%E5%BE%A9%E4%BB%87%E8%80%85&hl=zh-TW",
+        "published_at": "2026-12-15T16:10:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:fbc44f40cd94f2",
+        "title": "doomsday",
+        "url": "https://www.google.com/search?q=doomsday&hl=zh-TW",
+        "published_at": "2026-12-15T16:00:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "AVENGERS: DOOMSDAY and DUNE: PART THREE Combine for More Than $100 Million in Global Advance Ticket Sales at AMC Theatres and ODEON Cinemas, an All-Time Company Record",
+            "url": "https://investor.amctheatres.com/news-events/press-releases/detail/448/avengers-doomsday-and-dune-part-three-combine-for-more-than-100-million-in-global-advance-ticket-sales-at-amc-theatres-and-odeon-cinemas-an-all-time-company-record",
+            "publisher": "AMC Entertainment Holdings, Inc."
+          },
+          {
+            "title": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
+            "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
+            "publisher": "The Hollywood Reporter"
+          },
+          {
+            "title": "'Doomsday', 'Dune 3' Drive AMC to Record $100M+ Presales",
+            "url": "https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/",
+            "publisher": "Deadline"
+          }
+        ],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:21ac45b3f230ed",
+        "title": "高雄",
+        "url": "https://www.google.com/search?q=%E9%AB%98%E9%9B%84&hl=zh-TW",
+        "published_at": "2026-12-15T15:30:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "小七搶攻機場財！高雄小港機場新商場今開幕 打造機艙造型門市",
+            "url": "https://money.udn.com/money/story/5612/9941415?from=edn_newestlist_rank",
+            "publisher": "經濟日報"
+          },
+          {
+            "title": "搶攻700萬旅客商機！高雄國際航站商場開幕7-ELEVEN雙店進駐- 生活新聞",
+            "url": "https://news.pchome.com.tw/living/newstaiwandigi/20261215/index-79732148320589279009.html",
+            "publisher": "PChome Online 新聞"
+          },
+          {
+            "title": "搶攻旅運商機 高雄國際航站商場全新開幕",
+            "url": "https://tw.news.yahoo.com/%E6%90%B6%E6%94%BB%E6%97%85%E9%81%8B%E5%95%86%E6%A9%9F-%E9%AB%98%E9%9B%84%E5%9C%8B%E9%9A%9B%E8%88%AA%E7%AB%99%E5%95%86%E5%A0%B4%E5%85%A8%E6%96%B0%E9%96%8B%E5%B9%95-091116429.html",
+            "publisher": "Yahoo新聞"
+          }
+        ],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:9f190715626f56",
+        "title": "指數型基金",
+        "url": "https://www.google.com/search?q=%E6%8C%87%E6%95%B8%E5%9E%8B%E5%9F%BA%E9%87%91&hl=zh-TW",
+        "published_at": "2026-12-15T15:30:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "股神巴菲特遺囑曝光！助理獲300萬美元 連CNBC主播、鄰居也有份",
+            "url": "https://tw.stock.yahoo.com/news/%E8%82%A1%E7%A5%9E%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%81%BA%E5%9B%91%E6%9B%9D%E5%85%89-%E5%8A%A9%E7%90%86%E7%8D%B2300%E8%90%AC%E7%BE%8E%E5%85%83-%E9%80%A3cnbc%E4%B8%BB%E6%92%AD-%E9%84%B0%E5%B1%85%E4%B9%9F%E6%9C%89%E4%BB%BD-001700653.html",
+            "publisher": "Yahoo股市"
+          },
+          {
+            "title": "巴菲特遺囑曝光 從員工到鄰居都分到遺產",
+            "url": "https://www.cna.com.tw/video/news/4357886",
+            "publisher": "中央社 CNA"
+          },
+          {
+            "title": "巴菲特遺囑分配全公開！妻子獲1億美元 身邊「這群人」也都有份",
+            "url": "https://stock.ltn.com.tw/article/kz8zlcla18ra",
+            "publisher": "自由時報"
+          }
+        ],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:78644e01f96f68",
+        "title": "威秀",
+        "url": "https://www.google.com/search?q=%E5%A8%81%E7%A7%80&hl=zh-TW",
+        "published_at": "2026-12-15T19:10:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "超過50款全新周邊 動漫迷年末收藏再更新 北中南威秀《宅一番》快閃店12/22推出",
+            "url": "https://news.pchome.com.tw/society/news586/20261215/index-79733305190525290002.html",
+            "publisher": "PChome Online 新聞"
+          },
+          {
+            "title": "《藥師少女的獨語》上映前必收周邊！快閃店12/22攻佔北中南威秀",
+            "url": "https://www.nownews.com/news/6900958",
+            "publisher": "NOWnews今日新聞"
+          },
+          {
+            "title": "華山動漫主場快閃店12/18登場！八大IP打卡、JOJO與小圓等600款周邊",
+            "url": "https://travel.yam.com/article/141902",
+            "publisher": "輕旅行"
+          }
+        ],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:a2a8f970bf6c8c",
+        "title": "秀泰影城",
+        "url": "https://www.google.com/search?q=%E7%A7%80%E6%B3%B0%E5%BD%B1%E5%9F%8E&hl=zh-TW",
+        "published_at": "2026-12-15T16:50:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "野獸國年度展攜手HOT TOYS 登陸三創！1:1 末日博士雕像、《復仇者聯盟：末日崛起》收藏人偶全台首曝",
+            "url": "https://www.techbang.com/posts/135645-beast-kingdom-hot-toys-doctor-doom-avengers-exhibition",
+            "publisher": "T客邦"
+          },
+          {
+            "title": "末日博士攻佔台北！《復仇者聯盟5》2大快閃展 全台唯一王座必拍",
+            "url": "https://www.nownews.com/news/6900935",
+            "publisher": "NOWnews今日新聞"
+          },
+          {
+            "title": "漫威史詩級混戰立體化！Iron Studios推出《復仇者聯盟：末日崛起》「X學院之戰」巨型收藏雕像",
+            "url": "https://www.upmedia.mg/tw/game/toy/276388",
+            "publisher": "上報"
+          }
+        ],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:25f4ceae0e48df",
+        "title": "五月天演唱會",
+        "url": "https://www.google.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9%E6%BC%94%E5%94%B1%E6%9C%83&hl=zh-TW",
+        "published_at": "2026-12-15T15:20:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "《五月天5525昨日重現》大巨蛋登場！入場攻略＋取票提醒，進場就送大禮包！免費接駁車、捷運補貼",
+            "url": "https://www.cosmopolitan.com/tw/entertainment/celebrity-gossip/a74691341/mayday-encore-of-yesterday/",
+            "publisher": "Cosmopolitan"
+          },
+          {
+            "title": "五月天沉浸式演唱會影片《MAYDAY: Between Us — The Front Row》在 Apple Vision Pro 首映- SayDigi",
+            "url": "https://www.saydigi.com/2026/12/1456631.html",
+            "publisher": "SayDigi | 點子生活"
+          },
+          {
+            "title": "五月天《昨日重現》12/15大巨蛋放映 75.5公尺巨幕、映後4人開唱40分鐘",
+            "url": "https://pinnews.com.tw/archives/161367",
+            "publisher": "品傳媒"
+          }
+        ],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "us": [
+      {
+        "id": "us:918ad2cd043b93",
+        "title": "real zaragoza - barcelona",
+        "url": "https://www.google.com/search?q=real+zaragoza+-+barcelona&hl=zh-TW",
+        "published_at": "2026-12-15T19:10:00+00:00",
+        "value": "20000+",
+        "value_number": 20000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Barcelona: Flick pone freno a Pedri y Espart y anuncia rotaciones para la Copa",
+            "url": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17639900/barcelona-hansi-flick-pedri-espart-copa-rey-rotaciones",
+            "publisher": "ESPN Deportes"
+          },
+          {
+            "title": "¿A qué hora es el partido Real Zaragoza vs Barcelona y cómo verlo en TV y streaming online?",
+            "url": "https://www.si.com/es-us/a-que-hora-es-el-partido-real-zaragoza-vs-barcelona-y-como-verlo-en-tv-y-streaming-online-14-12-2026",
+            "publisher": "Sports Illustrated"
+          },
+          {
+            "title": "16 partidos sin perder, Ibai Gómez como faro y una nueva propiedad: los motivos del Real Zaragoza para soñar ante el Barça",
+            "url": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/14/6b20376be85ece9c358b45b0.html",
+            "publisher": "El Mundo"
+          }
+        ],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:03373085b5a04d",
+        "title": "man city vs bradford city",
+        "url": "https://www.google.com/search?q=man+city+vs+bradford+city&hl=zh-TW",
+        "published_at": "2026-12-15T19:10:00+00:00",
+        "value": "20000+",
+        "value_number": 20000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Manchester City v Bradford City: Carabao Cup quarter-final – live",
+            "url": "https://www.theguardian.com/football/live/2026/dec/15/manchester-city-v-bradford-city-carabao-cup-quarter-final-live",
+            "publisher": "The Guardian"
+          },
+          {
+            "title": "Manchester City v Bradford City: Bantams boss Michael Duff expecting 'world class' opposition",
+            "url": "https://www.bbc.com/sport/football/articles/cqx2xz5475pdo",
+            "publisher": "BBC"
+          },
+          {
+            "title": "Man City vs Bradford LIVE! Carabao Cup match updates, news, score and how to stream and watch",
+            "url": "https://www.skysports.com/football/live-blog/13624183/man-city-vs-bradford-live-carabao-cup-match-updates-news-score-and-how-to-stream-and-watch",
+            "publisher": "Sky Sports"
+          }
+        ],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:4aab53e28c9f3d",
+        "title": "real zaragoza vs barcelona",
+        "url": "https://www.google.com/search?q=real+zaragoza+vs+barcelona&hl=zh-TW",
+        "published_at": "2026-12-15T19:10:00+00:00",
+        "value": "10000+",
+        "value_number": 10000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Zaragoza vs Barcelona, Copa del Rey: Match Thread, Live Updates",
+            "url": "https://sports.yahoo.com/soccer/articles/zaragoza-vs-barcelona-copa-del-170000364.html",
+            "publisher": "Yahoo Sports"
+          },
+          {
+            "title": "Zaragoza v Barcelona Odds",
+            "url": "https://sportsbook.fanduel.com/soccer/spanish-copa-del-rey/zaragoza-v-barcelona-36435553",
+            "publisher": "FanDuel Sportsbook"
+          },
+          {
+            "title": "Real Zaragoza vs. Barcelona Predictions: David and Goliath Battle in Copa del Rey",
+            "url": "https://www.si.com/soccer/real-zaragoza-vs-barcelona-predictions-copa-del-rey-12-15-26",
+            "publisher": "Sports Illustrated"
+          }
+        ],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:4efd24e692d9db",
+        "title": "bread recall aluminum contamination",
+        "url": "https://www.google.com/search?q=bread+recall+aluminum+contamination&hl=zh-TW",
+        "published_at": "2026-12-15T18:50:00+00:00",
+        "value": "10000+",
+        "value_number": 10000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Bread recalled after aluminum fragments found. See affected products",
+            "url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/15/breads-recalled-over-aluminum-contamination-see-products/93242818007/",
+            "publisher": "USA Today"
+          },
+          {
+            "title": "Dave's Killer Bread maker Flowers Foods recalls dozens of products over aluminum fragment concerns",
+            "url": "https://www.newsday.com/business/recall-food-bread-fragments-fda-c7wonze7",
+            "publisher": "Newsday"
+          },
+          {
+            "title": "Popular bread brands sold in NY, NJ, CT recalled over aluminum fears",
+            "url": "https://www.nbcnewyork.com/news/recall-alert/bread-recall-flower-foods-daves-killer-country-kitchen-list/6584972/",
+            "publisher": "NBC New York"
+          }
+        ],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:dbf089b8632ff1",
+        "title": "thomas castellanos",
+        "url": "https://www.google.com/search?q=thomas+castellanos&hl=zh-TW",
+        "published_at": "2026-12-15T19:20:00+00:00",
+        "value": "5000+",
+        "value_number": 5000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Thomas Castellanos, Seth Trimble among athletes no longer eligible after NCAA wins appeal in lawsuit",
+            "url": "https://www.on3.com/news/thomas-castellanos-seth-trimble-among-athletes-no-longer-eligible-ncaa-wins-appeal-in-lawsuit/",
+            "publisher": "On3"
+          },
+          {
+            "title": "After NCAA wins appeal of injunction, Texas Tech QB Thomas Castellanos is now ineligible just days before College Football Playoff",
+            "url": "https://sports.yahoo.com/college-football/breaking-news/article/after-ncaa-wins-appeal-of-injunction-texas-tech-qb-thomas-castellanos-is-now-ineligible-just-days-before-college-football-playoff-192228440.html",
+            "publisher": "Yahoo Sports"
+          },
+          {
+            "title": "Louisville’s Seth Trimble, LJ Wells Ineligible Following Kentucky Court of Appeals Ruling",
+            "url": "https://247sports.com/college/louisville/article/louisvilles-seth-trimble-lj-wells-ineligible-following-kentucky-court-of-appeals-ruling-294426473/",
+            "publisher": "247Sports"
+          }
+        ],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:3bd484cef51e82",
+        "title": "texas tech qb",
+        "url": "https://www.google.com/search?q=texas+tech+qb&hl=zh-TW",
+        "published_at": "2026-12-15T19:20:00+00:00",
+        "value": "1000+",
+        "value_number": 1000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Texas Tech QB Hammond to enter transfer portal, agent says",
+            "url": "https://www.espn.com/college-football/story/_/id/50783138/texas-tech-qb-hammond-enter-transfer-portal-agent-says",
+            "publisher": "ESPN"
+          },
+          {
+            "title": "College football transfer portal live updates: Texas Tech QB Will Hammond to enter portal after College Football Playoff",
+            "url": "https://sports.yahoo.com/college-football/live/college-football-transfer-portal-live-updates-texas-tech-qb-will-hammond-to-enter-portal-after-college-football-playoff-211510937.html",
+            "publisher": "Yahoo Sports"
+          },
+          {
+            "title": "Texas Tech Quarterback Will Hammond reportedly will enter transfer portal",
+            "url": "https://www.kcbd.com/2026/12/14/texas-tech-quarterback-will-hammond-reportedly-will-enter-transfer-portal/",
+            "publisher": "KCBD"
+          }
+        ],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:3602a235b5efa1",
+        "title": "tosh lupoi",
+        "url": "https://www.google.com/search?q=tosh+lupoi&hl=zh-TW",
+        "published_at": "2026-12-15T18:40:00+00:00",
+        "value": "1000+",
+        "value_number": 1000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Sources: Ole Miss finalizing a deal with former Cal coach Tosh Lupoi",
+            "url": "https://247sports.com/college/ole-miss/article/sources-ole-miss-finalizing-a-deal-with-former-cal-coach-tosh-lupoi-294426521/",
+            "publisher": "247Sports"
+          },
+          {
+            "title": "Ole Miss Finalizing Deal to Hire Tosh Lupoi as Next Defensive Coordinator",
+            "url": "https://www.si.com/college/olemiss/football/ole-miss-finalizing-deal-to-hire-tosh-lupoi-as-next-defensive-coordinator",
+            "publisher": "Sports Illustrated"
+          },
+          {
+            "title": "Football Announces Hire of Tosh Lupoi as Defensive Coordinator",
+            "url": "https://olemisssports.com/news/2026/12/15/football-announces-hire-of-tosh-lupoi-as-defensive-coordinator",
+            "publisher": "Ole Miss Athletics"
+          }
+        ],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:ccf2b5494ea0df",
+        "title": "chad lowe",
+        "url": "https://www.google.com/search?q=chad+lowe&hl=zh-TW",
+        "published_at": "2026-12-15T18:40:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Rob Lowe on Support for Brother Chad Lowe’s Family After Niece Fiona’s Death (Exclusive)",
+            "url": "https://people.com/rob-lowe-on-support-for-brother-chad-lowe-s-family-after-niece-fiona-s-death-exclusive-12149011",
+            "publisher": "People.com"
+          },
+          {
+            "title": "Rob Lowe Breaks Silence on 13-Year-Old Niece Fiona Lowe’s Unimaginable” Death",
+            "url": "https://www.eonline.com/news/1436669/rob-lowe-mourns-death-of-13-year-old-niece-fiona-lowe",
+            "publisher": "E! News"
+          },
+          {
+            "title": "Rob Lowe breaks his silence on 13-year-old niece Fiona’s tragic death: ‘We face that tragedy as a family’",
+            "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/rob-lowe-breaks-silence-13-145553334.html",
+            "publisher": "Yahoo"
+          }
+        ],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:28e49a6f1cd64e",
+        "title": "snow squall warning",
+        "url": "https://www.google.com/search?q=snow+squall+warning&hl=zh-TW",
+        "published_at": "2026-12-15T18:40:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Snow Squalls Threaten Travel Across Idaho and Montana",
+            "url": "https://demokratis.co.id/en/snow-squalls-idaho-montana",
+            "publisher": "Demokratis.co.id"
+          }
+        ],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "us:49343180065d2b",
+        "title": "judge judy lancaster dining",
+        "url": "https://www.google.com/search?q=judge+judy+lancaster+dining&hl=zh-TW",
+        "published_at": "2026-12-15T19:10:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Judge Judy recently dined at Lancaster restaurants [update]",
+            "url": "https://lancasteronline.com/features/entertainment/judge-judy-recently-dined-at-lancaster-restaurants-update/article_a1cf973f-341d-4721-802a-f1e3adb2ca93.html",
+            "publisher": "LancasterOnline"
+          },
+          {
+            "title": "Judge Judy recently dined at Lancaster restaurant",
+            "url": "https://lancasteronline.com/features/entertainment/judge-judy-recently-dined-at-lancaster-restaurant/article_a1cf973f-341d-4721-802a-f1e3adb2ca93.html",
+            "publisher": "LancasterOnline"
+          }
+        ],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "jp": [
+      {
+        "id": "jp:e3e1b068e57aec",
+        "title": "山川穂高トレード",
+        "url": "https://www.google.com/search?q=%E5%B1%B1%E5%B7%9D%E7%A9%82%E9%AB%98%E3%83%88%E3%83%AC%E3%83%BC%E3%83%89&hl=zh-TW",
+        "published_at": "2026-12-15T16:40:00+00:00",
+        "value": "2000+",
+        "value_number": 2000,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "【巨人】補強候補に「菅野智之」とトレードで「山川穂高」 高木豊氏が大胆予想（東スポWEB）",
+            "url": "https://news.yahoo.co.jp/articles/efcb8a4740363b7daf29fcc8dc86cefff729b0f2",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "松井巨人にメジャー大物右打者獲得の絶好機…ロックアウトがもたらす意外な追い風",
+            "url": "https://article.auone.jp/ccf6c114-92e3-4263-a90d-fc2c073581a1",
+            "publisher": "au Webポータル"
+          },
+          {
+            "title": "落合、広澤、清原、江藤、小笠原…“FA補強依存”で弱体化した巨人。松井監督を待ち受けるのは、いばらの道か",
+            "url": "https://news.infoseek.co.jp/article/spa_20261215_02199756/",
+            "publisher": "Infoseek"
+          }
+        ],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:f5df7ee07a225e",
+        "title": "関東 雪予報",
+        "url": "https://www.google.com/search?q=%E9%96%A2%E6%9D%B1+%E9%9B%AA%E4%BA%88%E5%A0%B1&hl=zh-TW",
+        "published_at": "2026-12-15T16:40:00+00:00",
+        "value": "1000+",
+        "value_number": 1000,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "【東京など関東甲信で雪か】多摩の山沿いで20日（日）に雪予想 都心や横浜は冷たい雨 17日（木）は東日本・東北で大雨の所も【首都圏と全国の雪シミュレーション・雨の予想】気象庁",
+            "url": "https://newsdig.tbs.co.jp/articles/-/3158659",
+            "publisher": "TBS NEWS DIG"
+          },
+          {
+            "title": "来週の週明けは多くの地方で山茶花（サザンカ）梅雨明け 東京都心は雪の可能性があり明けはクリスマス後か",
+            "url": "https://news.yahoo.co.jp/expert/articles/4f3f97f3ea9bd235edd1f294e6477e04aa965938",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "日曜日は南岸低気圧が通過 関東甲信の内陸部は雪の可能性も",
+            "url": "https://weathernews.jp/news/202612/150201/",
+            "publisher": "ウェザーニュース"
+          }
+        ],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:e7a3299ab140c4",
+        "title": "進撃の巨人",
+        "url": "https://www.google.com/search?q=%E9%80%B2%E6%92%83%E3%81%AE%E5%B7%A8%E4%BA%BA&hl=zh-TW",
+        "published_at": "2026-12-15T16:50:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "TVアニメ『進撃の巨人』×ニジゲンノモリ コラボイベント 謎解きイベント「進撃の巨人 ミステリークエスト 巨人捕獲作戦‐サブクエスト：自宅編‐」2027年4月24日まで、現地・ECでの販売延長が決定",
+            "url": "https://www.kobe-np.co.jp/info/prtimes/202612/c128966_r884.shtml",
+            "publisher": "神戸新聞"
+          },
+          {
+            "title": "自宅で挑む巨人捕獲作戦「進撃の巨人」謎解きイベントの販売期間が2027年4月まで延長",
+            "url": "https://article.auone.jp/ce3b44db-cb70-44f7-a9cc-26f8f7c1f009",
+            "publisher": "au Webポータル"
+          },
+          {
+            "title": "【いよいよラスト1週間！】今しか楽しめない特別なチケットでTVアニメ『進撃の巨人』の世界へ！",
+            "url": "https://nijigennomori.com/2026/12/07/shingeki-274/",
+            "publisher": "ニジゲンノモリ"
+          }
+        ],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:f09023ffeb184d",
+        "title": "和田アキ子",
+        "url": "https://www.google.com/search?q=%E5%92%8C%E7%94%B0%E3%82%A2%E3%82%AD%E5%AD%90&hl=zh-TW",
+        "published_at": "2026-12-15T16:40:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "和田アキ子、実は後輩だという超超超大物歌手とは？「私の方が先輩やから」（スポニチアネックス）",
+            "url": "https://news.yahoo.co.jp/articles/1f2e6e98ae151c2abbd8b901b61d50d1edbd5a0e",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "和田アキ子、実は後輩だという超超超大物歌手とは？「私の方が先輩やから」 (2026年12月14日掲載)",
+            "url": "https://news.livedoor.com/topics/detail/33058946/",
+            "publisher": "ライブドアニュース"
+          },
+          {
+            "title": "【記事全文】和田アキ子、実は後輩だという超超超大物歌手とは？「私の方が先輩やから」",
+            "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/14/articles/20261214s00041000281000c.html",
+            "publisher": "スポニチ Sponichi Annex"
+          }
+        ],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:e3a35c6f216ee2",
+        "title": "グラコロ",
+        "url": "https://www.google.com/search?q=%E3%82%B0%E3%83%A9%E3%82%B3%E3%83%AD&hl=zh-TW",
+        "published_at": "2026-12-15T16:20:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "全国の日本マクドナルド店舗(一部店舗を除く)",
+            "url": "https://www.mcdonalds.co.jp/company/news/2026/1209a/",
+            "publisher": "マクドナルド"
+          },
+          {
+            "title": "【きょうから】マクドナルド、グラコロ第2弾「とろ～りオニオングラタン風グラコロ」限定発売",
+            "url": "https://www.sankei.com/article/20261216-SP7CPYNVBZOLTDVUDRVKUN2L3M/",
+            "publisher": "産経ニュース"
+          },
+          {
+            "title": "画像・写真 | 【きょうから】ローソン、食べきりサイズのクリスマスケーキ3種が登場 Mrs. GREEN APPLEコラボやゴディバ監修も、アプリで100円引き 2枚目",
+            "url": "https://www.oricon.co.jp/news/2499857/photo/2/",
+            "publisher": "オリコンニュース"
+          }
+        ],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:c6c8fbd945af9d",
+        "title": "朝日奈央",
+        "url": "https://www.google.com/search?q=%E6%9C%9D%E6%97%A5%E5%A5%88%E5%A4%AE&hl=zh-TW",
+        "published_at": "2026-12-15T19:00:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends JP",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:c053262109bef2",
+        "title": "カロナール",
+        "url": "https://www.google.com/search?q=%E3%82%AB%E3%83%AD%E3%83%8A%E3%83%BC%E3%83%AB&hl=zh-TW",
+        "published_at": "2026-12-15T18:40:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "2026年の医療界が騒然…かぜ薬の定番「カロナール」の知っておきたいリスク",
+            "url": "https://gendai.media/articles/-/173664",
+            "publisher": "現代ビジネス"
+          },
+          {
+            "title": "腎臓病治療の世界的権威が解熱鎮痛薬「NSAIDs」を飲まない理由 「腎臓が最も影響を受けやすい薬」心不全のリスクが高まることを懸念",
+            "url": "https://www.moneypost.jp/1473054",
+            "publisher": "マネーポストWEB"
+          },
+          {
+            "title": "この一年で新たに見つかった「身近なクスリの副作用」を総点検…胃腸薬に抗血小板薬、漢方薬にも意外なリスクが潜んでいる",
+            "url": "https://news.livedoor.com/article/detail/33053069/",
+            "publisher": "ライブドアニュース"
+          }
+        ],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:f04739d9ea915b",
+        "title": "桑田真澄",
+        "url": "https://www.google.com/search?q=%E6%A1%91%E7%94%B0%E7%9C%9F%E6%BE%84&hl=zh-TW",
+        "published_at": "2026-12-15T16:30:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "「なんで入ってないのか」“背ネーム”巡り巨人OB指摘 ヤ軍は伝統的に採用…ホーム限定の球団も（Full-Count）",
+            "url": "https://news.yahoo.co.jp/articles/8171bea0115ebb43bd2677758ac882a3fa4b15f2",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "桑田真澄氏、苦手だった打者は?「ホームランバッターはあまり怖くなかった」（写真・画像 1/1）",
+            "url": "https://www.sanspo.com/article/20261212-DGWI3QCXAVGL3LMWVG4KUBZNE4/photo/HOC6UIAUSFOATNI3A4WYC7QLFE/",
+            "publisher": "サンスポ"
+          },
+          {
+            "title": "「なんで入ってないのか」“背ネーム”巡り巨人OB指摘 ヤ軍は伝統的に採用…ホーム限定の球団も",
+            "url": "https://full-count.jp/2026/12/14/post2057822/2/",
+            "publisher": "full-count.jp"
+          }
+        ],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:3f5c3a4692cd03",
+        "title": "白銀の城 最強",
+        "url": "https://www.google.com/search?q=%E7%99%BD%E9%8A%80%E3%81%AE%E5%9F%8E+%E6%9C%80%E5%BC%B7&hl=zh-TW",
+        "published_at": "2026-12-15T15:50:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "MIYAVI、新作RPG『白銀の城』イメージソングを担当！ 新曲「Break Free」配信開始（クランクイン！）",
+            "url": "https://news.yahoo.co.jp/articles/e7ff437d5438bafb451c28ae2d74f1996a4de6dd",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "『白銀の城』最初に制作されたキャラクターはシンデレラ。キャラクターたちの構想は“悲劇的な結末”から“幸せな結末”へと変更してより穏やかな展開へ【キャラクター深堀りインタビュー】",
+            "url": "https://www.famitsu.com/article/202612/97174",
+            "publisher": "ファミ通"
+          },
+          {
+            "title": "Elementa、『白銀の城』リリースを記念して東京各地に屋外広告やコラボイベントを展開！ QRコードからゲーム内報酬の配布やイベント実施店舗で限定ノベルティを配布",
+            "url": "https://gamebiz.jp/news/436815",
+            "publisher": "gamebiz【ゲームビズ】"
+          }
+        ],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:d5dddb843f79d8",
+        "title": "宮城大弥",
+        "url": "https://www.google.com/search?q=%E5%AE%AE%E5%9F%8E%E5%A4%A7%E5%BC%A5&hl=zh-TW",
+        "published_at": "2026-12-15T15:40:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "上原浩治氏、現役ドラフトでオリックス移籍の仲地礼亜に言及「中日にいてなかなか機会がなかったので…」（ベースボールキング）",
+            "url": "https://news.yahoo.co.jp/articles/f98d42e68045a008b32b9fb9e210181f800eddfb",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "背番号決定のお知らせ",
+            "url": "https://www.buffaloes.co.jp/news/detail/202600817650.html",
+            "publisher": "オリックス・バファローズ"
+          },
+          {
+            "title": "【ソフトバンク】山本祐大の５年契約は「FAもしくはFAに相当する選手として契約」三笠GM",
+            "url": "https://www.nikkansports.com/baseball/professional/team/hawks/photonews/photonews_nsInc_202612140000274-0.html",
+            "publisher": "日刊スポーツ"
+          }
+        ],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "news": [
+      {
+        "id": "news:9510e880f7967b",
+        "title": "盧山讚小貓熊照顧好 蔣萬安笑回：上海到台北不會水土不服",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Bd3JnZG9OaXZCYW9WSHFNQmxjOVVTaDFPWFdPb1FpQ1VLZklXRlhoUFdmX3BSUzJucVFDdjNGMWJ6MThTcHNXYm01RU16Ry1pTW1B0gFYQVVfeXFMT3l2QlVDQkV2ZzNNRXZJbGhGMVhSdlNtYjltT0VxMVd0bkd2ejdycVdHQzdHYmZuc3dManhMOEtZUGhray0yUTg4aHBlQ2RucWVNNnRrMXJobA?oc=5",
+        "published_at": "2026-12-15T13:26:26+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "UDN",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:ab2f16b8b27a47",
+        "title": "今年首波大陸冷氣團有望！周六晚間鋒面通過 最冷時段曝光恐探13度",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5bnRoSTdGRVk5dzd2Zk4tVHpJN2FlcGhzOXlIeXhmenlpRXZlWUhNdlU1SmoyYUdLZ2JXMVo3UXZDRGd4X0JRRDFZSk1CSDNG0gFWQVVfeXFMTVllYWhod29pZUNheE8yNTZrMV8wYVJ6YUh2U0t4eFhqaU9QQUk0TkFvbFRuZUFMVEREZ1Bsak5RZVEwcGczSjUtLVd4VjNtalM4WU8tOVE?oc=5",
+        "published_at": "2026-12-15T08:49:43+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "UDN",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:bb538b0db5a4de",
+        "title": "傳鄭麗文抵押房子籌薪水！柯志恩：國民黨所有人都覺得很丟臉",
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOU1J4OVlfQjVlaTRyekhMRGctVGptbEZDM0JpS3dYdWNFXzBWaHJVN1RKaGF5S3ZqX1hFMUYxelNoZEtzQ0hxdXRHdnBYejNWMDRneHpzX3U0ejJhV1JacXlGRVMzSkM5ckZmTW4tMTd0OHZpZlF4R04wLTU2OVJWR0MtSVJvS0xVSEc3RG9kT0w0WUdDTElKRTRvWHhsX2dEV2tUajVLdE03NWxieldxYW93Q3lnN3Naa05WeTdSNVFoYS13UEY1bFlQUGtkSnRMMHZwYWRYLTRncVNVWGVLTmt1OU1DeFdKRVRLSFpyQkJmal9JcE1aZElFZEk3aEZzOUFOZ240M2hKamJxWmM3TzhYMC02U1JONms4MUZWZkRQMEQ4b3hGYkxaQ0VpU3FxNzZKN1JnOUtacWhoamZNMHVqalZkUWxoSjBCZV9hUU05T21EU1dFZExSbklPVFRNNGZHWVpPeWRfYWI3Mi16RWttdmxWNkRKTUJ6R1hCMGxTMFFOMHM3M2lZQkNUUQ?oc=5",
+        "published_at": "2026-12-15T14:29:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "Yahoo新聞",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:2ef44b7e782741",
+        "title": "梁傑財紐約遇襲致死：涉案青少年不認罪",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYUk1hN1RXZnhBelFpbERPaDhRb0E1dEdWMXB0ODJReTNWSjRTQVQ0dU5td0NaRHp5eUo1aHdYOEJGMEQ4NktxNjkwWFRlc0pVN2ZNLTlxLW04M0NaTHVoQk5NckZPWGfSAWxBVV95cUxPdm9KS1hvaWtlSWM4M0JvWC1VNkM2MV8yNzI4U2Jxb0pXcUJiTXRtUS1MNFhRZGsyTFgxUi1RQ3hTTnlLMWMyVG9aVWJ3RE5KMTdlb0lrSEYzQkpWZmVsOXVNTUREczQ4N083cUI?oc=5",
+        "published_at": "2026-12-15T06:23:22+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "BBC",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:e0c5a712a2f94f",
+        "title": "G20峰會：特朗普與習近平今年第四度會晤，哪些關鍵議題攸關雙方利益？",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vTXNZVlVGV2sySE5xLVNtXzktVkswQUJlZlhiM1NLMDVRdU1zLUQ3MzMxYjNKMzNkV0pvWHVDRlByMmY2d2JlZDBSM3JjbFJYQW5MVVRGMWRQMmR5VzdMeWhwdVRlSjDSAWxBVV95cUxQYWxxYi03MjNhWFVjeWtfaEsxdTZCSDFINklXRWVSUjNHWnpQSm5IcEx3UllWTmdma29PQXBTcHo0QlBfVm15dTRsYjJuM3BZMG5hM3dmaGVua0hEVG1GeFRFSzlXT3FDRjlDN3I?oc=5",
+        "published_at": "2026-12-15T06:34:02+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "BBC",
+        "related": [],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:4bffe00edb6271",
+        "title": "教召116年起改為1年1次選員方式、交通補助一次看| 政治",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPdGRvRVVQbC0xLXZhY0VTV3c4ci1Dd3ZoZUpscl9yTllmVjNPMTdKa1ZGQ01NRFRPSE1PcUoyMlpYdmpaZlFBNjZsUkxsNTN5Q1IwcnV0aW81dWlJMlJr?oc=5",
+        "published_at": "2026-12-15T04:23:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "中央社 CNA",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:20468596cd5884",
+        "title": "北市議員汪志冰疑涉詐領助理費 檢調搜索約談12人調查",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tMTJnN1c5Ti1NV21TVWxvYl9GclNRVG80cGxJQmpPRzhxeEJYTEt0TGhEUVZCVDFvRXVuNTZtdmhESjJMbUVrNklITnVVMFJF0gFWQVVfeXFMTUJDaWR1OGFrZG9iY0lWeGtUd2QtdlZ3WkxKcHFvUF9QSV95WXhiYXBTWkVsTWY0OGhzM1lKekdPT1owaXlfSW1pd2FNeDlRa09FQ2Z0Umc?oc=5",
+        "published_at": "2026-12-15T07:28:22+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "UDN",
+        "related": [],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:e1354333e2c1d2",
+        "title": "北市營養午餐鬧鼠患！仁愛國小家長組「便當團」怒喊：孩子自己救",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BcGxkcThNaUFxN05yRzgzOFBXSjQ0R0xSM3N4eS1Qa0NJZmJxZ2tJQXFsbTd1dlh6aTdQcjhOb2dGTzVLYm8tZXpjOVc1ejJoVFdHNUFFT2cxWW0yaTAxVHNEWHTSAWpBVV95cUxONnRqQ0NtR0FLbE1FTHR1V2hQR25wSGN3ZndoT2U5ZVozNTU3UjNsUWZVYklPUmpHTVJPQWxVdUdCeU91RnNxX2hWQkZadTZkMzRNdlpaOGpHMmlFWlRicndnZ2xlUnYyLWR3?oc=5",
+        "published_at": "2026-12-15T04:13:55+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "自由時報",
+        "related": [],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:24269b24df294a",
+        "title": "今晚直播抖內又衝350萬元！沈伯洋：比照政治獻金法高標準 公告錢用途",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40bkR1Ql9kcXFtQjJteWl5TjBNWmlrMGt5M1d2NjJnc3pQTEM5Q05MYWQ4c1NyYUpBaE5Cek1DUDRfTlJMZ3FEamxnTW5MWi120gFWQVVfeXFMTVUtUVZRcFB3bVV5dHBMZmNudHpyZTE0aURNYzhrNXRFVUx4dEZCellIcEtZOG5YLS1lbEt6SGVKWG52anlmZ0lCeEU2WFY2ejRWOVpRbGc?oc=5",
+        "published_at": "2026-12-15T14:54:02+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "UDN",
+        "related": [],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:ced9a9becb46cc",
+        "title": "獨家》蔡義德車禍大腿骨斷4截！堂姐蔡秋鳳還原現場狀況",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42Sm9LZ3dqS2lDaDVpQlBtNTJxX3FaTW1CU0p4cTBSZmE4R1FUYUNBc3pQRzRkcjJ5SzdkQVAxQVRYU0t1NXdaTmFObDNWaDBmYW5kTXhUd2xlQVhFdkNfazNqMkY1bHloLUFkWGZB?oc=5",
+        "published_at": "2026-12-15T09:19:53+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "中時新聞網",
+        "related": [],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:234e79d20e98fc",
+        "title": "中國甘肅規模5.8地震：已知至少62人死亡，地震頻繁地區的寒冬救災與安置考驗",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LZzVvSWE1czZlTXd4VXkxNjZIR3l0WnJzRV8zejJwQ2l1aV80TmFwV0JHVVRXYzVSRnVocUtnb21yWWVMOTIwZmlzOEdYMW0wQzdpSEtzUzdpX2xYaDZscERxQTFRc21XMWhZ0gFrQVVfeXFMTUtnNW9JYTVzNmVNd3hVeTE2NkhHeXRacnNFXzN6MnBDaXVpXzROYXBXQkdVVFdjNVJGdWhxS2dvbXJZZUw5MjBmaXM4R1gxbTBDN2lIS3NTN2lfbFhoNmxwRHFBMVFzbVcxaFk?oc=5",
+        "published_at": "2026-12-15T05:26:10+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "轉角國際udn Global",
+        "related": [],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:124c0da5922397",
+        "title": "【G20】日本英國都晾最後排、習近平放身旁 川普的大合照傳達什麼？",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zNEhzbFBiNFF6eE9sb3laZ3lEXzZLeWRkZDlkTERCcFNacUgzaDYzVGNDeF9NTlk1VUFmM19iUC1sX3Z4T3N6aVpoWENEQW1qWDZQblJwQjl2YWJfYU01S21nT1ZWeUE?oc=5",
+        "published_at": "2026-12-15T08:02:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "上報Up Media",
+        "related": [],
+        "rank": 12,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:e99e42ffe7964e",
+        "title": "馬斯克與4寶媽復合了？G20晚宴親密同框 2個月前才鬧分手",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YTVVETG1qR3U4ck92WnpnQ2dYYU9OTzUyVE1NSlBELWVRaTNUT3lzbkx5Qy1rS1Nkb3JUdUFhOGhOa1F6OW1OOE10Q2RlRkN1eEllM3AxVGdrVWpKZ2s4Vmpn0gFnQVVfeXFMTkItZG9WWHB3MGdGWUNVTG9NV0gzSHpUWnU4LV9ITDZQbzg0OWJLN1BrTFl1MDlTQ1NNRTFzaTV2cmRZOHFBWVN6X1lPYWo0OW1RUGxKczIzREtxakJCQmt2UTI2RTJTUQ?oc=5",
+        "published_at": "2026-12-15T07:43:12+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "世界新聞網",
+        "related": [],
+        "rank": 13,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:fd334d86571e97",
+        "title": "俄製飛彈落入波蘭、12艘貨輪遇襲釀34死！歐洲陷俄羅斯影子戰爭",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcFF2dXdhLVUxYjZzb1kxUjNRM2V2N3lueGN1QXF3NEZ1VURGRkZMX1BIRkJfUGFYN3VxMkpfcTNndGV4em9XRVU5UHFudG1YTFJpeTdqdHRDVl9TUXBOS9IBZkFVX3lxTE9jMmVvanZadS0tdGZNSExGQVNWRmlZcEJ4X2lCZUpNUDRZNWZYR2lJZmpoVXc2d0NITEFfaW1Qc3k1ODhGSDg0MmRKdU5PTzdTbUlVTkZMV3ZjR2pKYzZ2dHJzRWxOUQ?oc=5",
+        "published_at": "2026-12-13T02:24:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "自由軍武頻道",
+        "related": [],
+        "rank": 14,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "news:6b8995c74db2ea",
+        "title": "快訊／甲骨文領軍科技股回彈！費半強漲2％、台積電ADR翻紅 台指期夜盤站上36000大關",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOaEJORUE0azlPNDNFX1luODg1Tk1JMXZ0N1E1LTNQQUNNTHZKOU9pb1FlR2ZNOGhSYnJTLUNROS1YbHpOUmZ2MmxWYmpPWFMwbUdTTGw2Z1gzS1d1cURDS3V2T2pwOFNVQmZsWkFvcDk4ZnA2emVXMlhhNFVrQmpWSVR6N2NYWW9kSlpBQjdsbXd2bW94VWRZTnFXZm5FNms3UjFyVGF0S3lsTkZsLWUzaVVCMFI0b1R5cXhFbzZSSG9BN2h4SXBFaFZ4djBqMHVvSXpBZ3pmSnJtVk91VW5sWU9IVUNRcXR6clA2X1hyLUxsUnRVVWJ6bVF0R2hVMkdSYkEtVlNSazRJNWxSZ2JvMnllai05QU1Edll1Vl9UM0tWd0VCeDhEQV9SaEdlUXNWMHhuNTZjRVJDT2FrYW43MkQybWZzWEo4YUNXQ2RNajNYTXRLNElsa1N1c3pxUmlpWkdpTl8zWm45dEdQZTF2NUUxWVYybWd5OWc2UC1KT2lSZ3o1S21BdG9UWjI3Nm1tOGJzM0loSXNuelVBVUJpaU5nVVhkWHBJQ24tUFFGYjl0RWRfTXNTUW9RZE9pdHFrM3pqc0Rhcm4wamRhcWJsM3VyRG0?oc=5",
+        "published_at": "2026-12-15T14:58:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "Yahoo股市",
+        "related": [],
+        "rank": 15,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "ai": [
+      {
+        "id": "ai:634f9788cf8db2",
+        "title": "ChatGPT可以直接操作你的電腦了！Skydive新功能上線，動動嘴就能讓AI幫你做簡報、修圖",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZS3VTZUxDb05FWGVacmNmMFJ4aExpQmdrV0tWMENvNDlxQjYwc0hXRWl0djZYTXhackk3OEd2VzZQTnhaY2NweEhLX3JCb1czMnRYTlRVanpCNWN4RHExUk9wVTk0YzJKLUdTNXNaeE1qOWdmTDNCeGd2WU1temc?oc=5",
+        "published_at": "2026-12-15T10:42:31+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "數位時代",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:3bff10b7e76205",
+        "title": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」 掌握AI的創新與效益，保障勞動者權益",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WWHRBZmRjMTdxbjVWM1RybXVKcmNuOUR3VHAtU0ctRmpld1dDcW9CSUQ5dV9TWlA4eHpfN0pxTTc0TXh4SE8zcTcyOHltLUNHTk1iMldVTkc?oc=5",
+        "published_at": "2026-12-15T08:51:47+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "勞動部全球資訊網",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:18345df7c70776",
+        "title": "德州一個 911 區如何運用人工智慧管理每年 100 萬通電話",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oUmFfc0tEdDZXZkxiQ3RhUl94TnNZRmJQSFhzRTIxU0lRSklJb1Q2OTNRRGM1UzlqTGFFemM4a2Q5Q3pDSnphdzZBenYya1NmZnYxZ1d6TQ?oc=5",
+        "published_at": "2026-12-15T17:36:12+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "Business Insider Taiwan",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:42aec901efaa6e",
+        "title": "ChatGPT擴大代發郵件與Mac操作功能，整合分頁邁向「會做事的AI」",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtVG41aG9rZlpZdk1GcXJjOWNoM21ON2gzOWRLRFFGcmI0S2l2VnEwUENERnFWUmpzd1hnRGlVWUJsOUg4THFORkdPYnJDXzVCRGlDdlF5dTJsZlV3MjZJSkxoUnBvRUppdHVCRFJnOGs5WEV0enNzUFFR?oc=5",
+        "published_at": "2026-12-15T17:25:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "BigGo 財經",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:6a13210ff4db81",
+        "title": "OpenAI傳擬向華府提案成立人工智慧聯邦專責機構| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xTXBBTThFTFBBdHRvWXFVbHBfZFVRNklHakpCOEJjbHM1V29rbW9OZ0dfV2t4UDBrcmtvQXdpSk56ODR5VHdfQzZQd25zaTVL?oc=5",
+        "published_at": "2026-12-15T13:38:21+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "UDN",
+        "related": [],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:be66ba1138eead",
+        "title": "广告模式AI工具商Freebuff获1500万美元融资，ARR达750万美元",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlVXBUakY4MGdXZGVRWU1zU3kyZm1yTjRNS2U2QWppcHpuTUo3d3VJNng3N2tKNHFaSWs1SERFRDJwbWtVZExMdko0V0EwTXdQV1otUkhQcVh0d2wxNUxFdWdkSzR2dw?oc=5",
+        "published_at": "2026-12-15T14:48:14+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "TradingView",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:27cbb504ff6ddf",
+        "title": "OpenAI 更新 Dotmail ChatGPT Dot 可代發電郵",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6dS1PSWpHbTZSRVRBWmF3d3ZFLWFicHNPTHc2ZmcwRWh1SDFOd0ZHN09uX2tHSFVBaDFUOU9MdGpFRjB4SUpwd2I5YXZzRDFjbWdvNzF4djBzbWNEQ2FwSHdCQW93OExhaXBXdktRVlREUHpU?oc=5",
+        "published_at": "2026-12-15T17:21:50+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "流動日報",
+        "related": [],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:2166280feb99d5",
+        "title": "ChatGPT 能力大躍進，Skydive 新功能操控電腦快 17 倍",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SNk8xZ3Q4dkNNZ0ljaUFfbGtMVmpTN1M5UzhZMWhoalRXX0NJTnNxQURxeUpNa3poN0d5U19HdnpQWk5aaG82YmY5dE9ZdkhMUjdWcXpSUmpvdmlyb0haVHB1MTk0TEZNSFp6dVhjcElGSjhpOVpDamc0eWM?oc=5",
+        "published_at": "2026-12-15T03:45:51+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "TechNews 科技新報",
+        "related": [],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:5b918d398b1666",
+        "title": "民眾用ChatGPT找聖誕禮拜 教會怎麼讓人找得到？",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HdEI5UEdiWkxwTnZIenpHWWhibTlzLTFEWjBjNzVjYXE3ZDlaY21DRXRWUXRSRFZEY0VCRF9wWmJYSmdQR1FJeVdfNV9Lb2hoRURFQlpNZkRuQWw4Q0pDQnI4T0I2emZOYUE?oc=5",
+        "published_at": "2026-12-15T06:42:31+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "基督教論壇報",
+        "related": [],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:6cf6912a26e4a5",
+        "title": "ChatGPT問世4年未引爆失業潮！美國職場不一樣了，大學或藍領技術讓年輕學子好焦慮| 李靖棠| 新聞",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9lNFE1ajBpeUhPendrUjRTRWRVb1BJMlM2RkZWcmtQTXBYd2h0WVNGNS1kQmYwSmZxTFpRUG01R0dIdERkVnl1dl82Z082Zw?oc=5",
+        "published_at": "2026-12-15T12:15:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "風傳媒",
+        "related": [],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:2bb0b9cbd1c891",
+        "title": "ChatGPT 能用說的操控 Mac 了！OpenAI 推出 Skydive，速度達現有電腦操作功能 10 倍以上",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMURuTWFUSHFlZGN0a1J0QUE3ZEpyMTFIVUpMNXhjWXFUWkpkLUxPVVBuMkNQWEFsMmw0OWRRQWhHb2ludUpIRlRURXNhUVJMOUNlSERCeHB4cm9IQUFYR3JVamJRY3VybnN4OTdqQm1QeXRxRXAxaHprRlJua3NXNll0a0wwWUE?oc=5",
+        "published_at": "2026-12-15T06:17:11+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "INSIDE",
+        "related": [],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:2d865bd40d3b68",
+        "title": "ChatGPT開放商家認領檔案 對話代理先限美國電商",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4Zl9GT1Z0aVhZaE5BSDZfdFktbFBnM3dlbkdTQ3ZkVFJhZTd5X0xwLWlLN1N0UFJNMGJKNUVyM3k0dTdvSV93WW5KOA?oc=5",
+        "published_at": "2026-12-15T14:15:21+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "maygoddejia.com.tw",
+        "related": [],
+        "rank": 12,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:3302f1ee744f44",
+        "title": "美國80台政府伺服器遭駭 資安界籲法規賦予防禦方AI工具",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPMDBISExITUZDWG1hYVo0cWxMUTk1RExxYXhhdGluUWdtYXM3SFN1RWpmN01VUHFuenY1UEpuV1NsNzJGaWNQZjZIRU1ZZnRDLVpMR1VRZktCZ1VOTWEydE43bDZhUm9UeldUbkR0T1ZwdDZNZndoclY1eTZOV1dRTjhSejJfMEZ0ZkdMbzJRZ0k2VndRdHMxclpWRkNoU0NXdGhOUmd5OFlseWkxS3V2bC1HYzRrZkdQU3RDZWNDclNDeTBmbzZ2VERTR3VnR2VPNDhMWFM1bGZ1Umd0VDFLdS1GUnFzb2doS3hMNmlMZjEzQnZwc01idlotWWJlRmprTElTbmtGQkRFTW8zU1d5bUVXZFktTk1vRTZXLVdBUEIwcWM4MWNnQnh3WTV5R2FqUFBPYXpYRVRwZXBmNS0yMVA0aVNVLWJ1a0JSTjV3ejUyMzVkeG9vVElYczBRU1RJc0UzRmNBc1BEOXpVZ21hbzRwTHZRcndGLW93UUFuZnM?oc=5",
+        "published_at": "2026-12-15T16:56:31+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "商傳媒 - SUN MEDIA",
+        "related": [],
+        "rank": 13,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:37f4750c47ca37",
+        "title": "竹市AI驅動產業升級應用論壇 四大運動科技創新體驗攤位等你來",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dTF3ZEFxNG44djVTU09ScFVRQmxSUThUaG8yT0xKWlJOWWtjaTJtWUlYaEtDTGRrX1lRZm1JTENpSS02UjlUVkM2TXh1TFdGOTFlLXhpSkM4QU5ZVlZZTGYwOErSAWpBVV95cUxNQmNkYmpDQk1ENEx1Y3o2YlhKMVVJcEhVdXFwZktqYTd6Umh0YjJNSFJWVG1Bdk4wNmdiLWRSRTlJNWdod3lhTFBlODFhWlMzalV0ODBtQVJBNE11WjFtLUVMN2FxVEdlbGdB?oc=5",
+        "published_at": "2026-12-15T11:58:25+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "自由時報",
+        "related": [],
+        "rank": 14,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "ai:7959a41b0b059f",
+        "title": "ChatGPT Skydive是什麼？哪裡好用？",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA2VzlpUDRWQld0bXJaZzFQRV9PM0VnQVZXRVEzcjc2alJlaDNMZ0x4c1drcGdfcF96QzZSZ0N0OTBfRmNxQU9peEZMQTI3Zw?oc=5",
+        "published_at": "2026-12-15T10:14:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "天下雜誌",
+        "related": [],
+        "rank": 15,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "art": [
+      {
+        "id": "art:b8243f73288547",
+        "title": "第三屆大溪國際木家具工藝設計競賽- 設計文章",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRGh0RmVsX2FNTUExcHNHdkY4SFVTRGxhRkw4SnVudGEzVjJDRjdzMnRaX3NSS1p3TkJPWlJHUnVJVDYtMkhubFJmc0tQYzZMOWp6S0JnYlB2aW9Sc1U4Wg?oc=5",
+        "published_at": "2026-12-15T16:03:15+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "黑秀網",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:3400d8459bed80",
+        "title": "北美館 43 週年館慶！2026「北美館日」全館免費參觀，《借我一分鐘》邀觀眾共創美術館日常",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBuaGxmZDE3aWwyRTc1b0RfWHNPYU5ocDZFdDBlNDRrWGdrTFk0MFBCV01udnJvcFVKX2RvNXRibEtJZFZVdE4w?oc=5",
+        "published_at": "2026-12-15T10:13:41+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "非池中藝術網",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:6b764540d64007",
+        "title": "落地而生：中興新村老宿舍變身「工藝村」，四國工藝家在南投長出根莖",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ0E4SEJfc2VQM25IcURVRG9NQ042RjFBT2N2X0VETUtTQk5hTy1DcjUySGlDLWtkbDhxSTlxX3lEVWxOUm90R2pIa3VkR0lPOHlqNEV0a2Jvem44RUEzb19CN24yR18xcEY1ZmJySk5MdVduSm9FbklOeFVEWnRJLVBXVWQ?oc=5",
+        "published_at": "2026-12-15T08:10:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "VERSE雜誌",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:cda407415f9065",
+        "title": "莫內巨幅《睡蓮》亮相富邦美術館！「現代藝術百年」畢卡索、梵谷、馬諦斯 57 件名作一次飽覽",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uYTNyMXk4R2c4d09uazdTYUNBejRVUnFqd3RqSElLeDhTYXB2cFM5MlluZ2xZaEg5RkI3ZlZod0xSaF9aTFBwQnV4d0ZMMUlralE4XzUyZ21DSE5MWmc?oc=5",
+        "published_at": "2026-12-14T20:02:19+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "ShoppingDesign",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:d1c7e285fc87a2",
+        "title": "2026年為了一座美術館去旅行！全台10座值得專程造訪的藝術目的地",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTnZZOFN6RUhvVnZhb0dLV3NPWnViV09TRlpDWGFZWDFZME44cEFwdmduYmszRW0tWHlFUlhUczlJZ3BHN3NKUVY1eWh4M0tFQkdxaFZfZF9MVVJ2bVhuWTdIUTBGeTVRc0dmbjFYOEZ2cDRyNzV1YmlaODZ0dXlMVNIBZkFVX3lxTFBfYUh4bVRWMWRobnVtWndHZ0VKc2YtMndaaTZyRVFmRXNJXy16MVNva05QQjN1TmYtU2l5X2g1cEQ1SXIySlA0RU4zenRXVDBkOWw5MGVEaUs3eXQ3ZEc3Wk9yZF9BQQ?oc=5",
+        "published_at": "2026-12-15T01:45:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "500輯",
+        "related": [],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:8a75e538babb20",
+        "title": "兩岸藝術齊聚臺南東門美術館 雙展交融展現文化藝術新風貌",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2aHBvNWxydjNPMlk5ODg3OEZjYU9SOUl5dGYtSEVZTHoxT2MzekVwYXB2VkEyVVJKZVE3N0hUUUNtYVFaZm5CdUlKbWdmeDNpS0xPMDJMUQ?oc=5",
+        "published_at": "2026-12-15T11:34:17+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "睿傳媒 Rightmedia",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:45b345fdb57318",
+        "title": "彰化美術館辦蔡志忠特展結合科技打造沉浸體驗| 地方",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KRERxMXdadEx6M0daRWM2bUFIYm13QWNqOXBMa0RQc2dnMFYtVXdsZ05HaGpuUHY5QWZiSDl2QWhxV3JLWms1UVFwbVBHN05KZy1qUzhfT2F0WUtqdmNR?oc=5",
+        "published_at": "2026-12-15T08:38:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "中央社 CNA",
+        "related": [],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:ab59cd95fcfb4b",
+        "title": "中美館公布明年度八亮點展覽",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BV1RmYWQ1MGZfM01jRnpJTVFEblVwSDBmVWQ0eHV6M3RJTWREWUtZazRhMVpmam16T2RNYUhmY2tNRjJMSjJGY0RrLWZSaTkwLVE?oc=5",
+        "published_at": "2026-12-15T13:11:40+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "中華新聞雲／中華日報",
+        "related": [],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:2cd6eb91eafe40",
+        "title": "跨越太平洋的織藝對話！桃園市復興區泰雅工藝攜手秘魯登國際媒體共創「山與山」永續新局",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80S0pTNUZxVmdtMTQ0ZUJUQVRpcUl5aGNMVTg3anpod1dVYVRJZUJBUFNVV1hRVGRwOEZ2emlTNk5FdTZCQWc?oc=5",
+        "published_at": "2026-12-15T11:00:46+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "台灣新聞雲報",
+        "related": [],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:cbc0e2f1c85833",
+        "title": "千年工藝造就的醇厚風味 PDO 帕達諾乳酪展現三種風味表情",
+        "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPZlNfVXp5dFpueTdzN2FoeHZqaGxFT2pTemZYWG5jX1RQLXU4OGcybEJUVXRNd3dTNXpxR3ZFblJCdUgtMEF3ZjR2WWZEMXBQdFUxdjBRWW45UFcxcE4tUjVKbFZ4ejRHRjRZbHM2YkVDeHV1TWNsX1QtVjRzX2xCU3lkZVZFbENaaFg4dXJYYlFOMVE0UlhpdVFCeXlMQ2FBek1VV09BU2FCV1JTeEF1UWphTVhpQWRFUE03WFliQlRTUVdNTWVfVkxNN0F2STR2bzRUeEhCNkZybHlrZkVsQUR1Rmkzb3hwbjNHSU9WWGYxeDRLRERETUktbFhmODdHUGhJT0JpZXV1cWNqRHV5c0lVemEydGpaaHlKQWxVWVJsRXJ6VWxxRHNLUG1DR1haU2hmXy05ZmRxTXVkZTB5QnpRVGNqYmtaNVRGdFBSODZyU25xa3l5dWJ6YlB2LVNBeDlnRG1wQmxQZ3p4eUc2VkZBLVFqRFZVYldqNjlCeWZQdmRjRnpJczUtLWRWcmVwLWJF?oc=5",
+        "published_at": "2026-12-15T12:28:02+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "商傳媒 - SUN MEDIA",
+        "related": [],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:8cef4a29e38662",
+        "title": "漫畫大師蔡志忠回故鄉 彰化美術館展出經典作品",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TaklRV1ZaYUVnalMyWFNGR0w5LXNtZkVUbUZLcGNsdmdMMHpEYk1wOFpJMjBpdFZxeTZGTXc4cFFTSmdFZFJhNWY0UFhMRjVweUE?oc=5",
+        "published_at": "2026-12-15T14:59:17+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "蕃新聞",
+        "related": [],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:257317bcc90b45",
+        "title": "無牆的美術館：澳門美獅美高梅的美學日常",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSUI5cGdTMXg4SC15bFVCLVExRUg3XzA5YTVrTjhCMjdJZy1UdDBjbFFhblE3RElEaTQzV0N6SVFncjM2cTBIaDNFUHFGaGF4SlNlRFNGMjFqbGxBU2RKY1ZKOUJCdnUzTVFGUEtkdEU2OHJXOEdyY2daWGd6cmJ6NDNsNzE3ZlNfV0FOeGtDUDNGQmRUSzdMZjl3OXFKNEZWa0ZVMFZxYXVQYmxkckgtSkxzbEJTZ1VPbjg0UVdYRTBfQmNFdWdabjNTSXA0UQ?oc=5",
+        "published_at": "2026-12-15T08:13:49+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "Ming Pao Weekly",
+        "related": [],
+        "rank": 12,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:288f6f61eb898f",
+        "title": "凝眸宇宙的淡泊行者：從新美館「凝眸宇宙－林克恭的藝術與生活」展，重識臺灣美術史的失落座標",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wN2FmdFJPN3lyVjk5VE5tYnJqZk9wNWlkTDZremdNWlc0dUJpVE5qZzFiM21od2V6VHZIbmh0cmdDd1JzZVhYRmdqc0JoN1ZQNXYxMnVBdEZkc3FrNjR4allYMTE?oc=5",
+        "published_at": "2026-12-15T03:30:48+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "典藏ARTouch.com",
+        "related": [],
+        "rank": 13,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:7447392806bdab",
+        "title": "葉佳水傳習成果展 感受客家獅藝文化魅力",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JVTlXLVN6MGNPNDgtWTlobTJPeHIzZnhvajM2b1ZFM1RuTEdmSjZVUXlILVNmU0RMUXBUclJ5bnZzY3QwUVFxX1kxUXd1MkhWS3Z3STA3Rm5LNVVlU01UeWU4dFhDUQ?oc=5",
+        "published_at": "2026-12-15T10:33:47+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "客家電視台",
+        "related": [],
+        "rank": 14,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "art:1244541d3e963b",
+        "title": "南臺科大USR協助金華府獲得宮廟博物館認證 近三百年廟宇工藝受肯定",
+        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1aZ1F0TjVpWWREQnhyNlZNNDhZc1F0aFNNZWpCN2hqbHJwMmYxb0RoaTdseU9vdS1GZEc4MXA3M0FTQQ?oc=5",
+        "published_at": "2026-12-15T08:04:54+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "墨新聞-MORE News",
+        "related": [],
+        "rank": 15,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "community": [
+      {
+        "id": "community:74d3eeaa1292d8",
+        "title": "全球遊戲開發者大會聚焦文化保存 拋軟體開發終局思維",
+        "url": "https://news.google.com/rss/articles/CBMihwNBVV95cUxPWkJ4cG9BRzgwMVpVLWRZTFpxWlc0My1qQzN5Mko2Y2RHZnlWa2NiOWt2N0lLVm92RDhyU0dneDNWRXJVdE1fc0xBQW15eWpEODdaRkRMdEZIUnBXTExjQ0ZjVUp6OHFFd1EzMGl1ZHlwbDJhYW8zaExzTXhoMVo2cXFmMUQxWlpGdGxJV2prazN2MGw5Yjk0dkYxb3prblVyajNRaEtqYTE1MmYzR0Z2RTczenFfa3JmZEVXbXhqakN4cTNyYm1mZElFLVRaNDhfTXljc1lrXzhpVjRuUHR5WjktZjBNOW1CWERLVVNYazBnT0x6d2x5T1lBQzlLdXl5THBjd3JZQnNZSlVmY21JTEpuNWg3ekM1U2J3ZkRWVEZhRTM0ZzcxbDZpMlJzdjZzZUJGYVQybXFBMHZpdXhFbkE1RkVURFQ3Z0Z1c1Fpd1VDVkxzM3pvcDU4NHljVTdiLXZxRjEtN3QzUUdubmVMRkFHY3JGYWdDUFoxUFNqaTI1a3FZQ3dn?oc=5",
+        "published_at": "2026-12-15T18:32:45+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "商傳媒 - SUN MEDIA",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:0d567e3a5fe6e2",
+        "title": "社區力量讓馬祖文化持續發光 9組社造團隊展現年度豐碩成果",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE85RklFbjJRSmtmeUhhakNJanFCQ0pwZUVEVnhYSlFHU2hyR0FIcHJkWXZnZ1lPT0hraHJvQ0RQOGFpZFFaY0tJ?oc=5",
+        "published_at": "2026-12-15T18:24:55+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "台灣新聞雲",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:c57c82437902bc",
+        "title": "從文化保存到創意轉化 臺南市文化局持續累積城市文化競爭力",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WQUJVWU9qbnpsMEVtZTBWYkV5RE5qRGI4cUNOcWRWRmJNN2dRemQwc1ZOcl90UFhtZVRlM00yTTJ4M3NUTmdTdlFqcFUzM29oaWs5blk0eDRfQlJEX0pYYTBwcS05dWx1?oc=5",
+        "published_at": "2026-12-15T12:25:48+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "視傳媒",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:a677c4ed934f1e",
+        "title": "大葉執行南投文化局兩大計畫 聯合成果展發掘在地文化特色",
+        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxNYmp0M1NFZTk1R2xKcHFWS1QwX0lXbVJyMllxRUREeHhuR2RXN2ZFczVtV2FjVzc2ZXNZU25MY0p0bExtZ1Fvak9wT3VCMzVTNmpQSDVtQ3NzYmlVX3A2NHZHeHJPMUVsdFBIN1oyMUNBdE9PYVFXUVlvR1pBRXh6RWQxQ3RjeEVqLWxqUDI5UURCUFZhWWV2VEhXNlFiMVJraElOb1VTQXluU2xZaU5TR1hEUHNzN0pUQjVzbk4xb0NMVkpMdlBaRTUzS2J3SGxweU9JXzE4cmRvRTQyNF91UWhycnZpVXlHYXB1RWdRdlV5TlcxNlhnQUIzV2RFd0p3MVowWXQtLWNsSUtqM01TcXA4WDBYWFc5d28yWjdlU2RLdUgySXpKZlphai1hekhpTU0wT2U3ZVBxYWZkVW1IdHNKY0ZUcTYzOTlqUjZhZFU1STBDNnZteVBOMGs5NnVxTS16Sy03VkYzNnlzWVh0QVBHLTh3YmVKT2NIbjBMalB6cWowdUlmS2tR?oc=5",
+        "published_at": "2026-12-15T13:49:04+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "台灣好新聞",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:d77e0b32a4cf57",
+        "title": "嘉義「＋1圈」地方創生成果展",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY2ZJdFBNT1pINEpGd0oyakxLcmlrcl9IMWpJd1k0aFBQVkwwb242R09HZklwcVN6MjdZRE1PQVFpV0NRN3hxU3UxSnlQVm5sTWFsbFYzT1Z0Yk9GNFhhbHBrNWpRWVFENjk3WEVwSjBXcDVhU3BhNzRfRDRSc3VhNTVsVkJ1MEwyTFBPXzlPTkxEd2wwWU5uaVN3?oc=5",
+        "published_at": "2026-12-14T22:43:33+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "自立晚報-",
+        "related": [],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:8495dfc23c0aff",
+        "title": "客家日常有滋有味 花蓮客家嘉年華傳承生活智慧",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51anVHSHFkd2RUcFZJaERmZFRjMG1lQlBFZ0RmOUkwazNDZC0tQ01LUzRBTGNBSTlzOWFtQ1hucVh1bnV3V2NYUEE5bDMzSURrLURfcw?oc=5",
+        "published_at": "2026-12-15T07:04:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "東森新聞",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:80dd83e561183e",
+        "title": "文化妃起來 累積城市競爭力",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PVUN2OW9UTXhjMmE4XzJiYWJrTlhVejh2YmJacWFSU2sxaklPbmNvcWh6TTRDdG5zZWFmUGlCZGpnaTRJM05jWVh2RnBXQXJvYlE?oc=5",
+        "published_at": "2026-12-15T12:05:23+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "中華新聞雲／中華日報",
+        "related": [],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:03edd0b2b4315f",
+        "title": "週末逛市集挺創業！桃竹苗分署「微光市集」12/19新瓦屋登場 集結15家在地好物",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hZW5mNFNncGxiRWI1TjNUMkF0dEw5ZjQ1ZW4talBRNzI2QVNvczh6VWZsd0tlaEhkR1Y5OUdLUW9fSEVTdVJfM3d4dHAyQ3hpa0E?oc=5",
+        "published_at": "2026-12-15T08:46:35+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "蕃新聞",
+        "related": [],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:22aaec7a6dad39",
+        "title": "15家鳳凰品牌齊聚！ 桃竹苗分署微光市集創業分享會12/19新瓦屋開張",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KTlR0UEtNc3l3M2RpaEV6anRjOUtwQlgwa2FkQmFIWEoyNHItWndCR2pUT0I2QlhxY3BTMnVwTEI3Um56S0FVM1BmeHdYc04wQTNDWjBiaw?oc=5",
+        "published_at": "2026-12-15T05:17:20+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "焦點時報",
+        "related": [],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:24c99e99d5f146",
+        "title": "桃園客家文化館12/19翻修新生 金曲歌手、人氣男團接力開唱",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KYUtCYmpqTkVPaHR1ei13V01JSWFTdU1rNDZnNW9wR1dwMzBObHN5YTd3ZU5aVmh3VGFyZy11cE5QRk5MRWxVZzJHUzVCUm9QOG9FNEVBOFF5V1I3MURMRDZTRl9kank3bDBhM05R0gFuQVVfeXFMT0phS0JiampORU9odHV6LXdXTUlJYVN1TWs0Nmc1b3BHV3AzME5sc3lhN3dlTlpWaHdUYXJnLXVwTlBGTkxFbFVnMkdTNUJSb1A4b0U0RUE4UXlXUjcxRExENlNGX2RqeTdsMGEzTlE?oc=5",
+        "published_at": "2026-12-15T14:59:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "自由時報",
+        "related": [],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:d85d7e95c61a96",
+        "title": "崑大跨校USR交流走進台江 探索地方文化與永續實踐 | 中華日報",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YNVROYTNLV2o1NGVzVk5JendYNS0taTZ3WTVwQWpER29KN1BveUlSR1NCVXN6akV1NHZILXVtY093dFhkR0I0WUI5SVZwZkNyQlJSWmh3?oc=5",
+        "published_at": "2026-12-15T03:32:15+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "LINE TODAY",
+        "related": [],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:60820bdf5563e0",
+        "title": "築夢力量大！12/19新瓦屋「微光市集」 15家鳳凰品牌秀創業活力",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnbDlLOG1OWEVMd0RoLVl5SUFDUW1sVVFXSkRNMUVVTV9nakx6UDE2U2lsZ2RNZUY2V3Y4ZWhyVnQ3ekhWUVVSSGt5Q2hmZHJfckE0VElPVGFXZ1FIektNYXItMUrSAWpBVV95cUxNRl9HSk16emwyRDZaQlNZZHA2ZHJ6bnNTM0trZDlhYUI2WTE2WnFOVG1fMEMzUVdUOTBtVmw2RUNma1lLY0Z2aEhDX2pNT1d4Z2FYZXFhZXgxSjdCTXJ3b19FbFB6Sm5MaXp3?oc=5",
+        "published_at": "2026-12-15T02:26:15+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "自由時報",
+        "related": [],
+        "rank": 12,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:29ff548c52ef1a",
+        "title": "AI科技助攻樂齡健康！明新科大USR十週年成果展長輩免穿戴就能玩體適能遊戲- 社會新聞",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTThpTWdjdFc2SDBSaVRxWjNKTUpMME51MU5OT1F6TFRWMU5mSU1vOXFTU0dIeHZWLWV6NjN5NVIyNTdYMDBvRHJFdlNkTF9wVHhBakFTMkgzSElycWFXZFZCdmFPX3Z6b2ptQXFtWU00a2UzRGdqLWZEcGhVY0dYdGdxR29GNWNJdVE?oc=5",
+        "published_at": "2026-12-15T03:06:08+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "PChome Online 新聞",
+        "related": [],
+        "rank": 13,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:45eb8e96b14381",
+        "title": "「客家青年諮詢委員會」培力工作坊登場 深化客家後生公共參與",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sb0p1Ni1qMTQxNmw2RGtZNkNibzlKVGROQUl5amlUSEsxdUZwdExzZ1J1OGFoQmpFa1plY1g4WEhaSzBfVlpYaUZ0TkJ6WWdJM0E?oc=5",
+        "published_at": "2026-12-15T01:44:18+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "蕃新聞",
+        "related": [],
+        "rank": 14,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "community:3886eed6a973e8",
+        "title": "支語警察與文字審查怎麼運作？拆解全景敞視效應與巴夫洛夫制約，為何自我審查才是認知作戰的終極目標",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHBqalBSYnZILXhXRmYzcnd2U09GSnNnbjhtOW5MeTMtUFdPRk9UTlRXb1BNOVhpUXo2OHU0bnhJMUlJUlgzLWFCM05USWZvbk9ENy1xYjdQNkdwZU55SS1EcWhlT1ZBUVZsbU1jZlV3Rm9ub2xjUi1FMzVpLWZfR3dsRzhJVzU1dWNoQjNQSklvNDZaR1ZZcG9B?oc=5",
+        "published_at": "2026-12-15T15:26:30+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "鷹眼觀察",
+        "related": [],
+        "rank": 15,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "education": [
+      {
+        "id": "education:580c5f4cf364e0",
+        "title": "北市實驗教育機構傳霸凌？打匹克球低年級童疑遭勒頸踢踹",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XaUNhcG43ejRVWGZmaHRwcTlHQWxwTTQwMVRTNlF2LTdJT3c5d3E3ekZ5SUVIdDd2V0FtN1NwUS15QWRNczJ4a2JFMjFkUldUOW5v?oc=5",
+        "published_at": "2026-12-15T08:13:19+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "中天新聞網",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:796770f1ea79bc",
+        "title": "生產力局辦展覽 展示最新AI教育科技方案及智慧教學應用",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQZkphcnFELWMtZEc4cXJGUHBZcU1ncnJjRzhrdEdSVnNmZUZSQ0dzcU1tcUlzdlhfajhCelpHMGd6QTZNTHBJQkdqbnhpZXk4cWczNjFlZWZpa2tFY1BfUEdmQWlsMVpRdkxDOWZNUDdfbll2WERvdWRPX0Z0RTBLdEo4cHhqMjVsOHh4cFAxenV1dFF5WngybG5Oak1CSDM5SnpXTDlrRnh6OWpPVjJDOFFtY3NnNjNWNWl6TS1UYmpzS09hOWZEWHVPd2Y3elRRanJYNmFzNmk2M2x3R1FLUnduUGstenNmbXB5VElvbkN4V2xmNjJiRXRGM29KZml1RnBlYTRTWWtIeXdoUnk5eFNFZWExYTFTTUdQZmRJUjZvZ0xNUEEzcV9GREltWFFDcmlYQUhtMmZxU2wxUEtwMHc5R2E1R3lVVlNUQURsdVZMMEVyMG9rcXkzb2N6X2ZOSl96Tmc4cjYwdw?oc=5",
+        "published_at": "2026-12-15T03:50:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "TVB",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:ec35c05ddc2dc4",
+        "title": "竹市數位實驗高中 鼓勵學生自主學習動能",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IcFlEc3Z4OVJ3enpmT1J4N2hTbXFtakExZlhvQ0E1b2xZaENfQkdaTk1iNFcxaXJpRTN3d3BsOVhjSmtVYXE3dmc2UWRqM1p6WURMTg?oc=5",
+        "published_at": "2026-12-15T10:49:18+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "新頭條",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:f3503d8d7c293b",
+        "title": "G20峰會一邊劍拔弩張、一邊優雅交流！梅蘭妮亞邀各國元首配偶談教育",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XVjlyN3h5b1hJQ0tQVlRIMHNER2tOaHZSSkVMY0pONnpPOE54X3A5RldmUlVaT1dPYjJ5Y2FBYmRMODU4bHE5R1dQNVE5VUk1czlBRS0wMkQzaTQ?oc=5",
+        "published_at": "2026-12-15T04:51:48+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "Newtalk新聞",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:aa0ecf0188de06",
+        "title": "生產力局夥三星推動AI教育",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPV0tMZ1pQZzd3djdlUldDdkpXcEljRU9maWVtSTdsT3EzNFlDU0RqaFhjV3hsU2ZZVjdJMG83OEl1MFhLdDlJMF92VXhNMGJrVUtEQUF3SHRxX0tpTm9sYVY5dXh5VnpSZTFldlRQZVBvcHhhcXZMVkw0R0pnSDFyZDJmX3oxRllmUHpLME1VVWZjTFEtZWhmY0tsRG9nMThSOUFUWm9zdENCZXFiWjhtZFUyaXZNbW1zeFhCdVNvZmd4RDZ4Qkp0bmRpWnR2UmJxajU3ZzIyLXQzTFM1ZTBLU0pCRjhYR2liemc?oc=5",
+        "published_at": "2026-12-15T18:18:28+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "信報網站",
+        "related": [],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:5917134c52f511",
+        "title": "香港教大深圳教育發展中心及深圳研究院開幕",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAydEJQV2xzY292T3VvLWdqenpVcEp5Ulc1bE9UUURxV3pjdUJRb2tXMi1DZ2pMUXBDY2F0R1Q4djdDMk4wa21PTHlXWjZqNnk4U0lkeVJoNGkzamgxYVd0QnVtcWlvRFBqQjRxMWNVVQ?oc=5",
+        "published_at": "2026-12-15T13:41:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "www.hkcna.hk",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:534d637b2cb309",
+        "title": "教大深圳教育發展中心及深圳研究院開幕推動大灣區教師專業發展與科研成果轉化- 神州",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCNlZPU0ZZQ0xPTjU2NTltWHhsN1pRRWJVbjUzd3duVFBaYkRDRHVIaVRRS1NnNVdVTTRhSmpsN0d2NjFaQ0NqZW41T0ZoaUhTdXB2YTVkR1V2SFhLVnE3c21hdnEta01NNURvajV4elBWM09sbThr?oc=5",
+        "published_at": "2026-12-15T11:00:10+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "香港文匯報",
+        "related": [],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:a4a7af3aee8cb5",
+        "title": "滬港大學聯盟年會於港大舉行 共議下一階段合作",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVlV6aFBvX2hFUlpwQmFjWjgzbE5aNmRJaHBEbUpUUmgzWGpZQ2dzMHdBQklIVTU2Tm44a1BFeGxvczhlYXZUNGc5R0llNFctckNkZ19qVUlYbHZVLVROakJfeUpObC1MREEyaDRkNFN1Qjh0TnNIYWVHOU1Pck5tajh5WkhMZUQ3R0JWUFRSRUNNd3dqaUYwdmRjZUJwV1RTYTNVVExhNmFHQQ?oc=5",
+        "published_at": "2026-12-15T07:12:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "The University of Hong Kong (HKU)",
+        "related": [],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:4499bc4f5b2af8",
+        "title": "親職教育獎勵計劃表揚逾500位家長",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUdZZUZSdXhRLTFiMGlFbHk3bnRsMVNQSzJhaGlnVTdscERLMUh4LUNLUG5lZ0kxSnJQVTN4UlMwVGlHWm5rdkhjX0VUTFdpZ1d4ai13Zm5OSFR3TnhUNkZNREVCMGxlYXk1U24tS214clpLem9oajJ6VTBfSlN2OF9leDNTUzBram9QazRmQ0FvMjA?oc=5",
+        "published_at": "2026-12-15T08:35:30+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "TDM",
+        "related": [],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:3b8734291e071d",
+        "title": "桃園區42校家長會凝聚教育力量 簡慧雯接任區總會長",
+        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQUUVwcDVuS2JZVS1MNE5XWjZPQjBFNGE3VERBOGpUU3JKaDEwN2RseHIxZG1WMk5UZ3dBOTZ4V3MzSTBGUi1ZbG5TRUI3R0ZwdmhRY0I3VkJCb0hGWWpnTWljMGVFS3pmRnJzb0RJX0JIVDZyQVBiY3dWNzB5RWVJd2NjZV9SRjNNYXN1MGg0MEsyTm1vYTFYeFBzQ091SzdrMUsySjVIYXFiREgxbG94cHJCLTNZQ29WeFU4Q1hfRExTUy1tU0VkT1NjbHR1NVNqZDdYTjRRbkI2aHA2S2c0S1Bod3R5YmxtRlV6Z2ZTSkIyaThzR0RseEliWG9YaDg2czBvbWFDVlN6V2dFVTM2TzVkV1M3RXNJcWMtU1JFY2hQcS00cXMwV3ZDQ0RmYzZQUHMySzNRV2s4dlU3b3UxZERLaUFxWGRLbUlwNzR3?oc=5",
+        "published_at": "2026-12-15T01:26:26+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "https://www.yesmedia.com.tw/",
+        "related": [],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:38c7daef2eb1fb",
+        "title": "生產力局夥三星電子香港推動AI校園應用",
+        "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPWlJ1YzRXWVdYRGJ2ZEpFLUJGM0VVNG8yQWRrS08zQ0FRbk5TRUF4cFdNcFJmdnhsTDhITW1UWlh5aG9BLVI4VkdsUEdEV0NQMU40d3hnclQzb2ZEaVBkZVZvSHlkTmxFdWh2RkJGVjJReGVJZEFNeUdDbVNmMXIyN3JCb1pKeUd6eUc2UG9INVZoa2hPcFpCR1lydURsRXZpcnFkTWJHblhzZ1NERkJrdEZZd3FvVmhua0x5WmRGQVR2eDlvZF8xM3E2eDkzMGZtbnJOYjAxdUVQT1BKeTdOYmQ3OU5aXzJMcFNZX3BKcWFPdjNLVk15eHYxRHlldjgxSEppcXZnemlDY2tKVlRXZjRlakpQSU9CYVFQcG84N0ZKTVhObzFkcDl4TVItLUk0LVdWYzRnejI?oc=5",
+        "published_at": "2026-12-15T05:56:56+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "信報網站",
+        "related": [],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:cffebc3683c597",
+        "title": "「創新．香港展館」於「創業日2026」圓滿舉行- 國際新聞",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ3h1X2pURThaOTBzbkZNb24tRDBySF9mYmN6enFKTFJkTEJVNnRiYlVjZFloeHQtbGpsV2YtczhRdXhJUVU5blpHRTl6TVVYRjgyUjZPbWtzM0FYQjVwUHNWd3h0NEdYSlAtdGoxcTJPcVZ4ZkdMUmppYmVYUWw3RHBldV9UMEYteXRj?oc=5",
+        "published_at": "2026-12-15T01:00:00+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "PChome Online 新聞",
+        "related": [],
+        "rank": 12,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:6e3cfdef30763a",
+        "title": "檢討人才引進 推動高教發展",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTRCbUdpMjk0bDRzZ3RjNFlvRnh1UWJ1ZnJfS1dGZXpFbTI5WUtxNGRubVBUbi1NUUZDaVhma3RGQjJjbk9vbUpTVjhWOG9uT1NPSldNeENhaVZfUDZtOWFBcm5FMzJvVm1sYXV5dXp0VEJCOWlIM0xBWTFveGg5SGd2WTZLWlI2VEg2VGstWTJpZw?oc=5",
+        "published_at": "2026-12-15T12:17:08+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "TDM",
+        "related": [],
+        "rank": 13,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:b52dfe5a5eb572",
+        "title": "桃市家長會長協會桃園區總會長履新張善政：深化親師合作提升教育品質- 社會新聞",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdC05bGVaN2NBcjZqbllUSGY4WXNBcU9ZdmJQNzZVRF9TcmhfR3BEQ0xTZTVsM1FTU1RNYnlrNjN5U2NHRlJhY2ktOG5vWEI2ME44S2xrdFBtOS00dXEwcGxGRjVJNzhrbW1BaGN0RW5vQ0ZtY1VNNGxfT19hRWprdkpKcUhIbzNIS0pV?oc=5",
+        "published_at": "2026-12-15T01:43:15+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "PChome Online 新聞",
+        "related": [],
+        "rank": 14,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "education:65e92a6be608f2",
+        "title": "教大深圳兩大平台啟用 結合科研及教育優勢",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNOXVtakJoeTRWNldNWlZCX0Zla25ycU84Wm1BS1JvRFhHTGtOWVdKZ1JMU1JLWUhKRzgxZTREN1JJMXlyWkU1SkJGQVRRVE83MXN6NzhJeEVGS3hXallSUzRsUDk0R1NRZWttbjNPaFVBck03Zk9YaE5mM2VSMThxX3NvREluSmlYcTJ5U3BoMGFQNWJrUTdPTDBnZk41RkhfUUwyV3BMXzdZWC1tRlp5Zm1TanktVGdzWXRVR1RLNURaVTRUNEpIWDM0MTMxVVBCQ0RKSTZCbk80dF92NFV5RUl4d1JzX3lKV2xXeGhMY21oNHVjZjZ3Y0tnazlkZ1V4WENZMWp2U1VxYmFnam9OQXJBcHRVbVQtRmlOcXRXQzRhc1VXUmVBUGhySkRrWDZYSF9CQU56aEt6NlpZUmtOMS1R?oc=5",
+        "published_at": "2026-12-15T12:59:50+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "星島頭條",
+        "related": [],
+        "rank": 15,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "business": [
+      {
+        "id": "business:97685c8bec48b1",
+        "title": "統一超拓無人店 首度導入AI視覺+機械手臂",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc09XcW1ITFI0eTg0TmtwUlBKZHdlR1pBS0RjNklvbVUwbFlLLTMzVkd4Nml3WDZOM00xVkF6LXBTaE5Hbms3allKaUJicHptQW9sWVZfWFFJNDFwMGZKdzBMa3g3djlZbVY2Z0ZPQjIwMkMtUU1PSjcybmZMLTJTU2tEQmpRRWs2MEFVZkt3UGVhQQ?oc=5",
+        "published_at": "2026-12-15T03:17:20+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "台視全球資訊網",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "business:5feaa6d42b66a9",
+        "title": "百家經銷夥伴齊聚見證！樂石晶攜手陳美鳳啟動全球代言以「石晶美學・匠心築家」打造石晶地牆全新開端",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qeHNudU5XRW1JcmZsX0I5RTIta1pOZmZlTFUtOHo0ZWpxS0FJM2hWam04UG1VaXZwVlpaTWozS0lqVnk4THJnUlNwZ3l4UTczYVdaSjltT1k?oc=5",
+        "published_at": "2026-12-15T10:53:34+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "頂尖傳媒-",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "business:674405e18e96c4",
+        "title": "男友升職年薪150萬！她「年薪90萬」遭嫌棄心寒：開始看不起我- 生活新聞",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNWlUVzJpWU5tT2lNel9CU1U5UHpsQVhRQjEzZkR5NEtVbDNReWJjTnJlUWxNXzQ4UXhEZERXZUd3bG00ZnhOdVpmNi1EdWhudEl4OGZBV0ZsQkFRR2k0NHZoZElNbGNEYm9VaXVxMVVYRkJXWVV5LWdsSjczLXVkRzdnSVRxN05h?oc=5",
+        "published_at": "2026-12-15T11:38:53+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "PChome Online 新聞",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "business:d484996d5a999a",
+        "title": "百家經銷夥伴齊聚見證！樂石晶攜手陳美鳳啟動全球代言 以「石晶美學・匠心築家」打造石晶地牆全新開端",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zbGxnUWl4OUx2SkhwRzZPU3JCbk1kZmxsdGxNNkxYZXlKOXlXS3ZIc2xIWEttdnZpWXdReTNkMEctUjc0cTBVNXZLTkJmRThNQlRN?oc=5",
+        "published_at": "2026-12-15T08:41:29+00:00",
+        "value": "",
+        "value_number": 0,
+        "publisher": "警政時報",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "github": [
+      {
+        "id": "github:1555e95357bfb3",
+        "title": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "published_at": "",
+        "value": "+1,689 stars 今日",
+        "value_number": 1689,
+        "publisher": "Autonomous Hacking Agent for Red Team",
+        "related": [],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:8a65a0a27ddd0d",
+        "title": "heygen-com/hyperframes",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "published_at": "",
+        "value": "+3,188 stars 今日",
+        "value_number": 3188,
+        "publisher": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render ",
+        "related": [],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:2d4806ae336e6c",
+        "title": "NousResearch/hermes-agent",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "published_at": "",
+        "value": "+671 stars 今日",
+        "value_number": 671,
+        "publisher": "The agent that grows with you",
+        "related": [],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:36b12bd825b2a9",
+        "title": "horizon-rust/horizon",
+        "url": "https://github.com/horizon-rust/horizon",
+        "published_at": "",
+        "value": "+1,215 stars 今日",
+        "value_number": 1215,
+        "publisher": "Minecraft 26.3 rewritten in Rust.",
+        "related": [],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:18d18164335c60",
+        "title": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "published_at": "",
+        "value": "+2,655 stars 今日",
+        "value_number": 2655,
+        "publisher": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources",
+        "related": [],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:1e49a71d3f4c53",
+        "title": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "published_at": "",
+        "value": "+589 stars 今日",
+        "value_number": 589,
+        "publisher": "An agentic skills framework & software development methodology that works.",
+        "related": [],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:55771da7c444ee",
+        "title": "mksglu/context-mode",
+        "url": "https://github.com/mksglu/context-mode",
+        "published_at": "",
+        "value": "+970 stars 今日",
+        "value_number": 970,
+        "publisher": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works",
+        "related": [],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:e94c5b2998cd84",
+        "title": "shiyu-coder/Kronos",
+        "url": "https://github.com/shiyu-coder/Kronos",
+        "published_at": "",
+        "value": "+109 stars 今日",
+        "value_number": 109,
+        "publisher": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "related": [],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:6ef6a81d18c423",
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "published_at": "",
+        "value": "+904 stars 今日",
+        "value_number": 904,
+        "publisher": "Skills for Real Engineers. Straight from my .agents directory.",
+        "related": [],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:b3660b9c3ee553",
+        "title": "danieldaeschle/rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "published_at": "",
+        "value": "+616 stars 今日",
+        "value_number": 616,
+        "publisher": "A fast, native Microsoft Teams chat client.",
+        "related": [],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "github:d319eba04df291",
+        "title": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "published_at": "",
+        "value": "+232 stars 今日",
+        "value_number": 232,
+        "publisher": "OpenAI Plugins",
+        "related": [],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ],
+    "hn": [
+      {
+        "id": "hn:c850d2242b0efb",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://news.ycombinator.com/item?id=50906571",
+        "published_at": "2026-12-15T16:03:32+00:00",
+        "value": "1009 points",
+        "value_number": 1009,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906571",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 1,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:00c6c602897071",
+        "title": "Technical Review at Oxide",
+        "url": "https://news.ycombinator.com/item?id=50895419",
+        "published_at": "2026-12-14T19:25:33+00:00",
+        "value": "489 points",
+        "value_number": 489,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50895419",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 2,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:efb4d6630b19b9",
+        "title": "Principles of Loop Engineering",
+        "url": "https://news.ycombinator.com/item?id=50903585",
+        "published_at": "2026-12-15T11:35:41+00:00",
+        "value": "438 points",
+        "value_number": 438,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50903585",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 3,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:10892272bedab3",
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "published_at": "2026-12-15T15:26:14+00:00",
+        "value": "331 points",
+        "value_number": 331,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906074",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 4,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:acf891b83bf6fb",
+        "title": "How to get P-384 certificates from Let's Encrypt",
+        "url": "https://news.ycombinator.com/item?id=50854178",
+        "published_at": "2026-12-11T15:14:40+00:00",
+        "value": "252 points",
+        "value_number": 252,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50854178",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 5,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:aa177d16decb06",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://news.ycombinator.com/item?id=50905666",
+        "published_at": "2026-12-15T14:53:47+00:00",
+        "value": "154 points",
+        "value_number": 154,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50905666",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 6,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:e0b30a3ed68e1b",
+        "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+        "url": "https://news.ycombinator.com/item?id=50870037",
+        "published_at": "2026-12-12T21:46:23+00:00",
+        "value": "144 points",
+        "value_number": 144,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50870037",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 7,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:c21a17cdb4278a",
+        "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+        "url": "https://news.ycombinator.com/item?id=50906896",
+        "published_at": "2026-12-15T16:28:08+00:00",
+        "value": "143 points",
+        "value_number": 143,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906896",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 8,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:207249f37deeac",
+        "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+        "url": "https://news.ycombinator.com/item?id=50906352",
+        "published_at": "2026-12-15T15:46:38+00:00",
+        "value": "127 points",
+        "value_number": 127,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906352",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 9,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:4bbd61e05a01a2",
+        "title": "Polish Diacritics: How To?",
+        "url": "https://news.ycombinator.com/item?id=50887502",
+        "published_at": "2026-12-14T09:21:01+00:00",
+        "value": "112 points",
+        "value_number": 112,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50887502",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 10,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:3d6b0485804931",
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://news.ycombinator.com/item?id=50906148",
+        "published_at": "2026-12-15T15:31:05+00:00",
+        "value": "109 points",
+        "value_number": 109,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906148",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 11,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:90674e906d651f",
+        "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+        "url": "https://news.ycombinator.com/item?id=50872035",
+        "published_at": "2026-12-13T01:53:21+00:00",
+        "value": "97 points",
+        "value_number": 97,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50872035",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 12,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:613ab2bb7b8fbd",
+        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+        "url": "https://news.ycombinator.com/item?id=50906936",
+        "published_at": "2026-12-15T16:30:49+00:00",
+        "value": "93 points",
+        "value_number": 93,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906936",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 13,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:4fd6b21f58c1e1",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://news.ycombinator.com/item?id=50906767",
+        "published_at": "2026-12-15T16:19:24+00:00",
+        "value": "88 points",
+        "value_number": 88,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50906767",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 14,
+        "movement": "untracked",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:a97e19691d7c5a",
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://news.ycombinator.com/item?id=50907779",
+        "published_at": "2026-12-15T17:26:23+00:00",
+        "value": "74 points",
+        "value_number": 74,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50907779",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 15,
+        "movement": "untracked",
+        "rank_change": 0
+      }
+    ]
+  }
+}
