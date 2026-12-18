@@ -1,0 +1,1354 @@
+{
+  "schema_version": 1,
+  "date_taipei": "2026-12-18",
+  "generated_at": "2026-12-18T05:30:55+00:00",
+  "comparison_date": "2026-12-17",
+  "note": "Google Trends RSS 熱搜量級是估算下限；新聞為來源排序；GitHub stars 和 HN points 不可跨榜比較。",
+  "source_status": [
+    {
+      "group": "tw",
+      "source": "Google Trends 台灣",
+      "ok": true,
+      "count": 10,
+      "error": ""
+    },
+    {
+      "group": "us",
+      "source": "Google Trends 美國",
+      "ok": true,
+      "count": 10,
+      "error": ""
+    },
+    {
+      "group": "jp",
+      "source": "Google Trends 日本",
+      "ok": true,
+      "count": 10,
+      "error": ""
+    },
+    {
+      "group": "news",
+      "source": "Google News｜台灣新聞焦點",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "group": "ai",
+      "source": "Google News｜AI 與科技",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "group": "art",
+      "source": "Google News｜藝文與設計",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "group": "community",
+      "source": "Google News｜地方創生與社造",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "group": "education",
+      "source": "Google News｜自學與教育",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "group": "business",
+      "source": "Google News｜商業與行銷",
+      "ok": false,
+      "count": 0,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "group": "github",
+      "source": "GitHub Trending",
+      "ok": true,
+      "count": 11,
+      "error": ""
+    },
+    {
+      "group": "hn",
+      "source": "Hacker News 熱門討論",
+      "ok": true,
+      "count": 15,
+      "error": ""
+    }
+  ],
+  "rankings": {
+    "tw": [
+      {
+        "id": "tw:de6af80d214f00",
+        "title": "紅包",
+        "url": "https://www.google.com/search?q=%E7%B4%85%E5%8C%85&hl=zh-TW",
+        "published_at": "2026-12-18T04:40:00+00:00",
+        "value": "5000+",
+        "value_number": 5000,
+        "publisher": "Google Trends TW",
+        "related": [],
+        "rank": 1,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:a2a8f970bf6c8c",
+        "title": "秀泰影城",
+        "url": "https://www.google.com/search?q=%E7%A7%80%E6%B3%B0%E5%BD%B1%E5%9F%8E&hl=zh-TW",
+        "published_at": "2026-12-18T04:20:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "台北新百貨「南港國際SKYPARK」登場！串連影城飯店、昆陽捷運站",
+            "url": "https://www.bella.tw/articles/design&gadget/61717/taipei-new-nangang-international-skypark-mall-landmark",
+            "publisher": "Bella.tw儂儂"
+          },
+          {
+            "title": "秀泰拚當首家影城股！明年1月初登錄興櫃北高雄、南港新據點接力- 產業",
+            "url": "https://www.ctee.com.tw/news/20261216701394-430503",
+            "publisher": "工商時報"
+          },
+          {
+            "title": "全台首家影城邁向資本市場！ 秀泰影城申請登錄興櫃",
+            "url": "https://finance.ettoday.net/news/3290017",
+            "publisher": "ETtoday財經雲"
+          }
+        ],
+        "rank": 2,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:9cd908a37ee67f",
+        "title": "milet 演唱會",
+        "url": "https://www.google.com/search?q=milet+%E6%BC%94%E5%94%B1%E6%9C%83&hl=zh-TW",
+        "published_at": "2026-12-18T04:40:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "milet首攻小巨蛋！亞巡壓軸獻台北 售票資訊一次看",
+            "url": "https://ent.ltn.com.tw/news/breakingnews/5676727",
+            "publisher": "自由娛樂"
+          },
+          {
+            "title": "日本全才女神milet首度攻蛋！ 明年4月登台北小巨蛋抽選、一般販售時間一次看- 娛樂",
+            "url": "https://news.cts.com.tw/cts/entertain/202612/202612183113314.html",
+            "publisher": "華視新聞網"
+          },
+          {
+            "title": "milet亞巡台灣站2027年4月台北小巨蛋連唱兩天 票券採實名制登記抽選",
+            "url": "https://www.4gamers.com.tw/news/detail/84071/milet-confirms-taiwan-of-asia-tour-at-taipei-arena-in-april-2027",
+            "publisher": "4Gamers"
+          }
+        ],
+        "rank": 3,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:4cb355f52f7905",
+        "title": "星巴克買一送一",
+        "url": "https://www.google.com/search?q=%E6%98%9F%E5%B7%B4%E5%85%8B%E8%B2%B7%E4%B8%80%E9%80%81%E4%B8%80&hl=zh-TW",
+        "published_at": "2026-12-18T04:30:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "星巴克買一送一剩今天！大杯55元起 今「購物85折」送好友分享券 | 美食旅遊 | 生活",
+            "url": "https://www.nownews.com/news/6901734",
+            "publisher": "NOWnews今日新聞"
+          },
+          {
+            "title": "全家「咖啡買20送20」12/21開賣，冬至優惠限時2天，美式、拿鐵半價開喝！",
+            "url": "https://www.cosmopolitan.com/tw/lifestyle/hot-topics/g74727959/familymart-1216/",
+            "publisher": "Cosmopolitan"
+          },
+          {
+            "title": "冬至喝起來！4大超商咖啡優惠 「買2送2、買5送5」都有",
+            "url": "https://news.tvbs.com.tw/life/4067058",
+            "publisher": "TVBS新聞"
+          }
+        ],
+        "rank": 4,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:d9aaa996c64d01",
+        "title": "小商人",
+        "url": "https://www.google.com/search?q=%E5%B0%8F%E5%95%86%E4%BA%BA&hl=zh-TW",
+        "published_at": "2026-12-18T04:20:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "本業曝光！神秘網紅小商人罕受訪：4年後已有選舉計畫- 政治",
+            "url": "https://news.ltn.com.tw/news/politics/breakingnews/5676529",
+            "publisher": "自由時報"
+          },
+          {
+            "title": "小商人獨家專訪1／二度成功將素人送入議會 小商人親曝挑參選人標準",
+            "url": "https://www.mirrormedia.mg/story/20261217pol001",
+            "publisher": "鏡週刊Mirror Media"
+          },
+          {
+            "title": "小商人獨家專訪2／承認與顏翎熹結束合作 小商人自揭退休生活謀畫再推素人參選",
+            "url": "https://www.mirrordaily.news/external/1268593",
+            "publisher": "鏡報"
+          }
+        ],
+        "rank": 5,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:b5ea88ce561914",
+        "title": "白玉如",
+        "url": "https://www.google.com/search?q=%E7%99%BD%E7%8E%89%E5%A6%82&hl=zh-TW",
+        "published_at": "2026-12-18T05:10:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "彰化五連霸議員宣誓就職生變數 涉詐領助理費案遭聲押禁見",
+            "url": "https://www.chinatimes.com/realtimenews/20261218002503-260407",
+            "publisher": "中時新聞網"
+          },
+          {
+            "title": "國民黨彰化5連霸縣議員白玉如涉貪助理費 檢聲押禁見",
+            "url": "https://news.ltn.com.tw/news/society/breakingnews/5676630",
+            "publisher": "自由時報"
+          },
+          {
+            "title": "快訊／彰化「5連霸」縣議員白玉如 遭搜索聲押！",
+            "url": "https://news.ebc.net.tw/news/society/586228",
+            "publisher": "東森新聞"
+          }
+        ],
+        "rank": 6,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:d5dd86b8e5791d",
+        "title": "陳智菡",
+        "url": "https://www.google.com/search?q=%E9%99%B3%E6%99%BA%E8%8F%A1&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "遭指索羅斯錢進個人帳戶沈伯洋斥誹謗 陳智菡貼判決書打臉",
+            "url": "https://udn.com/news/story/6656/9947976",
+            "publisher": "UDN"
+          },
+          {
+            "title": "沈伯洋動怒了！白營控「索羅斯錢進個人帳戶」 本人打臉嗆：公然誹謗",
+            "url": "https://tw.news.yahoo.com/%E6%B2%88%E4%BC%AF%E6%B4%8B%E5%8B%95%E6%80%92%E4%BA%86-%E7%99%BD%E7%87%9F%E6%8E%A7-%E7%B4%A2%E7%BE%85%E6%96%AF%E9%8C%A2%E9%80%B2%E5%80%8B%E4%BA%BA%E5%B8%B3%E6%88%B6-%E6%9C%AC%E4%BA%BA%E6%89%93%E8%87%89%E5%97%86-%E5%85%AC%E7%84%B6%E8%AA%B9%E8%AC%97-034227800.html",
+            "publisher": "Yahoo新聞"
+          },
+          {
+            "title": "民眾黨向北大調7700萬資料！沈伯洋親揭經費流向：早就辭職了",
+            "url": "https://www.setn.com/news/1957613",
+            "publisher": "三立新聞"
+          }
+        ],
+        "rank": 7,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:7aeac5ebce616d",
+        "title": "五月天電影",
+        "url": "https://www.google.com/search?q=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%9B%BB%E5%BD%B1&hl=zh-TW",
+        "published_at": "2026-12-18T04:30:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [],
+        "rank": 8,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:5d6f8bc3070f79",
+        "title": "kingston flemings",
+        "url": "https://www.google.com/search?q=kingston+flemings&hl=zh-TW",
+        "published_at": "2026-12-18T04:30:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "Hawks’ Kingston Flemings Hitting His Stride Amid Difficult Stretch",
+            "url": "https://sports.yahoo.com/nba/articles/hawks-kingston-flemings-hitting-stride-201353577.html",
+            "publisher": "Yahoo Sports"
+          },
+          {
+            "title": "Kingston Flemings efficient in loss Monday",
+            "url": "https://www.fantasypros.com/nba/news/626747/kingston-flemings-efficient-loss-monday.php",
+            "publisher": "FantasyPros"
+          },
+          {
+            "title": "Luke Kennard (back) remains out Monday vs. Hawks",
+            "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/luke-kennard-back-remains-out-monday-vs-hawks",
+            "publisher": "NBC Sports"
+          }
+        ],
+        "rank": 9,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "tw:d5f42b181174c2",
+        "title": "porter",
+        "url": "https://www.google.com/search?q=porter&hl=zh-TW",
+        "published_at": "2026-12-18T04:20:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends TW",
+        "related": [
+          {
+            "title": "Canada's Porter Airlines reaches tentative deal with pilots after strike notice",
+            "url": "https://www.reuters.com/sustainability/sustainable-finance-reporting/canadas-porter-airlines-reaches-tentative-deal-with-pilots-after-strike-notice-2026-12-17/",
+            "publisher": "Reuters"
+          },
+          {
+            "title": "Porter reaches deal with pilots, averting a holiday travel strike",
+            "url": "https://www.cbc.ca/news/canada/porter-pilots-deal-no-strike-9.7465034",
+            "publisher": "CBC"
+          },
+          {
+            "title": "Porter Airlines Reaches Tentative Contract Agreement With Pilots",
+            "url": "https://www.businesswire.com/news/home/20261216726599/en/Porter-Airlines-Reaches-Tentative-Contract-Agreement-With-Pilots",
+            "publisher": "Business Wire"
+          }
+        ],
+        "rank": 10,
+        "movement": "new",
+        "rank_change": 0
+      }
+    ],
+    "us": [
+      {
+        "id": "us:9c6d54f29c0c38",
+        "title": "viola davis",
+        "url": "https://www.google.com/search?q=viola+davis&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "2000+",
+        "value_number": 2000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Viola Davis Is All Smiles as She Makes Rare Red Carpet Appearance with Daughter Genesis, 16, at “Avengers: Doomsday ”Premiere",
+            "url": "https://www.yahoo.com/entertainment/celebrity/articles/viola-davis-smiles-she-makes-181020641.html",
+            "publisher": "Yahoo"
+          },
+          {
+            "title": "Viola Davis' teen daughter makes rare red carpet outing for 'Avengers: Doomsday'",
+            "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/viola-davis-daughter-genesis-tennon-red-carpet/93255503007/",
+            "publisher": "USA Today"
+          },
+          {
+            "title": "Viola Davis, 61, Coordinates With Daughter Genesis, 16, for Rare Red-Carpet Outing",
+            "url": "https://www.instyle.com/viola-davis-coordinates-daughter-genesis-rare-red-carpet-appearance-avengers-premiere-12383050",
+            "publisher": "InStyle"
+          }
+        ],
+        "rank": 1,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:bffdeea8a2fbb6",
+        "title": "anya taylor-joy",
+        "url": "https://www.google.com/search?q=anya+taylor-joy&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "2000+",
+        "value_number": 2000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Anya Taylor-Joy Puts the Underboob Crop Top to Work",
+            "url": "https://www.wmagazine.com/fashion/anya-taylor-joy-mugler-cutout-dress-dune-part-3",
+            "publisher": "W Magazine"
+          },
+          {
+            "title": "Anya Taylor-Joy Makes the Case for Winter Underboob in a Black Mugler Two-Piece",
+            "url": "https://www.elle.com/culture/celebrities/a74734057/anya-taylor-joy-mugler-underboob-outfit-december-2026-photos/",
+            "publisher": "ELLE"
+          },
+          {
+            "title": "Anya Taylor-Joy Shows Off Major Skin as She Continues Promoting ‘Dune: Part Three’ in NYC (Photos)",
+            "url": "https://www.justjared.com/2026/12/17/anya-taylor-joy-shows-off-major-skin-as-she-continues-promoting-dune-part-three-in-nyc-photos/",
+            "publisher": "Just Jared"
+          }
+        ],
+        "rank": 2,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:ed058e3ff6e08a",
+        "title": "simu liu",
+        "url": "https://www.google.com/search?q=simu+liu&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "1000+",
+        "value_number": 1000,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Simu Liu Addresses Anthony Mackie’s Comment About Bonding Over Hating an Actor",
+            "url": "https://people.com/simu-liu-anthony-mackie-comment-bonding-over-hating-actor-12390349",
+            "publisher": "People.com"
+          },
+          {
+            "title": "Anthony Mackie, Simu Liu bonded over how much they ‘hated’ actor on ‘Avengers: Doomsday’ set",
+            "url": "https://ew.com/anthony-mackie-simu-liu-hated-avengers-doomsday-actor-12363572",
+            "publisher": "Entertainment Weekly"
+          },
+          {
+            "title": "‘Avengers: Doomsday’ Star Simu Liu Speaks Out About Anthony Mackie’s Viral Comment About Hating Co-Star",
+            "url": "https://www.huffpost.com/entry/avengers-doomsday-simu-liu-addresses-anthony-mackie-hate-costar-comment_n_6b243fd6e4b01f379566dda9",
+            "publisher": "HuffPost"
+          }
+        ],
+        "rank": 3,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:a5b23f338648cb",
+        "title": "loki",
+        "url": "https://www.google.com/search?q=loki&hl=zh-TW",
+        "published_at": "2026-12-18T05:10:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Avengers: Doomsday Timeline Explained – When Does The Marvel Movie Take Place?",
+            "url": "https://www.slashfilm.com/2347185/avengers-doomsday-marvel-timeline-explained/",
+            "publisher": "SlashFilm"
+          },
+          {
+            "title": "Did the Time Heist Lead to AVENGERS: DOOMSDAY?",
+            "url": "https://nerdist.com/article/avengers-doomsday-what-led-to-doctor-doom-rise-not-time-heist-steve-rogers-loki/",
+            "publisher": "Nerdist"
+          },
+          {
+            "title": "When Avengers: Doomsday Takes Place In The MCU Timeline & How Long After Endgame It's Set",
+            "url": "https://screenrant.com/avengers-doomsday-movie-mcu-timeline-set-when/",
+            "publisher": "ScreenRant"
+          }
+        ],
+        "rank": 4,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:3208db43cc4339",
+        "title": "vanessa kirby",
+        "url": "https://www.google.com/search?q=vanessa+kirby&hl=zh-TW",
+        "published_at": "2026-12-18T05:00:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Vanessa Kirby Reveals the Strange Reality of Filming Avengers: Doomsday While Pregnant",
+            "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-kirby-reveals-strange-reality-183452797.html",
+            "publisher": "Yahoo"
+          },
+          {
+            "title": "Fantastic Four Star Looks Ahead To Their MCU Future Beyond Avengers: Doomsday",
+            "url": "https://screenrant.com/avengers-doomsday-fantastic-four-vanessa-kirby-mcu-future/",
+            "publisher": "ScreenRant"
+          },
+          {
+            "title": "Vanessa Kirby’s New Malice Comments Have Fans Begging for Evil Sue Storm’s Avengers Debut",
+            "url": "https://www.superherohype.com/movies/716623-vanessa-kirby-malice-comments-evil-sue-storm-avengers-doomsday",
+            "publisher": "SuperHeroHype"
+          }
+        ],
+        "rank": 5,
+        "movement": "down",
+        "rank_change": -2
+      },
+      {
+        "id": "us:890e75daf3a8cd",
+        "title": "next marvel movie after doomsday",
+        "url": "https://www.google.com/search?q=next+marvel+movie+after+doomsday&hl=zh-TW",
+        "published_at": "2026-12-18T05:10:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "All 6 Upcoming Marvel Movies After 'Avengers: Doomsday'",
+            "url": "https://movieweb.com/marvel-movies-upcoming-after-avengers-doomsday/",
+            "publisher": "MovieWeb"
+          },
+          {
+            "title": "‘Avengers: Secret Wars’ Headlines The Upcoming MCU Movies And TV Shows Releasing In 2027",
+            "url": "https://www.augustman.com/my/entertainment/film-tv/upcoming-mcu-movies-and-tv-shows-releasing-in-2027-avengers-spider-man/",
+            "publisher": "AugustMan Singapore"
+          },
+          {
+            "title": "Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond",
+            "url": "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm",
+            "publisher": "IMDb"
+          }
+        ],
+        "rank": 6,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:b3df20de4db321",
+        "title": "green card social media requirement",
+        "url": "https://www.google.com/search?q=green+card+social+media+requirement&hl=zh-TW",
+        "published_at": "2026-12-18T05:00:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Green Card Holders Face New Citizenship Application Change from Trump Admin",
+            "url": "https://www.newsweek.com/green-card-holders-new-citizenship-application-change-social-media-12837660",
+            "publisher": "Newsweek"
+          },
+          {
+            "title": "N-400 Social Media Handles: USCIS Adds Five-Year Question",
+            "url": "https://immigration-analytics.com/2026/12/17/n-400-social-media-handles/",
+            "publisher": "immigration-analytics.com"
+          },
+          {
+            "title": "Social Media Handles Required to Get US Visa",
+            "url": "https://en.dailyinqilab.com/social-media-handles-required-to-get-us-visa/",
+            "publisher": "The Daily Inqilab"
+          }
+        ],
+        "rank": 7,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:d2eaf24a9dd368",
+        "title": "rich eisen",
+        "url": "https://www.google.com/search?q=rich+eisen&hl=zh-TW",
+        "published_at": "2026-12-18T05:00:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Rich Eisen to Anchor Late Edition of SportsCenter Thursday",
+            "url": "https://sports.yahoo.com/general/articles/rich-eisen-anchor-edition-sportscenter-185532703.html",
+            "publisher": "Yahoo Sports"
+          },
+          {
+            "title": "Rich Eisen Returns to the SportsCenter Desk Thursday Night",
+            "url": "https://www.laughingplace.com/disney-entertainment/rich-eisen-espn-sportcenter-return-december-2026/",
+            "publisher": "LaughingPlace.com"
+          },
+          {
+            "title": "Rich Eisen gets candid with The Post about being ‘avatar’ for ESPN ‘SportsCenter’ past ahead of return",
+            "url": "https://nypost.com/2026/12/14/sports/rich-eisen-talks-about-being-avatar-for-espn-sportscenter-past-ahead-of-return/",
+            "publisher": "New York Post"
+          }
+        ],
+        "rank": 8,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:56381084a5965c",
+        "title": "anderson cooper",
+        "url": "https://www.google.com/search?q=anderson+cooper&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "CNN Going Big For New Year’s Eve as Anderson Cooper and Andy Cohen Celebrate 10 Years Hosting",
+            "url": "https://www.hollywoodreporter.com/tv/tv-news/cnn-new-years-eve-2027-anderson-cooper-andy-cohen-lineup-1236776110/",
+            "publisher": "The Hollywood Reporter"
+          },
+          {
+            "title": "Tim McGraw, Matchbox Twenty, Ricky Martin And Ashe Join CNN’s ‘New Year’s Eve Live’",
+            "url": "https://www.thatericalper.com/2026/12/17/tim-mcgraw-matchbox-twenty-ricky-martin-and-ashe-join-cnns-new-years-eve-live/",
+            "publisher": "That Eric Alper"
+          },
+          {
+            "title": "Tim McGraw, Matchbox Twenty among 2026 ‘New Year’s Eve Live’ performers",
+            "url": "https://themusicuniverse.com/tim-mcgraw-matchbox-twenty-among-2026-new-years-eve-live-performers/",
+            "publisher": "The Music Universe"
+          }
+        ],
+        "rank": 9,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "us:c38bc9a30317fb",
+        "title": "indio falconer downey",
+        "url": "https://www.google.com/search?q=indio+falconer+downey&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends US",
+        "related": [
+          {
+            "title": "Robert Downey Jr.’s Son Indio, 33, Towers Over Him at First Joint Appearance in 4 Years",
+            "url": "https://www.instyle.com/robert-downey-jr-son-indio-rare-joint-appearance-hollywood-walk-fame-ceremony-12385708",
+            "publisher": "InStyle"
+          },
+          {
+            "title": "Robert Downey Jr. Shares Rare Details About Son Indio, 33, at First Public Appearance Together in 4 Years",
+            "url": "https://www.eonline.com/news/1438864/robert-downey-jr-son-indio-falconer-downey-at-hollywood-walk-of-fame-pic",
+            "publisher": "E! News"
+          },
+          {
+            "title": "Robert Downey Jr. to receive Walk of Fame Star ahead of 'Avengers: Doomsday' release",
+            "url": "https://abc7.com/story/robert-downey-jr-receive-walk-fame-star-ahead-avengers-doomsday-release/20165539/",
+            "publisher": "ABC7 Los Angeles"
+          }
+        ],
+        "rank": 10,
+        "movement": "new",
+        "rank_change": 0
+      }
+    ],
+    "jp": [
+      {
+        "id": "jp:0f9fc8c4a3f99f",
+        "title": "日本レコード大賞 特別賞",
+        "url": "https://www.google.com/search?q=%E6%97%A5%E6%9C%AC%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E5%A4%A7%E8%B3%9E+%E7%89%B9%E5%88%A5%E8%B3%9E&hl=zh-TW",
+        "published_at": "2026-12-18T04:40:00+00:00",
+        "value": "2000+",
+        "value_number": 2000,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "レコ大 EBiDANは9組59人が集結",
+            "url": "https://news.yahoo.co.jp/pickup/6606681",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "川口春奈、“ママになって初”『レコ大』司会 約50年ぶり“4年連続同コンビ”に安住紳一郎アナ「今年もご一緒できるのか気になっていたので…」",
+            "url": "https://topics.smt.docomo.ne.jp/article/oricon/entertainment/oricon-2500552",
+            "publisher": "ｄメニューニュース"
+          },
+          {
+            "title": "EBiDAN9組、&TEAM、ハロプロ7組が「日本レコード大賞」出演、それぞれの歌唱曲も明らかに",
+            "url": "https://natalie.mu/music/news/703477",
+            "publisher": "ナタリー"
+          }
+        ],
+        "rank": 1,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:5110e68389698f",
+        "title": "セブンネット ちいかわ",
+        "url": "https://www.google.com/search?q=%E3%82%BB%E3%83%96%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88+%E3%81%A1%E3%81%84%E3%81%8B%E3%82%8F&hl=zh-TW",
+        "published_at": "2026-12-18T05:00:00+00:00",
+        "value": "1000+",
+        "value_number": 1000,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "【ファミマ】「鬼滅の刃」コラボ 炭治郎、冨岡義勇、猗窩座イメージした恵方巻き ふろしき＆巾着袋付き（オトナンサー）",
+            "url": "https://news.yahoo.co.jp/articles/47d6d277b1bc8311fbadec4654961808786ed6fb",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "店内手巻きでお届けする、ほっかほっか亭の「恵方巻」店頭ご予約を12月21日より開始！2027年は「牛プルコギ巻」が新登場！",
+            "url": "https://www.ehime-np.co.jp/article/prtimes116310",
+            "publisher": "愛媛新聞"
+          },
+          {
+            "title": "物価高に対応！恵方巻・海鮮恵方巻など4品をお求めやすい価格で展開 ファミマの恵方巻 12月18日（金）予約開始 具材充実の「銀座おのでら」「焼肉トラジ」監修に アニメ「鬼滅の刃」恵方巻など豪華集結",
+            "url": "https://www.family.co.jp/company/news_releases/2026/20261217_01.html",
+            "publisher": "ファミリーマート"
+          }
+        ],
+        "rank": 2,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:7ea1bf0e2aa9a8",
+        "title": "ミン・ヒジン",
+        "url": "https://www.google.com/search?q=%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%92%E3%82%B8%E3%83%B3&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "韓国HYBE「ミン・ヒジン氏、新事務所の株式譲渡を持ちかけNewJeansに契約破棄を促した」（KOREA WAVE）",
+            "url": "https://news.yahoo.co.jp/articles/48951910b77c5eb26c15d88082751a690de4699d",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "ＮｅｗＪｅａｎｓとＮＥＬＬの事例から考える「音楽の主人は誰か」 : 文化",
+            "url": "https://japan.hani.co.kr/arti/culture/57955.html",
+            "publisher": "ハンギョレ新聞"
+          },
+          {
+            "title": "HYBE、ミン・ヒジン元代表に反撃なるか…きょう（17日）「株主間契約解除」控訴審初の弁論期日",
+            "url": "https://topics.smt.docomo.ne.jp/article/wowkorea/entertainment/wowkorea-20261217wow003",
+            "publisher": "ｄメニューニュース"
+          }
+        ],
+        "rank": 3,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:764ae63600360f",
+        "title": "ウォロディミル ゼレンスキー",
+        "url": "https://www.google.com/search?q=%E3%82%A6%E3%82%A9%E3%83%AD%E3%83%87%E3%82%A3%E3%83%9F%E3%83%AB+%E3%82%BC%E3%83%AC%E3%83%B3%E3%82%B9%E3%82%AD%E3%83%BC&hl=zh-TW",
+        "published_at": "2026-12-18T04:50:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "ゼレンスキー氏、トランプ氏の主張は「ばかげている」 「ウクライナは和平求めていない」発言に反発（BBC News）",
+            "url": "https://news.yahoo.co.jp/articles/38e74f8e0627d26a4eb09fb02f205219c8551d39",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "「ゼレンスキー氏は平和望む」 EU首脳らトランプ氏発言に反論",
+            "url": "https://news.tv-asahi.co.jp/news_international/articles/000555795.html",
+            "publisher": "テレ朝NEWS"
+          },
+          {
+            "title": "「プーチン氏側、立っている」 トランプ氏に不満 ゼレンスキー氏",
+            "url": "https://www.asahi.com/articles/DA3S16609740.html",
+            "publisher": "朝日新聞"
+          }
+        ],
+        "rank": 4,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:300b42692e0d83",
+        "title": "水谷隼",
+        "url": "https://www.google.com/search?q=%E6%B0%B4%E8%B0%B7%E9%9A%BC&hl=zh-TW",
+        "published_at": "2026-12-18T04:40:00+00:00",
+        "value": "500+",
+        "value_number": 500,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "株でボロ負けの水谷隼、現在の保有株スクショで紹介 ネットざわつく「結構上のポジやね」（オリコン）",
+            "url": "https://news.yahoo.co.jp/articles/6db050ba7f4f197ef0f6b91d686919eeecb8b13f",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "水谷隼 株取引のスクショで保有株を紹介 ネットが反応 (2026年12月18日掲載)",
+            "url": "https://news.livedoor.com/topics/detail/33091298/",
+            "publisher": "ライブドアニュース"
+          },
+          {
+            "title": "「8000万円一瞬でなくなった」水谷隼の発言が中国でも大反響＝「いっそ現役復帰すれば」",
+            "url": "https://topics.smt.docomo.ne.jp/article/recordchina/entertainment/recordchina-RC_1001245?page=2",
+            "publisher": "ｄメニューニュース"
+          }
+        ],
+        "rank": 5,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:fb2ed52ba4e405",
+        "title": "バラエティ番組",
+        "url": "https://www.google.com/search?q=%E3%83%90%E3%83%A9%E3%82%A8%E3%83%86%E3%82%A3%E7%95%AA%E7%B5%84&hl=zh-TW",
+        "published_at": "2026-12-18T05:20:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "ILLIT ウォンヒ、憧れの先輩IUとバラエティ番組「暇さえあれば」で初共演！（Kstyle）",
+            "url": "https://news.yahoo.co.jp/articles/ac6ccc68c113c9ae8f4bffc652bfe3f9db553178",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "ILLIT ウォンヒ、憧れの先輩IUとバラエティ番組「暇さえあれば」で初共演！",
+            "url": "https://www.chiba-tv.com/plus/detail/2026122330430",
+            "publisher": "千葉テレビ放送株式会社"
+          },
+          {
+            "title": "芦田愛菜&高橋文哉がスパイ参戦！甘々大悟と強気山内",
+            "url": "https://tver.jp/episodes/epqekz38x6",
+            "publisher": "TVer"
+          }
+        ],
+        "rank": 6,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:f78a594bcc1ab4",
+        "title": "オープン戦",
+        "url": "https://www.google.com/search?q=%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E6%88%A6&hl=zh-TW",
+        "published_at": "2026-12-18T05:10:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "阪神 甲子園でのＯＰ戦は異例の無観客開催 銀傘拡張工事のため ＮＰＢが正式発表 阪神ファンへのお披露目は開幕後に",
+            "url": "https://news.yahoo.co.jp/articles/4e46f56ae5ab45c0c97bb03e060f8127ab57721d",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "【巨人】松井監督のＯＰ戦初陣は２・２０那覇で広島戦 沢村栄治の故郷伊勢でも…オープン戦日程発表",
+            "url": "https://hochi.news/articles/20261218-OHT1T51078.html",
+            "publisher": "スポーツ報知"
+          },
+          {
+            "title": "プロ野球の2027年オープン戦日程が決まる 徳島県内でも日本ハムー阪神戦を実施",
+            "url": "https://www.topics.or.jp/articles/-/1544293",
+            "publisher": "徳島新聞デジタル"
+          }
+        ],
+        "rank": 7,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:2bb6d344b1d5a1",
+        "title": "ヒルナンデス",
+        "url": "https://www.google.com/search?q=%E3%83%92%E3%83%AB%E3%83%8A%E3%83%B3%E3%83%87%E3%82%B9&hl=zh-TW",
+        "published_at": "2026-12-18T05:00:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "『ヒルナンデス！』ロケ、映り込んだ2人に「目立つなぁ」→実は芸能人でネット「ほんまに可愛すぎて」（ENCOUNT）",
+            "url": "https://news.yahoo.co.jp/articles/e20e4099f8d4a7a1090674ab26f3e0f6194b75d4",
+            "publisher": "Yahoo!ニュース"
+          },
+          {
+            "title": "『ヒルナンデス！』ロケ、映り込んだ2人に「目立つなぁ」→実は芸能人でネット「ほんまに可愛すぎて」",
+            "url": "https://encount.press/archives/1118337/2/",
+            "publisher": "ENCOUNT"
+          },
+          {
+            "title": "『ヒルナンデス！』ロケ、映り込んだ2人に「目立つなぁ」→実は芸能人でネット「ほんまに可愛すぎて」",
+            "url": "https://portal.uqmobile.jp/detail/1/5/9/10316_9_r_20261218_1797552857389888",
+            "publisher": "UQライフ"
+          }
+        ],
+        "rank": 8,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:39741738c45951",
+        "title": "詐欺罪",
+        "url": "https://www.google.com/search?q=%E8%A9%90%E6%AC%BA%E7%BD%AA&hl=zh-TW",
+        "published_at": "2026-12-18T04:40:00+00:00",
+        "value": "200+",
+        "value_number": 200,
+        "publisher": "Google Trends JP",
+        "related": [
+          {
+            "title": "【速報】チャン・ユンジョンの母、娘の名前持ち出し3100万ウォン詐欺…控訴審も懲役10カ月",
+            "url": "https://www.chosun.com/jp/culture-life-jp/2026/12/17/FY6GEK7WZ5F5NCX7IYYOMDBYZA/",
+            "publisher": "조선일보"
+          },
+          {
+            "title": "歌手チャン・ユンジョンの母、詐欺事件の控訴審判決へ",
+            "url": "https://www.starnewskorea.com/ja/star/2026/12/17/2026121708042713461",
+            "publisher": "스타뉴스"
+          },
+          {
+            "title": "「申し訳ありませんでした」と涙ぐむチャン・ユンジョンの母、控訴審判決は本日…一審は懲役10カ月",
+            "url": "https://www.mk.co.kr/jp/society/12236297",
+            "publisher": "매일경제"
+          }
+        ],
+        "rank": 9,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "jp:241320ce98c7b3",
+        "title": "自民党",
+        "url": "https://www.google.com/search?q=%E8%87%AA%E6%B0%91%E5%85%9A&hl=zh-TW",
+        "published_at": "2026-12-18T05:20:00+00:00",
+        "value": "100+",
+        "value_number": 100,
+        "publisher": "Google Trends JP",
+        "related": [],
+        "rank": 10,
+        "movement": "new",
+        "rank_change": 0
+      }
+    ],
+    "news": [],
+    "ai": [],
+    "art": [],
+    "community": [],
+    "education": [],
+    "business": [],
+    "github": [
+      {
+        "id": "github:d319eba04df291",
+        "title": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "published_at": "",
+        "value": "+1,248 stars 今日",
+        "value_number": 1248,
+        "publisher": "OpenAI Plugins",
+        "related": [],
+        "rank": 1,
+        "movement": "same",
+        "rank_change": 0
+      },
+      {
+        "id": "github:6ef6a81d18c423",
+        "title": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "published_at": "",
+        "value": "+1,347 stars 今日",
+        "value_number": 1347,
+        "publisher": "Skills for Real Engineers. Straight from my .agents directory.",
+        "related": [],
+        "rank": 2,
+        "movement": "up",
+        "rank_change": 3
+      },
+      {
+        "id": "github:2ee009de68902c",
+        "title": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "published_at": "",
+        "value": "+1,265 stars 今日",
+        "value_number": 1265,
+        "publisher": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "related": [],
+        "rank": 3,
+        "movement": "up",
+        "rank_change": 1
+      },
+      {
+        "id": "github:4daf8da3273f2e",
+        "title": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "published_at": "",
+        "value": "+265 stars 今日",
+        "value_number": 265,
+        "publisher": "Skills for the Gemini API, SDK and model/agent interactions",
+        "related": [],
+        "rank": 4,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "github:b3660b9c3ee553",
+        "title": "danieldaeschle/rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "published_at": "",
+        "value": "+670 stars 今日",
+        "value_number": 670,
+        "publisher": "A fast, native Microsoft Teams chat client.",
+        "related": [],
+        "rank": 5,
+        "movement": "down",
+        "rank_change": -3
+      },
+      {
+        "id": "github:595a4a219f3952",
+        "title": "gofiber/fiber",
+        "url": "https://github.com/gofiber/fiber",
+        "published_at": "",
+        "value": "+385 stars 今日",
+        "value_number": 385,
+        "publisher": "⚡️ Express inspired web framework written in Go",
+        "related": [],
+        "rank": 6,
+        "movement": "up",
+        "rank_change": 6
+      },
+      {
+        "id": "github:75e4c49657a0cc",
+        "title": "commaai/openpilot",
+        "url": "https://github.com/commaai/openpilot",
+        "published_at": "",
+        "value": "+218 stars 今日",
+        "value_number": 218,
+        "publisher": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "related": [],
+        "rank": 7,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "github:1ace8a1b18342d",
+        "title": "aquasecurity/trivy",
+        "url": "https://github.com/aquasecurity/trivy",
+        "published_at": "",
+        "value": "+369 stars 今日",
+        "value_number": 369,
+        "publisher": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "related": [],
+        "rank": 8,
+        "movement": "up",
+        "rank_change": 3
+      },
+      {
+        "id": "github:cd118ec23c6d85",
+        "title": "Zaneris/passenger",
+        "url": "https://github.com/Zaneris/passenger",
+        "published_at": "",
+        "value": "+386 stars 今日",
+        "value_number": 386,
+        "publisher": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live ",
+        "related": [],
+        "rank": 9,
+        "movement": "down",
+        "rank_change": -2
+      },
+      {
+        "id": "github:1555e95357bfb3",
+        "title": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "published_at": "",
+        "value": "+1,419 stars 今日",
+        "value_number": 1419,
+        "publisher": "Autonomous Hacking Agent for Red Team",
+        "related": [],
+        "rank": 10,
+        "movement": "down",
+        "rank_change": -4
+      },
+      {
+        "id": "github:1e49a71d3f4c53",
+        "title": "obra/superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "published_at": "",
+        "value": "+571 stars 今日",
+        "value_number": 571,
+        "publisher": "An agentic skills framework & software development methodology that works.",
+        "related": [],
+        "rank": 11,
+        "movement": "new",
+        "rank_change": 0
+      }
+    ],
+    "hn": [
+      {
+        "id": "hn:13a342c5314539",
+        "title": "Internet Friends",
+        "url": "https://news.ycombinator.com/item?id=50924121",
+        "published_at": "2026-12-16T18:53:47+00:00",
+        "value": "2329 points",
+        "value_number": 2329,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50924121",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 1,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:253c7b64b0cd56",
+        "title": "Own Your Phone",
+        "url": "https://news.ycombinator.com/item?id=50925154",
+        "published_at": "2026-12-16T19:58:25+00:00",
+        "value": "1779 points",
+        "value_number": 1779,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50925154",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 2,
+        "movement": "up",
+        "rank_change": 2
+      },
+      {
+        "id": "hn:61ab8fd2fd0552",
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://news.ycombinator.com/item?id=50936183",
+        "published_at": "2026-12-17T14:24:52+00:00",
+        "value": "1390 points",
+        "value_number": 1390,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50936183",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 3,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:b0c7db86da834c",
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://news.ycombinator.com/item?id=50940325",
+        "published_at": "2026-12-17T18:33:57+00:00",
+        "value": "1144 points",
+        "value_number": 1144,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50940325",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 4,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:df010bc756d4c0",
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "url": "https://news.ycombinator.com/item?id=50936753",
+        "published_at": "2026-12-17T15:01:06+00:00",
+        "value": "873 points",
+        "value_number": 873,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50936753",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 5,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:e185827901cd94",
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "url": "https://news.ycombinator.com/item?id=50936177",
+        "published_at": "2026-12-17T14:24:41+00:00",
+        "value": "666 points",
+        "value_number": 666,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50936177",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 6,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:438589aa4aabbe",
+        "title": "Claude Conjectures",
+        "url": "https://news.ycombinator.com/item?id=50938868",
+        "published_at": "2026-12-17T17:05:34+00:00",
+        "value": "546 points",
+        "value_number": 546,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50938868",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 7,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:cc011e306a1ab8",
+        "title": "Unshredding the Epstein Files",
+        "url": "https://news.ycombinator.com/item?id=50930817",
+        "published_at": "2026-12-17T04:44:07+00:00",
+        "value": "536 points",
+        "value_number": 536,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50930817",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 8,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:0d42dd8211266c",
+        "title": "Reflections on xkcd's “Internet Friends”",
+        "url": "https://news.ycombinator.com/item?id=50931374",
+        "published_at": "2026-12-17T05:55:27+00:00",
+        "value": "495 points",
+        "value_number": 495,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50931374",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 9,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:6e60b9d30cc7ba",
+        "title": "Google Search now forcing login after 30 results",
+        "url": "https://news.ycombinator.com/item?id=50928360",
+        "published_at": "2026-12-17T00:17:40+00:00",
+        "value": "433 points",
+        "value_number": 433,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50928360",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 10,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:d4df03ba3acc3e",
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://news.ycombinator.com/item?id=50939439",
+        "published_at": "2026-12-17T17:43:42+00:00",
+        "value": "396 points",
+        "value_number": 396,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50939439",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 11,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:92539d23a96657",
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "url": "https://news.ycombinator.com/item?id=50942394",
+        "published_at": "2026-12-17T20:44:55+00:00",
+        "value": "320 points",
+        "value_number": 320,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50942394",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 12,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:eafd0c5c1ed24a",
+        "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+        "url": "https://news.ycombinator.com/item?id=50934614",
+        "published_at": "2026-12-17T12:12:01+00:00",
+        "value": "318 points",
+        "value_number": 318,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50934614",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 13,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:5d7a46361fe6ca",
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "url": "https://news.ycombinator.com/item?id=50936130",
+        "published_at": "2026-12-17T14:22:02+00:00",
+        "value": "233 points",
+        "value_number": 233,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50936130",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 14,
+        "movement": "new",
+        "rank_change": 0
+      },
+      {
+        "id": "hn:de8b33e22ef548",
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "url": "https://news.ycombinator.com/item?id=50942178",
+        "published_at": "2026-12-17T20:30:57+00:00",
+        "value": "224 points",
+        "value_number": 224,
+        "publisher": "Hacker News",
+        "related": [
+          {
+            "title": "原始討論",
+            "url": "https://news.ycombinator.com/item?id=50942178",
+            "publisher": "HN"
+          }
+        ],
+        "rank": 15,
+        "movement": "new",
+        "rank_change": 0
+      }
+    ]
+  }
+}
