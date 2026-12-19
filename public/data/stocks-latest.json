@@ -261,13 +261,13 @@
     "date": "2026-12-18",
     "unit": "TWD",
     "foreign": 20770858207,
-    "trust": -2050597535,
+    "trust": -1082472535,
     "dealerSelf": 2938250823,
     "dealerHedge": -1156898395,
-    "total": 20501613100,
-    "source": "https://www.twse.com.tw/fund/BFI82U?response=html&type=day",
-    "scope": "excludes_block_trades",
-    "verificationNote": "115/12/18 BFI82U; excludes block trades, auction and same-day trust omnibus accounts."
+    "total": 21469738100,
+    "source": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html",
+    "scope": "includes_block_trades_excludes_auction_and_tender",
+    "verificationNote": "TWSE 115/12/18 BFI82U final table; verified 2026-12-19; includes regular, odd-lot, after-hours fixed-price and block trades; excludes auctions and tenders."
   },
   "sources": {
     "stocks": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
@@ -290,7 +290,18 @@
     "scope": "excludes_block_trades",
     "verificationNote": "115/12/18 BFI82U; excludes block trades, auction and same-day trust omnibus accounts."
   },
-  "institutionalIncludingBlockTrades": null,
+  "institutionalIncludingBlockTrades": {
+    "date": "2026-12-18",
+    "unit": "TWD",
+    "foreign": 20770858207,
+    "trust": -1082472535,
+    "dealerSelf": 2938250823,
+    "dealerHedge": -1156898395,
+    "total": 21469738100,
+    "source": "https://www.twse.com.tw/zh/trading/foreign/bfi82u.html",
+    "scope": "includes_block_trades_excludes_auction_and_tender",
+    "verificationNote": "TWSE 115/12/18 BFI82U final table; verified 2026-12-19; includes regular, odd-lot, after-hours fixed-price and block trades; excludes auctions and tenders."
+  },
   "marketTurnover": {
     "date": "2026-12-18",
     "unit": "TWD",
@@ -319,7 +330,18 @@
     "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/indexSummary?date=&response=html"
   },
   "tpexIndexReference": null,
-  "tpexInstitutionalReference": null,
+  "tpexInstitutionalReference": {
+    "date": "2026-12-18",
+    "unit": "TWD",
+    "foreign": 6065999271,
+    "trust": 1332417023,
+    "dealerSelf": 111780644,
+    "dealerHedge": -221571164,
+    "total": 7288625774,
+    "scope": "stocks_only_excludes_block_trades_and_trust_omnibus",
+    "source": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=8f276918-0919-4374-b9ed-06d2bdc0ab19",
+    "verification": "third-party reference only; TPEx original unavailable; other report covers different scope"
+  },
   "closingSummary": {
     "tradeDate": "2026-12-18",
     "indexClose": 38437.38,
@@ -404,11 +426,11 @@
         "pct": -0.26
       }
     ],
-    "institutionalNetTWD": 20501613100,
+    "institutionalNetTWD": 21469738100,
     "nextTradingDay": "2026-12-21",
-    "nextWatch": "12/19–20週末休市；12/21預定開市，追蹤記憶體、美光財報後續、南亞科資本支出、外資回補與電子權值股量價。",
+    "nextWatch": "12/19–20休市；12/21預定開市，追蹤南亞科資本支出、緯創海外投資及記憶體族群、法人資金與電子權值股量價。",
     "companyAnnouncements": {
-      "status": "partial_official_daily_export",
+      "status": "partial_official_daily_export_enriched",
       "items": [
         {
           "code": "2330",
@@ -488,6 +510,166 @@
           "exportDate": "2026-12-18",
           "title": "子公司解除董事競業禁止",
           "summary": "大寧董事會代行股東會解除新任董事競業限制，公告無財務業務影響。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "13:40:34",
+          "exportDate": "2026-12-19",
+          "title": "2027年度資本支出預算",
+          "summary": "預算上限新台幣3,028億元，涵蓋廠務、10奈米級製程與研發；非已支出。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "13:40:54",
+          "exportDate": "2026-12-19",
+          "title": "土地投標授權",
+          "summary": "董事會授權董事長或總經理辦理；尚未確認交易。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "13:38:42",
+          "exportDate": "2026-12-19",
+          "title": "美國租賃改良工程",
+          "summary": "Fremont廠區一年內累計1,398萬美元，非關係人交易。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "14:39:58",
+          "exportDate": "2026-12-19",
+          "title": "海運文化基金會捐贈",
+          "summary": "2027年捐贈新台幣2,500萬元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "15:58:28",
+          "exportDate": "2026-12-19",
+          "title": "印度辦公室續租",
+          "summary": "德里辦公室租期3年，交易總額1,308.6萬印度盧比。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:11:59",
+          "exportDate": "2026-12-19",
+          "title": "新竹辦公室裝修",
+          "summary": "契約金額新台幣930,957,662元含稅。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:12:58",
+          "exportDate": "2026-12-19",
+          "title": "子公司旭源投資裝修及設備",
+          "summary": "契約金額新台幣1,105,412,849元含稅。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "8422",
+          "name": "可寧衛*",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "14:52:59",
+          "exportDate": "2026-12-19",
+          "title": "資訊安全長異動",
+          "summary": "12/18職務調整生效。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "8422",
+          "name": "可寧衛*",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "14:55:44",
+          "exportDate": "2026-12-19",
+          "title": "子公司大源財務長異動",
+          "summary": "12/18職務調整生效。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "8422",
+          "name": "可寧衛*",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "15:03:52",
+          "exportDate": "2026-12-19",
+          "title": "對孫公司新增資金貸與",
+          "summary": "大藤循環新增1.5億元，餘額4.7億元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:48:20",
+          "exportDate": "2026-12-19",
+          "title": "擬取得台南廠房",
+          "summary": "南科廠房及附屬設施，5.9億元未稅。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:48:37",
+          "exportDate": "2026-12-19",
+          "title": "WisLab子公司增資",
+          "summary": "1.67億美元，持股100%。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:48:51",
+          "exportDate": "2026-12-19",
+          "title": "墨西哥子公司增資",
+          "summary": "1,800萬美元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:56:15",
+          "exportDate": "2026-12-19",
+          "title": "WisLab擬進行建築物改良",
+          "summary": "1.67億美元；不與增資直接加總。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:56:38",
+          "exportDate": "2026-12-19",
+          "title": "美國Westport廠投資更新",
+          "summary": "新增1.08412億美元，調整後2.54944億美元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:57:30",
+          "exportDate": "2026-12-19",
+          "title": "越南子公司建物及設備",
+          "summary": "不超過4,062.7萬美元。",
           "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
         }
       ],
@@ -573,7 +755,169 @@
           "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
         }
       ],
-      "note": "選錄12/18出表的12/17八筆正式重訊；12/18 MOPS直接查詢失敗，當日南亞科兩筆公告轉載另列companyNews，非完整公告清單。"
+      "note": "保留12/18出表的12/17八筆；新增12/19出表的12/18十六筆選錄（非完整MOPS清單）；原轉載仍保留供溯源。",
+      "tradeDateItems": [
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "13:40:34",
+          "exportDate": "2026-12-19",
+          "title": "2027年度資本支出預算",
+          "summary": "預算上限新台幣3,028億元，涵蓋廠務、10奈米級製程與研發；非已支出。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "13:40:54",
+          "exportDate": "2026-12-19",
+          "title": "土地投標授權",
+          "summary": "董事會授權董事長或總經理辦理；尚未確認交易。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "13:38:42",
+          "exportDate": "2026-12-19",
+          "title": "美國租賃改良工程",
+          "summary": "Fremont廠區一年內累計1,398萬美元，非關係人交易。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "14:39:58",
+          "exportDate": "2026-12-19",
+          "title": "海運文化基金會捐贈",
+          "summary": "2027年捐贈新台幣2,500萬元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "15:58:28",
+          "exportDate": "2026-12-19",
+          "title": "印度辦公室續租",
+          "summary": "德里辦公室租期3年，交易總額1,308.6萬印度盧比。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:11:59",
+          "exportDate": "2026-12-19",
+          "title": "新竹辦公室裝修",
+          "summary": "契約金額新台幣930,957,662元含稅。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:12:58",
+          "exportDate": "2026-12-19",
+          "title": "子公司旭源投資裝修及設備",
+          "summary": "契約金額新台幣1,105,412,849元含稅。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "8422",
+          "name": "可寧衛*",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "14:52:59",
+          "exportDate": "2026-12-19",
+          "title": "資訊安全長異動",
+          "summary": "12/18職務調整生效。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "8422",
+          "name": "可寧衛*",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "14:55:44",
+          "exportDate": "2026-12-19",
+          "title": "子公司大源財務長異動",
+          "summary": "12/18職務調整生效。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "8422",
+          "name": "可寧衛*",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "15:03:52",
+          "exportDate": "2026-12-19",
+          "title": "對孫公司新增資金貸與",
+          "summary": "大藤循環新增1.5億元，餘額4.7億元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:48:20",
+          "exportDate": "2026-12-19",
+          "title": "擬取得台南廠房",
+          "summary": "南科廠房及附屬設施，5.9億元未稅。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:48:37",
+          "exportDate": "2026-12-19",
+          "title": "WisLab子公司增資",
+          "summary": "1.67億美元，持股100%。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:48:51",
+          "exportDate": "2026-12-19",
+          "title": "墨西哥子公司增資",
+          "summary": "1,800萬美元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:56:15",
+          "exportDate": "2026-12-19",
+          "title": "WisLab擬進行建築物改良",
+          "summary": "1.67億美元；不與增資直接加總。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:56:38",
+          "exportDate": "2026-12-19",
+          "title": "美國Westport廠投資更新",
+          "summary": "新增1.08412億美元，調整後2.54944億美元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        },
+        {
+          "code": "3231",
+          "name": "緯創",
+          "announcementDate": "2026-12-18",
+          "announcementTime": "17:57:30",
+          "exportDate": "2026-12-19",
+          "title": "越南子公司建物及設備",
+          "summary": "不超過4,062.7萬美元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+        }
+      ]
     },
     "companyNews": [
       {
@@ -584,8 +928,9 @@
         "title": "2027年度資本支出預算上限3,028億元",
         "summary": "董事會通過廠房、廠務、10奈米級製程及研發投資預算上限；並非已實際支出。",
         "source": "https://news.cnyes.com/news/id/6698086",
-        "verification": "公告轉載，MoneyDJ交叉核對；MOPS直接讀取失敗",
-        "secondarySource": "https://m.moneydj.com/f1a.aspx?a=45e4719c-590e-4f72-8dd4-e9183202511e&c=MB06"
+        "verification": "原為公告轉載；2026-12-19 TWSE正式出表已核對相同事件，見companyAnnouncements.tradeDateItems",
+        "secondarySource": "https://m.moneydj.com/f1a.aspx?a=45e4719c-590e-4f72-8dd4-e9183202511e&c=MB06",
+        "officialSource": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
       },
       {
         "code": "2408",
@@ -594,7 +939,8 @@
         "title": "董事會授權參與土地投標",
         "summary": "授權董事長或總經理於核准額度內處理；尚未確認交易。",
         "source": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B05361D9F-9D29-4D9E-AC05-01F4042EAEBC%7D",
-        "verification": "公告轉載；MOPS直接讀取失敗"
+        "verification": "原為公告轉載；2026-12-19 TWSE正式出表已核對相同事件，見companyAnnouncements.tradeDateItems",
+        "officialSource": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
       }
     ],
     "upcomingRegulatoryEvents": [],
@@ -614,10 +960,11 @@
     "quoteValidation": "16/16 TWSE 115/12/18 MI_INDEX; all signed changes agree with 12/17 repository close; percent calculated.",
     "marketTurnover": "MI_INDEX full-market total and FMTQIK 12/18 non-block/non-foreign-currency totals separately recorded; scope difference noted.",
     "tpexIndex": "direct TPEx official 115/12/18",
-    "institutionalIncludingBlockTrades": "not verified; official production time 19:40 Taiwan, later than run start",
-    "tpexInstitutional": "not verified",
-    "companyAnnouncements": "8 selected official prior-day announcements; 2 same-day syndicated announcements separate; MOPS direct error",
-    "localStorage": "not accessed"
+    "institutionalIncludingBlockTrades": "verified from TWSE 115/12/18 official final table on 2026-12-19; prior regular-session snapshot retained separately",
+    "tpexInstitutional": "official raw unavailable; third-party stock-only figures stored separately; not substituted for official",
+    "companyAnnouncements": "12/19 TWSE official export verified 16 selected 12/18 announcements; full MOPS intraday coverage not independently verified",
+    "localStorage": "not accessed",
+    "weekendSupplement": "2026-12-19: no trading; tradeDate unchanged; official FMTQIK final total agrees with MI_INDEX. Prior narrower turnover snapshot retained, not reverified on this run."
   },
-  "enrichedAt": "2026-12-18T11:16:48Z"
+  "enrichedAt": "2026-12-19T11:45:52Z"
 }
