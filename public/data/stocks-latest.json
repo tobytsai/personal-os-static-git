@@ -941,6 +941,16 @@
         "source": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B05361D9F-9D29-4D9E-AC05-01F4042EAEBC%7D",
         "verification": "原為公告轉載；2026-12-19 TWSE正式出表已核對相同事件，見companyAnnouncements.tradeDateItems",
         "officialSource": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+      },
+      {
+        "code": "3231",
+        "name": "緯創",
+        "announcementDate": "2026-12-18",
+        "title": "董事會通過新竹廠區新增資本支出約107億元",
+        "summary": "為因應次世代AI產品生產，董事會通過新竹廠區新增資本支出約新台幣107億元。重大訊息轉載列示精確金額10,683,729仟元（106.83729億元）；其餘五項策略投資已另有既存紀錄，不重複加總。",
+        "source": "https://www.wistron.com/ch/Newsroom/2026-12-18",
+        "secondarySource": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B6E6D0DBB-6673-435E-83FF-EF946135F4A4%7D",
+        "verification": "2026-12-20 核對緯創公司官方新聞稿（2026-12-18發布）及券商重大訊息轉載；MOPS原始頁仍未直接取得，非12/20新公告。"
       }
     ],
     "upcomingRegulatoryEvents": [],
@@ -964,7 +974,8 @@
     "tpexInstitutional": "official raw unavailable; third-party stock-only figures stored separately; not substituted for official",
     "companyAnnouncements": "12/19 TWSE official export verified 16 selected 12/18 announcements; full MOPS intraday coverage not independently verified",
     "localStorage": "not accessed",
-    "weekendSupplement": "2026-12-19: no trading; tradeDate unchanged; official FMTQIK final total agrees with MI_INDEX. Prior narrower turnover snapshot retained, not reverified on this run."
+    "weekendSupplement": "2026-12-19: no trading; tradeDate unchanged; official FMTQIK final total agrees with MI_INDEX. Prior narrower turnover snapshot retained, not reverified on this run.",
+    "weekendSupplement20261220": "12/20週日休市；16檔12/18收盤價、漲跌額、計算漲跌幅、成交股數及TWSE加權、最終法人合計、TPEx指數與既有資料一致。TWSE 12/20出表（12/19發言）未含預設觀察股。另補12/18緯創公司官方新聞稿的遺漏新竹資本支出；保留交易日及原始公告選錄。TPEx法人原始報表及完整MOPS仍未取得。"
   },
-  "enrichedAt": "2026-12-19T11:45:52Z"
+  "enrichedAt": "2026-12-20T11:24:31Z"
 }
