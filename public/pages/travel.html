@@ -54,7 +54,7 @@ h2{font-size:22px;margin:25px 0 12px}.sub{color:var(--muted);margin:-5px 0 15px;
 <a class="back" href="../">← 返回首頁</a>
 <header class="hero"><div class="eyebrow">PERSONAL OS · TRAVEL</div><h1>旅遊資訊</h1><p>把想去的地方、景點靈感和行程規劃集中在這裡。選一個目的地，開啟對應的小旅行看板。</p></header>
 <div class="toolbar"><input class="search" id="search" type="search" placeholder="搜尋目的地，例如：台北、廈門、海島" aria-label="搜尋目的地"></div>
-<nav class="filters" aria-label="目的地篩選"><button class="active" data-filter="all">全部</button><button data-filter="taiwan">台灣</button><button data-filter="china">中國大陸</button><button data-filter="asia">亞洲・其他</button><button data-filter="research">旅遊規劃</button></nav>
+<nav class="filters" aria-label="目的地篩選"><button class="active" data-filter="all">全部</button><button data-filter="taiwan">台灣</button><button data-filter="china">中國大陸</button><button data-filter="asia">亞洲・其他</button><button data-filter="research">旅遊規劃</button><button data-filter="nocar" aria-pressed="false">不開車旅遊</button></nav>
 <div id="taiwanQuickFilters" hidden><p class="sub" style="margin:0 0 8px">台灣分區（選取台灣後顯示）</p><nav class="filters" aria-label="台灣分區篩選"><button data-quick-filter="north" aria-pressed="false">台灣・北部</button><button data-quick-filter="central" aria-pressed="false">台灣・中部</button><button data-quick-filter="south" aria-pressed="false">台灣・南部</button><button data-quick-filter="east" aria-pressed="false">台灣・東部</button><button data-quick-filter="island" aria-pressed="false">台灣・離島</button></nav></div>
 <div id="researchSubFilters" hidden><p class="sub" style="margin:0 0 8px">旅遊規劃分類</p><nav class="filters" aria-label="旅遊規劃分類篩選"><button data-quick-filter="rail" aria-pressed="false">鐵道旅行</button><button data-quick-filter="taiwantrip" aria-pressed="false">台灣好行</button><button data-quick-filter="flight" aria-pressed="false">機票研究</button><button data-quick-filter="forest" aria-pressed="false">森林遊樂區</button></nav></div>
 <section id="flightResearchFilters" class="flight-research-sub" hidden aria-label="機票研究分類">
@@ -72,7 +72,8 @@ h2{font-size:22px;margin:25px 0 12px}.sub{color:var(--muted);margin:-5px 0 15px;
 <section class="venue-activity" id="venueActivity" hidden><div class="feature-intro"><h2>地點收藏與近期開啟</h2><p>場館、商圈、步道、美食、飯店與行政區探索卡片的收藏及近期開啟記錄會保存在這個瀏覽器中。</p></div><div class="resource-groups"><div class="resource-group"><h3>★ 我的收藏</h3><div class="activity-list" id="venueFavorites"></div><p class="activity-empty" id="venueFavoritesEmpty">點場館、商圈、步道、美食或飯店卡片上的星號即可收藏。</p></div><div class="resource-group"><h3>◷ 近期開啟</h3><div class="activity-list" id="venueRecent"></div><p class="activity-empty" id="venueRecentEmpty">開啟 Google 地圖後會留下近期記錄。</p></div></div></section>
 <section class="feature" id="cityVenueFeature" data-region="taiwan" data-area="north" data-city="taipei" data-city-exclusive data-venue-exclusive hidden><div class="feature-intro"><h2 id="cityVenueTitle">城市場館</h2><p>收藏場館、商圈、步道、美食或飯店卡片，查看 Google 地圖與住宿資訊，或展開解說提示。</p></div><div class="venue-list" id="cityVenueCards"></div><div class="place-pagination" id="placePagination" hidden><span id="placeCounter" aria-live="polite"></span><button id="placeLoadMore" type="button" hidden>顯示更多景點 ↓</button></div></section>
 
-<section><h2>旅遊看板與規劃工具</h2><p class="sub">集合旅遊看板、規劃工具與外部攻略；點選卡片可前往對應來源查看最新內容。</p>
+<section id="noCarFeature" hidden aria-labelledby="noCarTitle"><div class="feature-intro"><h2 id="noCarTitle">不開車旅遊｜依縣市探索</h2><p>整理 Michael 的台灣旅遊攻略，包含搭火車、捷運、公車與步行路線，以及相關車站與美食參考。點選縣市或使用上方搜尋，開啟卡片可前往原網站；交通班次與開放情況請於出發前查詢。</p></div><nav class="filters" id="noCarCityFilters" aria-label="不開車旅遊縣市篩選"></nav><p class="sub" id="noCarCount" aria-live="polite"></p><div id="noCarGroups"></div><p class="place-status" id="noCarEmpty" hidden>找不到符合條件的攻略，請切換縣市或更換搜尋關鍵字。</p></section>
+<section id="travelBoard"><h2>旅遊看板與規劃工具</h2><p class="sub">集合旅遊看板、規劃工具與外部攻略；點選卡片可前往對應來源查看最新內容。</p>
 <div class="grid" id="destinations">
 <a class="card" data-region="research" data-themes="events" href="https://michaeltravel.net/events/" target="_blank" rel="noopener noreferrer"><div class="meta"><span class="tag">全台活動｜Michael</span><span class="arrow">↗</span></div><h3>各縣市活動快查</h3><p>搜尋觀光活動、藝文展演與廟會慶典，可依縣市、日期及免費活動篩選；資訊依主辦單位為準。</p><span class="link">前往 Michael 的台灣旅遊攻略 →</span></a>
 <a class="card" data-region="research" data-themes="hotel" href="https://michaeltravel.net/bnb/" target="_blank" rel="noopener noreferrer"><div class="meta"><span class="tag">住宿查詢｜Michael</span><span class="arrow">↗</span></div><h3>金質好客民宿快查</h3><p>查詢網站整理的 2026 年得獎民宿，住宿與營業狀況請再向業者確認。</p><span class="link">前往 Michael 的台灣旅遊攻略 →</span></a>
@@ -1698,6 +1699,54 @@ if(requestedTravelCity&&adminAreas[requestedTravelCity]){
 }
 
 if(!requestedTravelCity&&requestedTravelTopic==="flight"){region="research";quick="flight";city="all";}
+
+// 不開車旅遊：沿用既有 Michael 攻略卡片，按縣市集中顯示。
+const noCarFeature=document.querySelector("#noCarFeature"),noCarGroups=document.querySelector("#noCarGroups");
+const noCarCityFilters=document.querySelector("#noCarCityFilters"),noCarCount=document.querySelector("#noCarCount"),noCarEmpty=document.querySelector("#noCarEmpty"),travelBoard=document.querySelector("#travelBoard");
+const noCarCities=[["taipei","臺北市"],["newtaipei","新北市"],["keelung","基隆市"],["taoyuan","桃園市"],["hsinchu-city","新竹市"],["miaoli","苗栗縣"],["taichung","臺中市"],["changhua","彰化縣"]];
+let noCarCity="all";
+const noCarSources=[...document.querySelectorAll('#destinations a.card[href^="https://michaeltravel.net/guides/"][data-city]')];
+const noCarSections=[];
+function noCarButton(id,label){
+  const b=document.createElement("button");b.type="button";b.dataset.noCarCity=id;b.textContent=label;b.setAttribute("aria-pressed","false");return b;
+}
+noCarCityFilters.append(noCarButton("all","全部縣市"));
+for(const [id,label] of noCarCities){
+  const matches=noCarSources.filter(a=>a.dataset.city===id);
+  if(!matches.length)continue;
+  noCarCityFilters.append(noCarButton(id,label));
+  const group=document.createElement("section");group.dataset.noCarGroup=id;
+  const heading=document.createElement("h3");heading.textContent=label;
+  const grid=document.createElement("div");grid.className="grid";
+  for(const original of matches){const clone=original.cloneNode(true);clone.hidden=false;grid.append(clone);}
+  group.append(heading,grid);noCarGroups.append(group);
+  noCarSections.push({id,group,links:[...grid.querySelectorAll("a.card")]});
+}
+noCarCityFilters.addEventListener("click",event=>{
+  const button=event.target.closest("button[data-no-car-city]");
+  if(!button)return;
+  noCarCity=button.dataset.noCarCity;
+  renderNoCar();
+});
+function renderNoCar(){
+  const q=search.value.trim().toLocaleLowerCase();
+  let count=0;
+  noCarCityFilters.querySelectorAll("button").forEach(b=>{
+    const selected=b.dataset.noCarCity===noCarCity;b.classList.toggle("active",selected);b.setAttribute("aria-pressed",String(selected));
+  });
+  for(const {id,group,links} of noCarSections){
+    let groupCount=0;
+    for(const link of links){
+      const matches=(noCarCity==="all"||noCarCity===id)&&(!q||link.textContent.toLocaleLowerCase().includes(q));
+      link.hidden=!matches;if(matches){groupCount++;count++;}
+    }
+    group.hidden=groupCount===0;
+  }
+  noCarCount.textContent="顯示 "+count+" 篇路線與相關攻略";
+  noCarEmpty.hidden=count>0;
+}
+if(requestedTravelTopic==="nocar"){region="nocar";quick="all";city="all";if(noCarCities.some(([id])=>id===requestedTravelCity))noCarCity=requestedTravelCity;}
+
 function syncFilters(){
   regionButtons.forEach(b=>{
     const selected=b.dataset.filter===region;
@@ -1728,6 +1777,8 @@ function syncFilters(){
   cityVenueFilters.hidden=!(region==="taiwan"&&city!=="all");
   taiwanQuickFilters.hidden=region!=="taiwan";
   researchSubFilters.hidden=region!=="research";
+  noCarFeature.hidden=region!=="nocar";
+  travelBoard.hidden=region==="nocar";
   flightResearchFilters.hidden=!(region==="research"&&quick==="flight");
   flightGroupButtons.forEach(b=>{const yes=b.dataset.flightFilter===flightGroup;b.classList.toggle("active",yes);b.setAttribute("aria-pressed",String(yes))});
 }
@@ -1750,6 +1801,7 @@ function update(){
     if(!c.hidden)shown++;
   }
   document.querySelector("#empty").style.display=shown?"none":"block";
+  if(region==="nocar")renderNoCar();
 }
 search.addEventListener("input",update);
 regionButtons.forEach(b=>b.addEventListener("click",()=>{
