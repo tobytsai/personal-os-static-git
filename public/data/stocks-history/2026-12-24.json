@@ -290,7 +290,18 @@
     "scope": "excludes_block_trades",
     "verificationNote": "115/12/24 BFI82U official; excludes block trades, auctions, tenders and same-day trust omnibus accounts."
   },
-  "institutionalIncludingBlockTrades": null,
+  "institutionalIncludingBlockTrades": {
+    "date": "2026-12-24",
+    "unit": "TWD",
+    "foreign": 25299859370,
+    "trust": -4989672547,
+    "dealerSelf": 1450511336,
+    "dealerHedge": 618372445,
+    "total": 22379070604,
+    "source": "https://wwwc.twse.com.tw/zh/trading/foreign/bfi82u.html",
+    "scope": "includes_block_trades",
+    "verificationNote": "115/12/24 TWSE official final table includes regular, odd-lot, after-hours fixed-price and block trades, excludes auctions and tenders; final report includes trust omnibus accounts per TWSE product description."
+  },
   "marketTurnover": {
     "date": "2026-12-24",
     "unit": "TWD",
@@ -417,9 +428,9 @@
     "nextTradingDay": "2026-12-28",
     "nextWatch": "12/25行憲紀念日休市；12/28預定恢復交易，追蹤記憶體相對弱勢、權值股及法人流向。",
     "companyAnnouncements": {
-      "status": "official_daily_export_partial_today_mops_incomplete",
-      "exportDate": "2026-12-24",
-      "announcementDate": "2026-12-23",
+      "status": "official_daily_exports_verified",
+      "exportDate": "2026-12-25",
+      "announcementDate": "2026-12-24",
       "items": [
         {
           "code": "2330",
@@ -428,14 +439,82 @@
           "time": "16:35:21",
           "title": "116年度第1期無擔保普通公司債（綠色債券）發行條件",
           "summary": "發行總額69億元；5年期51億元、固定年利率2.35%；10年期18億元、固定年利率2.42%；用途為綠建築支出。",
-          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L"
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2026-12-24"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "date": "2026-12-24",
+          "time": "13:37:26",
+          "title": "子公司續租青島辦公室",
+          "summary": "兩年期關係人租約，總租金人民幣1,732,800至1,912,800元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2026-12-25"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "date": "2026-12-24",
+          "time": "13:37:46",
+          "title": "子公司續租中山辦公室",
+          "summary": "兩年期關係人租約，總租金人民幣372,000至412,800元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2026-12-25"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "date": "2026-12-24",
+          "time": "13:38:05",
+          "title": "子公司續租上海辦公室",
+          "summary": "兩年期關係人租約，免租兩個月，總租金人民幣5,808,000至6,424,000元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2026-12-25"
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "date": "2026-12-24",
+          "time": "13:38:22",
+          "title": "子公司續租廈門辦公室",
+          "summary": "兩年期關係人租約，免租兩個月，總租金人民幣869,000至959,200元。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2026-12-25"
+        },
+        {
+          "code": "2330",
+          "name": "台積電",
+          "date": "2026-12-24",
+          "time": "15:52:50",
+          "title": "2026年第四季法人說明會",
+          "summary": "2027年1月14日14:00（台灣時間）公布2026年第四季財務報告與2027年第一季業績展望。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2026-12-25",
+          "eventDate": "2027-01-14",
+          "eventSource": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4"
         }
       ],
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "verificationNote": "12/24 export confirmed TSMC announcement dated 12/23; 16 codes searched, full 12/24 MOPS not verified."
+      "verificationNote": "12/24 and 12/25 official daily exports; all 16 codes searched in 12/25 export, five additional 12/24 disclosures confirmed. Full live MOPS for 12/25 not independently verified; each item preserves publication and export dates.",
+      "exportDates": [
+        "2026-12-24",
+        "2026-12-25"
+      ]
     },
     "companyNews": [],
-    "upcomingRegulatoryEvents": [],
+    "upcomingRegulatoryEvents": [
+      {
+        "date": "2027-01-14",
+        "time": "14:00",
+        "timezone": "Asia/Taipei",
+        "code": "2330",
+        "title": "台積電2026年第四季法說會",
+        "source": "https://investor.tsmc.com/chinese/quarterly-results/2026/q4",
+        "announcementSource": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+        "announcementDate": "2026-12-24"
+      }
+    ],
     "macroEvents": [
       {
         "date": "2026-12-25",
@@ -455,20 +534,23 @@
       "limitDownStocks": 1,
       "source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
       "summary": "加權指數漲768.89點重返38000點，成交額較前日縮減；觀察股11漲5跌，台達電領漲，達發跌幅最大，南亞科與華邦電逆勢下跌。外資買超，投信賣超。"
-    }
+    },
+    "institutionalNetIncludingBlockTradesTWD": 22379070604,
+    "institutionalNetScope": "excludes_block_trades"
   },
   "dataQuality": {
     "quoteValidation": "16/16 TWSE MI_INDEX 115/12/24; signed changes verified against 12/23 repository closes; percentages calculated using prior close.",
     "missing": [
       "TPEx original index and institutional report",
-      "TWSE including-block institutional totals for 12/24",
-      "full 12/24 MOPS announcements"
+      "Full live MOPS beyond 12/25 daily export not independently verified"
     ],
     "notes": [
       "TPEx index stored separately as TWSE cross-market disclosure; TPEx institutional reference is republication.",
       "MI_INDEX total and regular session reference are separate scopes.",
-      "No private localStorage data accessed."
+      "No private localStorage data accessed.",
+      "12/25 holiday enrichment: 16/16 prior trading-day quotes and index rechecked with 115/12/24 MI_INDEX, unchanged. Final including-block flows stored separately; regular primary fields retained for historical comparability.",
+      "12/25 official daily export adds five 12/24 company disclosures; no new trading-day snapshot."
     ]
   },
-  "enrichedAt": "2026-12-24T11:20:01.000Z"
+  "enrichedAt": "2026-12-25T11:38:19.000Z"
 }
