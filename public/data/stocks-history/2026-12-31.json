@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tradeDate": "2026-12-31",
-  "generatedAt": "2026-12-31T11:38:37.000Z",
+  "generatedAt": "2027-01-01T11:41:36.000Z",
   "marketStatus": "closed",
   "quoteSourceDate": "2026-12-31",
   "watchlistCount": 16,
@@ -290,7 +290,18 @@
     "scope": "excludes_block_trades",
     "verificationNote": "115/12/31 official BFI82U; excludes block trades, auctions, tenders and same-day trust omnibus accounts."
   },
-  "institutionalIncludingBlockTrades": null,
+  "institutionalIncludingBlockTrades": {
+    "date": "2026-12-31",
+    "unit": "TWD",
+    "foreign": -21471246986,
+    "trust": -394546557,
+    "dealerSelf": 1222121546,
+    "dealerHedge": 708439496,
+    "total": -19935232501,
+    "source": "https://www.twse.com.tw/fund/BFI82U?response=html&type=day",
+    "scope": "includes_block_trades",
+    "verificationNote": "Official 115/12/31 final BFI82U checked 2027/01/01; includes regular, odd lot, after-hours fixed-price and block trades; excludes auctions and tenders."
+  },
   "marketTurnover": {
     "date": "2026-12-31",
     "unit": "TWD",
@@ -415,11 +426,11 @@
     ],
     "institutionalNetTWD": -21414638341,
     "nextTradingDay": "2027-01-04",
-    "nextWatch": "2027/01/01元旦休市，01/04恢復交易；研究南亞科、華邦電量價與外資資金流向、重電及大型電子股分化。",
+    "nextWatch": "2027/01/01元旦休市，01/04恢復交易；研究南亞科、華邦電量價與外資資金流向、重電及大型電子股分化。 01/04–01/05 聯發科海外非籌資巡迴說明會；留意台達電董事異動及南亞科設備、宿舍用地公告。",
     "companyAnnouncements": {
-      "status": "partial_official_export_verified",
-      "exportDate": "2026-12-31",
-      "announcementDate": "2026-12-30",
+      "status": "official_export_verified_live_mops_partial",
+      "exportDate": "2027-01-01",
+      "announcementDate": "2026-12-31",
       "items": [
         {
           "code": "2408",
@@ -430,10 +441,84 @@
           "summary": "2026年EPS突破75元、2027年挑戰100元等數字屬媒體或法人推估，公司並未發布財務預測。",
           "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
           "exportDate": "2026-12-31"
+        },
+        {
+          "code": "2308",
+          "name": "台達電",
+          "date": "2026-12-31",
+          "time": "14:00:22",
+          "title": "董事逝世公告",
+          "summary": "創辦人暨榮譽董事長、董事鄭崇華逝世；同任期董事變動1/12。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "date": "2026-12-31",
+          "time": "15:56:24",
+          "title": "取得機器設備",
+          "summary": "向 Applied Materials South East Asia Pte. Ltd. 取得生產設備一批，約新台幣3,069,095,152元，非關係人交易。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
+        },
+        {
+          "code": "2408",
+          "name": "南亞科",
+          "date": "2026-12-31",
+          "time": "16:00:40",
+          "title": "投標取得土地",
+          "summary": "向屏東縣政府取得屏東市大武營段7-1地號土地7,011.71平方公尺，金額新台幣1,044,418,186元，供興建員工宿舍。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "date": "2026-12-31",
+          "time": "17:30:40",
+          "title": "銅鑼研發資料中心第二階段採購",
+          "summary": "機電與機房擴充合約總額新台幣887,891,916元（含稅），交易期間2026/05/14至12/31。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "date": "2026-12-31",
+          "time": "17:31:08",
+          "title": "參與機構投資人說明會",
+          "summary": "2027/01/04至01/05參加麥格里證券於舊金山及洛杉磯舉行的非籌資巡迴說明會，公告時間09:00，未明示時區。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "date": "2026-12-31",
+          "time": "17:57:16",
+          "title": "2027年度第一期無擔保普通公司債發行條件",
+          "summary": "總額新台幣90億元，三、五、十年期固定年利率分別為2.45%、2.55%、2.65%，用途為償還短期負債。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
+        },
+        {
+          "code": "2317",
+          "name": "鴻海",
+          "date": "2026-12-31",
+          "time": "17:57:34",
+          "title": "子公司取得深圳廠房使用權資產",
+          "summary": "富泰華工業（深圳）向集團關聯公司取得廠房使用權資產，總額人民幣53,139,003元，租期2027/01/01至12/31。",
+          "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+          "exportDate": "2027-01-01"
         }
       ],
       "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-      "verificationNote": "12/31 official export contains one matched watchlist disclosure dated 12/30; live 12/31 MOPS unavailable."
+      "verificationNote": "Retained one 12/30 disclosure from 12/31 export; 7 watchlist disclosures dated 12/31 verified in 2027/01/01 TWSE export. Live MOPS not independently verified.",
+      "announcementDates": [
+        "2026-12-30",
+        "2026-12-31"
+      ]
     },
     "companyNews": [
       {
@@ -441,9 +526,12 @@
         "code": "2408",
         "name": "南亞科",
         "title": "台化補充說明處分南亞科股票",
-        "summary": "台化（1326）公告媒體轉載稱3/11至12/31累計處分200萬股、總額8.41977億元；並非12/31單日交易，官方原文未獨立取得。",
-        "source": "https://tw.stock.yahoo.com/quote/2408/announcement",
-        "verification": "media republication of MOPS; issuer 1326"
+        "summary": "台化（1326）正式公告：2026/03/11至12/31累計處分南亞科200萬股，總額841,977,000元，均價420.99元；非12/31單日交易。",
+        "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+        "verification": "official TWSE export; issuer 1326",
+        "exportDate": "2027-01-01",
+        "time": "16:26:19",
+        "issuerCode": "1326"
       }
     ],
     "upcomingRegulatoryEvents": [
@@ -475,6 +563,17 @@
         "date": "2027-01-04",
         "title": "新年恢復交易",
         "source": "https://www.twse.com.tw/zh/trading/holiday.html"
+      },
+      {
+        "date": "2027-01-04",
+        "endDate": "2027-01-05",
+        "time": "09:00",
+        "timezone": null,
+        "code": "2454",
+        "title": "聯發科麥格里證券非籌資巡迴說明會（舊金山、洛杉磯）",
+        "source": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
+        "announcementDate": "2026-12-31",
+        "exportDate": "2027-01-01"
       }
     ],
     "macroEvents": [],
@@ -491,7 +590,7 @@
       "source": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
       "summary": "加權跌240.64點、櫃買漲2.26點；觀察股7漲9跌0平，中興電及台達電逆勢上漲；南亞科、華邦電下跌。"
     },
-    "institutionalNetIncludingBlockTradesTWD": null,
+    "institutionalNetIncludingBlockTradesTWD": -19935232501,
     "institutionalNetScope": "excludes_block_trades",
     "annualMarketReference": {
       "date": "2026-12-31",
@@ -505,16 +604,16 @@
     "quoteValidation": "16/16 TWSE MI_INDEX 115/12/31; all signed changes cross-checked against 12/30 repository closes.",
     "missing": [
       "TPEx original 12/31 index and institutional report",
-      "TWSE including-block final institutional report",
       "TWSE narrower FMTQIK turnover scope not independently verified",
-      "Full live MOPS 12/31"
+      "Full live MOPS 12/31 not independently verified; 2027/01/01 official export checked for all 16 watchlist codes."
     ],
     "notes": [
       "TWSE cross-market index and broker TPEx flows separately labeled.",
       "MI_INDEX full total and regular session turnover kept distinct; FMTQIK returned same full total, narrower scope left null.",
       "No private localStorage accessed.",
       "One matched official export record is dated 12/30; other news separately labeled.",
-      "Previous historical files preserved."
+      "Previous historical files preserved.",
+      "2027/01/01 holiday: no new trade date. Added final including-block BFI82U and seven 12/31 watchlist disclosures; one related issuer disclosure upgraded to official. No quotes changed."
     ]
   }
 }
