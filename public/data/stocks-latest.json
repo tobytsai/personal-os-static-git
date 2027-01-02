@@ -1,7 +1,7 @@
 {
   "version": 1,
   "tradeDate": "2026-12-31",
-  "generatedAt": "2027-01-01T11:41:36.000Z",
+  "generatedAt": "2027-01-02T11:24:06.000Z",
   "marketStatus": "closed",
   "quoteSourceDate": "2026-12-31",
   "watchlistCount": 16,
@@ -276,7 +276,8 @@
     "flows": "https://www.twse.com.tw/fund/BFI82U?response=html&type=day",
     "daily": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
     "announcements": "https://openapi.twse.com.tw/v1/opendata/t187ap04_L",
-    "marketTurnover": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999"
+    "marketTurnover": "https://www.twse.com.tw/exchangeReport/MI_INDEX?response=html&type=ALLBUT0999",
+    "tpexIndex": "https://www.tpex.org.tw/www/zh-tw/afterTrading/indexSummary?response=html"
   },
   "institutionalRegularSession": {
     "date": "2026-12-31",
@@ -319,7 +320,14 @@
     "source": "https://www.twse.com.tw/zh/?fr=cg11293C0301C0201M02"
   },
   "marketTurnoverExcludingBlockTrades": null,
-  "tpexIndex": null,
+  "tpexIndex": {
+    "date": "2026-12-31",
+    "close": 302.22,
+    "change": 2.26,
+    "changePct": 0.75,
+    "source": "https://www.tpex.org.tw/www/zh-tw/afterTrading/indexSummary?response=html",
+    "verification": "TPEx official price index closing report, 115/12/31; verified 2027/01/02; agrees with existing TWSE cross-market reference."
+  },
   "tpexIndexReference": {
     "date": "2026-12-31",
     "close": 302.22,
@@ -577,9 +585,9 @@
       }
     ],
     "macroEvents": [],
-    "tpexIndexClose": null,
-    "tpexIndexChange": null,
-    "tpexIndexChangePct": null,
+    "tpexIndexClose": 302.22,
+    "tpexIndexChange": 2.26,
+    "tpexIndexChangePct": 0.75,
     "marketSummary": {
       "tradeDate": "2026-12-31",
       "upStocks": 554,
@@ -603,7 +611,7 @@
   "dataQuality": {
     "quoteValidation": "16/16 TWSE MI_INDEX 115/12/31; all signed changes cross-checked against 12/30 repository closes.",
     "missing": [
-      "TPEx original 12/31 index and institutional report",
+      "TPEx original 12/31 institutional report",
       "TWSE narrower FMTQIK turnover scope not independently verified",
       "Full live MOPS 12/31 not independently verified; 2027/01/01 official export checked for all 16 watchlist codes."
     ],
@@ -613,7 +621,8 @@
       "No private localStorage accessed.",
       "One matched official export record is dated 12/30; other news separately labeled.",
       "Previous historical files preserved.",
-      "2027/01/01 holiday: no new trade date. Added final including-block BFI82U and seven 12/31 watchlist disclosures; one related issuer disclosure upgraded to official. No quotes changed."
+      "2027/01/01 holiday: no new trade date. Added final including-block BFI82U and seven 12/31 watchlist disclosures; one related issuer disclosure upgraded to official. No quotes changed.",
+      "2027/01/02 weekend: verified TPEx original 115/12/31 price index report; no new trade date. Rechecked all 16 quote rows in TWSE MI_INDEX; no change. TWSE 116/01/02 announcement export contains no default watchlist issuer; live MOPS remains unverified. Existing official TWSE including-block institutional and FMTQIK full turnover figures rechecked; narrower turnover left null."
     ]
   }
 }
